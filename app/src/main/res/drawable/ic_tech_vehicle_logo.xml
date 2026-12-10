@@ -1,0 +1,72 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="512dp"
+    android:height="512dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Armored Outer Hex Shield -->
+    <path
+        android:pathData="M256,12 L472,92 L472,340 L256,496 L40,340 L40,92 Z"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="256"
+                android:startY="12"
+                android:endX="256"
+                android:endY="496">
+                <item android:offset="0.0" android:color="#FF1E293B" />
+                <item android:offset="0.45" android:color="#FF0F172A" />
+                <item android:offset="1.0" android:color="#FF020617" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="512"
+                android:endY="512">
+                <item android:offset="0.0" android:color="#FFFFFBEB" />
+                <item android:offset="0.2" android:color="#FFFDE047" />
+                <item android:offset="0.5" android:color="#FFF59E0B" />
+                <item android:offset="0.85" android:color="#FFD97706" />
+                <item android:offset="1.0" android:color="#FF92400E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Cyan High-Tech Chamfer Ring -->
+    <path
+        android:pathData="M256,26 L456,102 L456,330 L256,480 L56,330 L56,102 Z"
+        android:strokeColor="#0284C7"
+        android:strokeAlpha="0.85"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- 14-Segment Super S Golden Emblem -->
+    <path
+        android:pathData="M156,150 L256,82 L356,150 M156,150 L156,218 M256,150 L256,218 M356,150 L356,218 M156,218 L256,294 M256,218 L356,294 M356,218 L306,256 M156,294 L206,256 M156,294 L156,362 M256,294 L256,362 M356,294 L356,362 M156,362 L256,430 L356,362"
+        android:strokeWidth="18"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="156"
+                android:startY="82"
+                android:endX="356"
+                android:endY="430">
+                <item android:offset="0.0" android:color="#FFFFFBEB" />
+                <item android:offset="0.2" android:color="#FFFDE047" />
+                <item android:offset="0.5" android:color="#FFF59E0B" />
+                <item android:offset="0.85" android:color="#FFD97706" />
+                <item android:offset="1.0" android:color="#FF92400E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

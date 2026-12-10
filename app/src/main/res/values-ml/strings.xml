@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVA Assist</string>
+    <string name="nav_home">ഹോം</string>
+    <string name="nav_diagnostics">ഡയഗ്നോസ്റ്റിക്സ്</string>
+    <string name="nav_diagnose">ഡയഗ്നോസ്റ്റിക്സ്</string>
+    <string name="nav_videos">വീഡിയോ പരിശീലനം</string>
+    <string name="nav_nearby">സേവനങ്ങൾ</string>
+    <string name="nav_library">എന്റെ പ്രൊഫൈൽ</string>
+    <string name="nav_parts">സ്പെയർ പാർട്സ്</string>
+    <string name="nav_services">സേവനങ്ങൾ</string>
+    <string name="nav_profile">എന്റെ പ്രൊഫൈൽ</string>
+    <string name="service_diagnostics">ഡയഗ്നോസ്റ്റിക്സ്</string>
+    <string name="service_symptom_wizard">ലക്ഷണ പരിശോധന</string>
+    <string name="service_engine_scan">എഞ്ചിൻ സ്കാൻ</string>
+    <string name="service_jcb">ജെസിബി സേവനം</string>
+    <string name="service_car_obd">കാർ ഡയഗ്നോസ്റ്റിക്സ്</string>
+    <string name="service_spare_parts">സ്പെയർ പാർട്സ്</string>
+    <string name="service_schematics">സാങ്കേതിക ഡയഗ്രം</string>
+    <string name="service_masterclasses">വീഡിയോ പരിശീലനം</string>
+    <string name="service_field_techs">ഫീൽഡ് ടെക്നീഷ്യൻ</string>
+    <string name="service_home_repairs">ഹോം റിപ്പയർ</string>
+    <string name="service_doc_locker">ഡോക്യുമെന്റ് ലോക്കർ</string>
+    <string name="service_fleet_spend">ഫ്ലീറ്റ് ചെലവ്</string>
+    <string name="home_diagnostic_hub_title">ഡയഗ്നോസ്റ്റിക് &amp; ഫ്ലീറ്റ് ഹബ്</string>
+    <string name="home_technical_categories_title">സാങ്കേതിക വിഭാഗങ്ങൾ</string>
+    <string name="app_language_label">ആപ്പ് ഭാഷ</string>
+    <string name="select_language_title">ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+    <string name="view_original_english">View Original English</string>
+    <string name="settings_language_title">ഭാഷ (Language)</string>
+    <string name="dtc_section_code">DTC കോഡ്</string>
+    <string name="dtc_section_original_english">യഥാർത്ഥ ഇംഗ്ലീഷ് വിവരണം</string>
+    <string name="dtc_section_translated_desc">തകരാർ വിവരണം</string>
+    <string name="dtc_section_causes">സാധ്യമായ കാരണങ്ങൾ</string>
+    <string name="dtc_section_symptoms">ലക്ഷണങ്ങൾ</string>
+    <string name="dtc_section_procedure">പരിശോധനാ രീതി</string>
+    <string name="dtc_section_repairs">പരിഹാര മാർഗങ്ങൾ</string>
+    <string name="dtc_section_safety">സുരക്ഷാ മുൻകരുതലുകൾ</string>
+</resources>

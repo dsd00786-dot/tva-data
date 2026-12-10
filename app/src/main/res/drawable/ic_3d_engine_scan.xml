@@ -1,0 +1,89 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Soft Ground Contact Shadow -->
+    <path android:pathData="M14,56 C14,53.5 22,51.5 32,51.5 C42,51.5 50,53.5 50,56 C50,58.5 42,60.5 32,60.5 C22,60.5 14,58.5 14,56 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="32" android:centerY="56" android:gradientRadius="18">
+                <item android:offset="0.0" android:color="#55020617" />
+                <item android:offset="1.0" android:color="#00020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top Connector Cable Stub -->
+    <path
+        android:fillColor="#334155"
+        android:pathData="M29,6 L35,6 L35,12 L29,12 Z" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M28,4.5 C28,3.7 28.7,3 29.5,3 L34.5,3 C35.3,3 36,3.7 36,4.5 L36,7 L28,7 Z" />
+
+    <!-- 3D Extruded Depth Shell (Dark Bronze-Gold) -->
+    <path
+        android:fillColor="#92400E"
+        android:pathData="M18,12.5 L49,12.5 C52.3,12.5 55,15.2 55,18.5 L55,50.5 C55,53.8 52.3,56.5 49,56.5 L18,56.5 C14.7,56.5 12,53.8 12,50.5 L12,18.5 C12,15.2 14.7,12.5 18,12.5 Z" />
+
+    <!-- Main Yellow 3D Scanner Rugged Chassis -->
+    <path android:pathData="M16,10 L47,10 C50.3,10 53,12.7 53,16 L53,48 C53,51.3 50.3,54 47,54 L16,54 C12.7,54 10,51.3 10,48 L10,16 C10,12.7 12.7,10 16,10 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="10" android:startY="10" android:endX="53" android:endY="54">
+                <item android:offset="0.0" android:color="#FFFEF08A" />
+                <item android:offset="0.4" android:color="#FFFACC15" />
+                <item android:offset="0.8" android:color="#FFEAB308" />
+                <item android:offset="1.0" android:color="#FFD97706" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Specular Top-Left Rim -->
+    <path
+        android:pathData="M11.5,47 L11.5,16 C11.5,13.5 13.5,11.5 16,11.5 L46,11.5"
+        android:strokeColor="#FFFFFBEB"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.85"
+        android:strokeLineCap="round" />
+
+    <!-- Recessed Dark Glass Screen Bezel -->
+    <path
+        android:fillColor="#0B1120"
+        android:pathData="M16,15 L47,15 C48.1,15 49,15.9 49,17 L49,36 C49,37.1 48.1,38 47,38 L16,38 C14.9,38 14,37.1 14,36 L14,17 C14,15.9 14.9,15 16,15 Z" />
+
+    <!-- Glowing OLED Display Gradient -->
+    <path android:pathData="M17,16.5 L46,16.5 L46,36.5 L17,36.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="17" android:startY="16.5" android:endX="46" android:endY="36.5">
+                <item android:offset="0.0" android:color="#FF0F172A" />
+                <item android:offset="1.0" android:color="#FF082F49" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Live Diagnostic ECG / Engine Telemetry Waveform -->
+    <path
+        android:pathData="M19,27 L24,27 L26.5,20.5 L30.5,33 L34.5,22.5 L37.5,27 L44,27"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Screen Reticle Brackets & Green Ready LED -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M21.5,20.5 m-1.6,0 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0" />
+
+    <!-- 3D Tactile Keypad D-Pad & Buttons -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M21,42 L25,42 L25,44.5 L27.5,44.5 L27.5,48.5 L25,48.5 L25,51 L21,51 L21,48.5 L18.5,48.5 L18.5,44.5 L21,44.5 Z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M36,46.5 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M44,46.5 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+</vector>

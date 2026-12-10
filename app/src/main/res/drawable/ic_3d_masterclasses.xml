@@ -1,0 +1,89 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Soft Ground Contact Shadow -->
+    <path android:pathData="M10,55 C10,52.5 20,50.5 32,50.5 C44,50.5 54,52.5 54,55 C54,57.5 44,59.5 32,59.5 C20,59.5 10,57.5 10,55 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="32" android:centerY="55" android:gradientRadius="22">
+                <item android:offset="0.0" android:color="#66020617" />
+                <item android:offset="1.0" android:color="#00020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Stand Pedestal Base -->
+    <path android:pathData="M24,49 L40,49 L43,54 L21,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="24" android:startY="49" android:endX="40" android:endY="54">
+                <item android:offset="0.0" android:color="#FF94A3B8" />
+                <item android:offset="1.0" android:color="#FF334155" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3D Extruded Monitor Housing -->
+    <path
+        android:fillColor="#020617"
+        android:pathData="M12,14 L54,14 C56.8,14 59,16.2 59,19 L59,46 C59,48.8 56.8,51 54,51 L12,51 C9.2,51 7,48.8 7,46 L7,19 C7,16.2 9.2,14 12,14 Z" />
+
+    <!-- Metallic Brushed Chassis Bezel -->
+    <path android:pathData="M10,11 L52,11 C54.8,11 57,13.2 57,16 L57,43 C57,45.8 54.8,48 52,48 L10,48 C7.2,48 5,45.8 5,43 L5,16 C5,13.2 7.2,11 10,11 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="5" android:startY="11" android:endX="57" android:endY="48">
+                <item android:offset="0.0" android:color="#FF64748B" />
+                <item android:offset="0.45" android:color="#FF334155" />
+                <item android:offset="1.0" android:color="#FF0F172A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Specular Top Rim Highlight -->
+    <path
+        android:pathData="M7,42 L7,16 C7,14 8.5,12.5 10.5,12.5 L51.5,12.5"
+        android:strokeColor="#E2E8F0"
+        android:strokeWidth="1.4"
+        android:strokeAlpha="0.65"
+        android:strokeLineCap="round" />
+
+    <!-- Inner Display Screen Glass -->
+    <path android:pathData="M10,15.5 L52,15.5 C52.8,15.5 53.5,16.2 53.5,17 L53.5,39.5 C53.5,40.3 52.8,41 52,41 L10,41 C9.2,41 8.5,40.3 8.5,39.5 L8.5,17 C8.5,16.2 9.2,15.5 10,15.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="9" android:startY="16" android:endX="53" android:endY="41">
+                <item android:offset="0.0" android:color="#FF0C4A6E" />
+                <item android:offset="0.55" android:color="#FF0F172A" />
+                <item android:offset="1.0" android:color="#FF020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3D Extruded Play Triangle Shadow -->
+    <path
+        android:fillColor="#92400E"
+        android:pathData="M26.5,21.5 L40.5,29.5 L26.5,37.5 Z" />
+
+    <!-- 3D Metallic Yellow Play Prism -->
+    <path android:pathData="M25,19.5 L39,27.5 L25,35.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="25" android:startY="20" android:endX="39" android:endY="35">
+                <item android:offset="0.0" android:color="#FFFEF9C3" />
+                <item android:offset="0.45" android:color="#FFFACC15" />
+                <item android:offset="1.0" android:color="#FFD97706" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Video Timeline Scrub Bar & Cyan Active Progress -->
+    <path
+        android:fillColor="#334155"
+        android:pathData="M11,43.5 L51,43.5 C51.8,43.5 52.5,44.2 52.5,45 C52.5,45.8 51.8,46.5 51,46.5 L11,46.5 C10.2,46.5 9.5,45.8 9.5,45 C9.5,44.2 10.2,43.5 11,43.5 Z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M11,43.5 L35,43.5 L35,46.5 L11,46.5 C10.2,46.5 9.5,45.8 9.5,45 C9.5,44.2 10.2,43.5 11,43.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,45 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+</vector>

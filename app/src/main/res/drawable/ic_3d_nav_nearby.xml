@@ -1,0 +1,48 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Soft Ground Contact Shadow -->
+    <path android:pathData="M14,56 C14,53.5 22,51.5 32,51.5 C42,51.5 50,53.5 50,56 C50,58.5 42,60.5 32,60.5 C22,60.5 14,58.5 14,56 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="32" android:centerY="56" android:gradientRadius="18">
+                <item android:offset="0.0" android:color="#66020617" />
+                <item android:offset="1.0" android:color="#00020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Radar Base Ring -->
+    <path
+        android:pathData="M16,52 C16,49 23,46.5 32,46.5 C41,46.5 48,49 48,52 C48,55 41,57.5 32,57.5 C23,57.5 16,55 16,52 Z"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.0"
+        android:strokeAlpha="0.65" />
+
+    <!-- 3D Extruded Pin Shadow -->
+    <path
+        android:fillColor="#064E3B"
+        android:pathData="M33.5,9 C23.5,9 15.5,17 15.5,27 C15.5,39.5 33.5,53.5 33.5,53.5 C33.5,53.5 51.5,39.5 51.5,27 C51.5,17 43.5,9 33.5,9 Z" />
+
+    <!-- Main Metallic Emerald Service Locator Pin -->
+    <path android:pathData="M31.5,7 C21.5,7 13.5,15 13.5,25 C13.5,37.5 31.5,51.5 31.5,51.5 C31.5,51.5 49.5,37.5 49.5,25 C49.5,15 41.5,7 31.5,7 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="15" android:startY="8" android:endX="48" android:endY="50">
+                <item android:offset="0.0" android:color="#FF6EE7B7" />
+                <item android:offset="0.45" android:color="#FF10B981" />
+                <item android:offset="1.0" android:color="#FF047857" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Chrome Ring & Automotive Yellow Wrench Emblem -->
+    <path android:fillColor="#0F172A" android:pathData="M31.5,25 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" />
+    <path
+        android:pathData="M27,29.5 L36,20.5 M34,19.5 L37,22.5"
+        android:strokeColor="#FACC15"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round" />
+</vector>

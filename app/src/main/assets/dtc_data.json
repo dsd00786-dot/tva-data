@@ -1,0 +1,6372 @@
+[
+  {
+    "spn": 27,
+    "fmi": 0,
+    "dtc": "P046C-24",
+    "ecu": "Engine (0x00)",
+    "description": "EGR High Pressure System - EGR valve position feedback signal high error - (Valve, feedback sensor or SC2V)"
+  },
+  {
+    "spn": 27,
+    "fmi": 1,
+    "dtc": "P046C-23",
+    "ecu": "Engine (0x00)",
+    "description": "EGR High Pressure System - EGR valve position feedback signal low error - (Valve, feedback sensor or SC2G)"
+  },
+  {
+    "spn": 51,
+    "fmi": 3,
+    "dtc": "P2622-00",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle Actuator - Throttle valve postion feedback signal error high (Valve, feedback sensor or SC2V)"
+  },
+  {
+    "spn": 51,
+    "fmi": 4,
+    "dtc": "P2621-00",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle Actuator - Throttle valve postion feedback signal error low (Valve, feedback sensor or SC2G)"
+  },
+  {
+    "spn": 51,
+    "fmi": 31,
+    "dtc": "P2101-00",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle Actuator - Throttle valve position control fault - (position error >100% for >1s)"
+  },
+  {
+    "spn": 70,
+    "fmi": 2,
+    "dtc": "P1703-09",
+    "ecu": "Transmission (0x03)",
+    "description": "Hand brake switch fault"
+  },
+  {
+    "spn": 80,
+    "fmi": 18,
+    "dtc": "B1021-7B",
+    "ecu": "Display (0x28)",
+    "description": "Washer Fluid Low Level switch activated"
+  },
+  {
+    "spn": 81,
+    "fmi": 2,
+    "dtc": "U2B0C-86",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - IC1 signal - Estimated DPF inlet pressure value out of range"
+  },
+  {
+    "spn": 81,
+    "fmi": 13,
+    "dtc": "U2B0C-81",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - IC1 message - Incorrect data length"
+  },
+  {
+    "spn": 81,
+    "fmi": 19,
+    "dtc": "U2B0C-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - IC1 message - Time out"
+  },
+  {
+    "spn": 84,
+    "fmi": 2,
+    "dtc": "P0721-29",
+    "ecu": "MECU (0x27)",
+    "description": "Speed sensor signal invalid"
+  },
+  {
+    "spn": 84,
+    "fmi": 3,
+    "dtc": "P0721-12",
+    "ecu": "MECU (0x27)",
+    "description": "Speed sensor - short to battery"
+  },
+  {
+    "spn": 84,
+    "fmi": 3,
+    "dtc": "P0721-17",
+    "ecu": "Transmission (0x03)",
+    "description": "Speed sensor signal above voltage"
+  },
+  {
+    "spn": 84,
+    "fmi": 4,
+    "dtc": "P0721-16",
+    "ecu": "Transmission (0x03)",
+    "description": "Speed sensor signal below voltage"
+  },
+  {
+    "spn": 84,
+    "fmi": 4,
+    "dtc": "P0721-16",
+    "ecu": "MECU (0x27)",
+    "description": "Speed sensor signal below voltage"
+  },
+  {
+    "spn": 84,
+    "fmi": 5,
+    "dtc": "P0720-13",
+    "ecu": "Transmission (0x03)",
+    "description": "Sensor not present, failure in supply or short to ground"
+  },
+  {
+    "spn": 84,
+    "fmi": 9,
+    "dtc": "P062C-87",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Vehicle Speed- Missing Message"
+  },
+  {
+    "spn": 84,
+    "fmi": 9,
+    "dtc": "P062C-87",
+    "ecu": "MECU (0x27)",
+    "description": "Vehicle Speed- Missing Message"
+  },
+  {
+    "spn": 84,
+    "fmi": 19,
+    "dtc": "P062C-86",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Vehicle Speed- Invalid Data Received"
+  },
+  {
+    "spn": 84,
+    "fmi": 19,
+    "dtc": "P062C-86",
+    "ecu": "MECU (0x27)",
+    "description": "Vehicle Speed- Invalid Data Received"
+  },
+  {
+    "spn": 91,
+    "fmi": 9,
+    "dtc": "P0120-87",
+    "ecu": "MECU (0x27)",
+    "description": "Throttle Pedal Percent - PGN 0xF003 missing / SPN91 not available [=0xFF]"
+  },
+  {
+    "spn": 91,
+    "fmi": 19,
+    "dtc": "P0120-86",
+    "ecu": "MECU (0x27)",
+    "description": "Throttle Pedal Percent - SPN91 value deemed invalid"
+  },
+  {
+    "spn": 91,
+    "fmi": 31,
+    "dtc": "P2135-FA",
+    "ecu": "Engine (0x00)",
+    "description": "Foot Pedal Correlation track 1 over track 2 fault detected (>7% difference)"
+  },
+  {
+    "spn": 92,
+    "fmi": 2,
+    "dtc": "P1716-08",
+    "ecu": "Transmission (0x03)",
+    "description": "CAN data unavailable"
+  },
+  {
+    "spn": 92,
+    "fmi": 9,
+    "dtc": "P1716-87",
+    "ecu": "MECU (0x27)",
+    "description": "Engine Load Percent - PGN 0xF003 missing / SPN92 not available [=0xFF]"
+  },
+  {
+    "spn": 92,
+    "fmi": 19,
+    "dtc": "P1716-86",
+    "ecu": "MECU (0x27)",
+    "description": "Engine Load Percent - SPN92 value deemed invalid"
+  },
+  {
+    "spn": 94,
+    "fmi": 0,
+    "dtc": "P0002-A7",
+    "ecu": "Engine (0x00)",
+    "description": "Rail over pressure fault during IMV only control. The rail pressure feedback has exceeded the allowed error above the demand"
+  },
+  {
+    "spn": 94,
+    "fmi": 1,
+    "dtc": "P0002-A6",
+    "ecu": "Engine (0x00)",
+    "description": "Rail under pressure fault during IMV only control. The rail pressure feedback has exceeded the allowed error below the demand"
+  },
+  {
+    "spn": 96,
+    "fmi": 0,
+    "dtc": "P0461-1B",
+    "ecu": "MECU (0x27)",
+    "description": "Fuel Level Sensor Open ( >= 205 Ohms )"
+  },
+  {
+    "spn": 96,
+    "fmi": 1,
+    "dtc": "P0460-7B",
+    "ecu": "Display (0x28)",
+    "description": "No Fuel"
+  },
+  {
+    "spn": 96,
+    "fmi": 19,
+    "dtc": "P1460-86",
+    "ecu": "Display (0x28)",
+    "description": "Fuel Level - Data Invalid"
+  },
+  {
+    "spn": 97,
+    "fmi": 3,
+    "dtc": "P2267-12",
+    "ecu": "Engine (0x00)",
+    "description": "Water in fuel sensor feedback signal SC2VBAT or OC"
+  },
+  {
+    "spn": 97,
+    "fmi": 4,
+    "dtc": "P2266-11",
+    "ecu": "Engine (0x00)",
+    "description": "Water in fuel sensor feedback signal SC2G"
+  },
+  {
+    "spn": 97,
+    "fmi": 9,
+    "dtc": "P2265-87",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Water in Fuel Sensor Circuit Range/Performance - Missing Message"
+  },
+  {
+    "spn": 97,
+    "fmi": 19,
+    "dtc": "P2265-86",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Water in fuel - SPN97 out of valid range (inc error value)"
+  },
+  {
+    "spn": 97,
+    "fmi": 19,
+    "dtc": "P2265-86",
+    "ecu": "Display (0x28)",
+    "description": "Water in Fuel - Data Invalid"
+  },
+  {
+    "spn": 98,
+    "fmi": 1,
+    "dtc": "P250F-21",
+    "ecu": "Display (0x28)",
+    "description": "Engine Oil Level Low"
+  },
+  {
+    "spn": 98,
+    "fmi": 19,
+    "dtc": "P250F-86",
+    "ecu": "Display (0x28)",
+    "description": "Engine Oil Level - Data Invalid"
+  },
+  {
+    "spn": 102,
+    "fmi": 2,
+    "dtc": "U2B0D-86",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - IC1 signal - Intake Manifold Boost pressure value out of range"
+  },
+  {
+    "spn": 105,
+    "fmi": 2,
+    "dtc": "U2B0E-86",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - IC1 signal - Intake Manifold temperature value out of range"
+  },
+  {
+    "spn": 105,
+    "fmi": 3,
+    "dtc": "P0098-12",
+    "ecu": "Engine (0x00)",
+    "description": "TMAP sensor - Intake Plenum Temperature sensor high fault - (Sensor or SC2V / OC)"
+  },
+  {
+    "spn": 105,
+    "fmi": 4,
+    "dtc": "P0097-11",
+    "ecu": "Engine (0x00)",
+    "description": "TMAP sensor - Intake Plenum Temperature sensor low fault - (Sensor or SC2G)"
+  },
+  {
+    "spn": 106,
+    "fmi": 3,
+    "dtc": "P0108-12",
+    "ecu": "Engine (0x00)",
+    "description": "TMAP sensor - Intake Manifold Absolute Pressure sensor signal high fault - (Sensor or SC2V)"
+  },
+  {
+    "spn": 106,
+    "fmi": 4,
+    "dtc": "P0107-11",
+    "ecu": "Engine (0x00)",
+    "description": "TMAP sensor - Intake Manifold Absolute Pressure sensor signal low fault - (Sensor or SC2G)"
+  },
+  {
+    "spn": 106,
+    "fmi": 20,
+    "dtc": "P0106-85",
+    "ecu": "Engine (0x00)",
+    "description": "TMAP sensor - Intake Manifold Absolute Pressure sensor signal drift high fault (>15kPa above Atmospheric)"
+  },
+  {
+    "spn": 106,
+    "fmi": 21,
+    "dtc": "P0106-84",
+    "ecu": "Engine (0x00)",
+    "description": "TMAP sensor - Intake Manifold Absolute Pressure sensor signal drift low fault (>15kPa below Atmospheric)"
+  },
+  {
+    "spn": 107,
+    "fmi": 0,
+    "dtc": "P2280-22",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Air Filter Blocked input active"
+  },
+  {
+    "spn": 107,
+    "fmi": 0,
+    "dtc": "P2280-22",
+    "ecu": "Display (0x28)",
+    "description": "Engine Air Filter Blocked"
+  },
+  {
+    "spn": 107,
+    "fmi": 2,
+    "dtc": "P2280-29",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Air Flow Restriction/Air Leak Between Air Filter and MAF - Signal Invalid"
+  },
+  {
+    "spn": 108,
+    "fmi": 2,
+    "dtc": "P2227-8F",
+    "ecu": "Engine (0x00)",
+    "description": "Atmosp pressure sensor signal noise fault"
+  },
+  {
+    "spn": 108,
+    "fmi": 3,
+    "dtc": "P2229-12",
+    "ecu": "Engine (0x00)",
+    "description": "Atmosp pressure sensor signal high fault"
+  },
+  {
+    "spn": 108,
+    "fmi": 4,
+    "dtc": "P2228-11",
+    "ecu": "Engine (0x00)",
+    "description": "Atmosp pressure sensor signal low fault"
+  },
+  {
+    "spn": 108,
+    "fmi": 11,
+    "dtc": "P2227-FA",
+    "ecu": "Engine (0x00)",
+    "description": "Atmosp pressure sensor crosscheck fault"
+  },
+  {
+    "spn": 110,
+    "fmi": 0,
+    "dtc": "P0115-22",
+    "ecu": "Display (0x28)",
+    "description": "Engine Coolant Over Temperature"
+  },
+  {
+    "spn": 110,
+    "fmi": 3,
+    "dtc": "P0118-12",
+    "ecu": "Engine (0x00)",
+    "description": "Coolant sensor signal high fault - (Sensor or wiring SC2V / OC)"
+  },
+  {
+    "spn": 110,
+    "fmi": 4,
+    "dtc": "P0117-11",
+    "ecu": "Engine (0x00)",
+    "description": "Coolant sensor signal low fault - (Sensor or SC2G)"
+  },
+  {
+    "spn": 110,
+    "fmi": 9,
+    "dtc": "P0116-87",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Engine Coolant Temperature Sensor 1 Circuit Range/Performance - Missing Message"
+  },
+  {
+    "spn": 110,
+    "fmi": 10,
+    "dtc": "P0116-64",
+    "ecu": "Engine (0x00)",
+    "description": "Coolant sensor fault (plausibility)"
+  },
+  {
+    "spn": 110,
+    "fmi": 16,
+    "dtc": "P0115-68",
+    "ecu": "Display (0x28)",
+    "description": "Engine Coolant Temperature High"
+  },
+  {
+    "spn": 110,
+    "fmi": 19,
+    "dtc": "P0116-86",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Engine Coolant Temperature Sensor 1 Circuit Range/Performance - Signal Invalid"
+  },
+  {
+    "spn": 110,
+    "fmi": 19,
+    "dtc": "P0116-86",
+    "ecu": "Display (0x28)",
+    "description": "Engine Coolant Temperature - Data Invalid"
+  },
+  {
+    "spn": 111,
+    "fmi": 1,
+    "dtc": "P2560-21",
+    "ecu": "Display (0x28)",
+    "description": "Engine Coolant Level Low"
+  },
+  {
+    "spn": 116,
+    "fmi": 2,
+    "dtc": "P1704-09",
+    "ecu": "Transmission (0x03)",
+    "description": "Foot brake pressure switch fault"
+  },
+  {
+    "spn": 127,
+    "fmi": 1,
+    "dtc": "P0868-21",
+    "ecu": "Display (0x28)",
+    "description": "Transmission Fluid Pressure Low"
+  },
+  {
+    "spn": 132,
+    "fmi": 3,
+    "dtc": "P0100-12",
+    "ecu": "Engine (0x00)",
+    "description": "Mass Air Flow Sensor - Power supply SC2V"
+  },
+  {
+    "spn": 132,
+    "fmi": 4,
+    "dtc": "P0100-11",
+    "ecu": "Engine (0x00)",
+    "description": "Mass Air Flow Sensor - Power supply SC2G"
+  },
+  {
+    "spn": 156,
+    "fmi": 0,
+    "dtc": "P0088-A5",
+    "ecu": "Engine (0x00)",
+    "description": "Rail over pressure fault during HPV only control (over absolute maximum system pressure limit)"
+  },
+  {
+    "spn": 156,
+    "fmi": 1,
+    "dtc": "P00BA-9C",
+    "ecu": "Engine (0x00)",
+    "description": "Fault set if the rail pressure is too low for injection (excessive fuel pressure build time)"
+  },
+  {
+    "spn": 157,
+    "fmi": 0,
+    "dtc": "P0089-AB",
+    "ecu": "Engine (0x00)",
+    "description": "Rail over pressure fault during rail discharge. The rail pressure feedback has exceeded the allowed error above the demand"
+  },
+  {
+    "spn": 157,
+    "fmi": 1,
+    "dtc": "P0089-AA",
+    "ecu": "Engine (0x00)",
+    "description": "Rail under pressure fault during rail discharge. The rail pressure feedback has exceeded the allowed error below the demand"
+  },
+  {
+    "spn": 157,
+    "fmi": 2,
+    "dtc": "P0190-27",
+    "ecu": "Engine (0x00)",
+    "description": "Rail Pressure Sensor signal gradient fault"
+  },
+  {
+    "spn": 157,
+    "fmi": 3,
+    "dtc": "P0193-12",
+    "ecu": "Engine (0x00)",
+    "description": "Rail Pressure Sensor signal high fault - (Sensor or Signal SC2B/OC / 5VREF/Ground OC)"
+  },
+  {
+    "spn": 157,
+    "fmi": 4,
+    "dtc": "P0192-11",
+    "ecu": "Engine (0x00)",
+    "description": "Rail Pressure Sensor signal low fault - (Sensor or Signal SC2G)"
+  },
+  {
+    "spn": 157,
+    "fmi": 10,
+    "dtc": "P0087-FC",
+    "ecu": "Engine (0x00)",
+    "description": "Rail pressure too low, the system is unable to achieve the target when the fuel tank level is low"
+  },
+  {
+    "spn": 157,
+    "fmi": 15,
+    "dtc": "P0089-A9",
+    "ecu": "Engine (0x00)",
+    "description": "Rail over pressure fault with low fuel tank level. The rail pressure feedback has exceeded the allowed error above the demand"
+  },
+  {
+    "spn": 157,
+    "fmi": 17,
+    "dtc": "P0089-A8",
+    "ecu": "Engine (0x00)",
+    "description": "Rail under pressure fault with low fuel tank level. The rail pressure feedback has exceeded the allowed error below the demand"
+  },
+  {
+    "spn": 157,
+    "fmi": 31,
+    "dtc": "P0093-7A",
+    "ecu": "Engine (0x00)",
+    "description": "Rail Pressure Sensor Signal Drop fault"
+  },
+  {
+    "spn": 168,
+    "fmi": 0,
+    "dtc": "U1913-85",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Supply Voltage Above Normal Operating Range (32V)"
+  },
+  {
+    "spn": 168,
+    "fmi": 1,
+    "dtc": "U1913-84",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Supply Voltage Above Below Normal Operating Range (6.0V for 1s)"
+  },
+  {
+    "spn": 168,
+    "fmi": 3,
+    "dtc": "P0563-00",
+    "ecu": "Engine (0x00)",
+    "description": "Battery Voltage input is detected as above the threshold"
+  },
+  {
+    "spn": 168,
+    "fmi": 3,
+    "dtc": "P0563-17",
+    "ecu": "MECU (0x27)",
+    "description": "Supply Voltage Above Normal Operating Range [>16V]"
+  },
+  {
+    "spn": 168,
+    "fmi": 4,
+    "dtc": "P0562-00",
+    "ecu": "Engine (0x00)",
+    "description": "Battery Voltage input is detected as below the threshold"
+  },
+  {
+    "spn": 168,
+    "fmi": 4,
+    "dtc": "P0562-16",
+    "ecu": "MECU (0x27)",
+    "description": "Supply Voltage Above Below Normal Operating Range [Less than 8V]"
+  },
+  {
+    "spn": 168,
+    "fmi": 4,
+    "dtc": "U1900-16",
+    "ecu": "Livelink (0x4A)",
+    "description": "LIVELINK - VEHICLE VOLTAGE BELOW NORMAL"
+  },
+  {
+    "spn": 168,
+    "fmi": 16,
+    "dtc": "P0563-17",
+    "ecu": "DCU (0x3D)",
+    "description": "High battery voltage"
+  },
+  {
+    "spn": 168,
+    "fmi": 18,
+    "dtc": "P0562-16",
+    "ecu": "DCU (0x3D)",
+    "description": "Low battery voltage"
+  },
+  {
+    "spn": 171,
+    "fmi": 11,
+    "dtc": "P0071-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AMB signal - Ambient Air temperature value out of range"
+  },
+  {
+    "spn": 171,
+    "fmi": 13,
+    "dtc": "P0070-81",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AMB message - Incorrect data length"
+  },
+  {
+    "spn": 171,
+    "fmi": 19,
+    "dtc": "P0070-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AMB message - Time out"
+  },
+  {
+    "spn": 172,
+    "fmi": 3,
+    "dtc": "P0113-12",
+    "ecu": "Engine (0x00)",
+    "description": "Inlet Air Temperature (IAT) sensor signal high fault detected"
+  },
+  {
+    "spn": 172,
+    "fmi": 4,
+    "dtc": "P0112-11",
+    "ecu": "Engine (0x00)",
+    "description": "Inlet Air Temperature (IAT) sensor signal low fault detected"
+  },
+  {
+    "spn": 173,
+    "fmi": 16,
+    "dtc": "P2428-00",
+    "ecu": "Engine (0x00)",
+    "description": "Turbine in temperature sensor signal over temperature (>800°C for longer than 10s or >850°C for longer than 5s)"
+  },
+  {
+    "spn": 174,
+    "fmi": 2,
+    "dtc": "P0181-27",
+    "ecu": "Engine (0x00)",
+    "description": "Fuel temperature sensor gradient fault"
+  },
+  {
+    "spn": 174,
+    "fmi": 3,
+    "dtc": "P0183-12",
+    "ecu": "Engine (0x00)",
+    "description": "Fuel temperature sensor high fault - (Sensor or SC2V / OC)"
+  },
+  {
+    "spn": 174,
+    "fmi": 4,
+    "dtc": "P0182-11",
+    "ecu": "Engine (0x00)",
+    "description": "Fuel temperature sensor low fault - (Sensor or SC2G)"
+  },
+  {
+    "spn": 174,
+    "fmi": 10,
+    "dtc": "P0181-64",
+    "ecu": "Engine (0x00)",
+    "description": "Fuel temperature sensor plausibility fault"
+  },
+  {
+    "spn": 177,
+    "fmi": 0,
+    "dtc": "P0710-22",
+    "ecu": "Display (0x28)",
+    "description": "Transmission Oil Over High"
+  },
+  {
+    "spn": 177,
+    "fmi": 0,
+    "dtc": "P1715-07",
+    "ecu": "Transmission (0x03)",
+    "description": "Oil temp is too high"
+  },
+  {
+    "spn": 190,
+    "fmi": 2,
+    "dtc": "P0727-08",
+    "ecu": "Transmission (0x03)",
+    "description": "Engine speed sensor CAN data unavailable"
+  },
+  {
+    "spn": 190,
+    "fmi": 3,
+    "dtc": "P0726-17",
+    "ecu": "Transmission (0x03)",
+    "description": "Engine speed sensor Short circuit to supply"
+  },
+  {
+    "spn": 190,
+    "fmi": 4,
+    "dtc": "P0726-16",
+    "ecu": "Transmission (0x03)",
+    "description": "Engine speed sensor Out of range. Shorted to low source"
+  },
+  {
+    "spn": 190,
+    "fmi": 5,
+    "dtc": "P0725-13",
+    "ecu": "Transmission (0x03)",
+    "description": "Engine speed sensor signal open circuit"
+  },
+  {
+    "spn": 190,
+    "fmi": 9,
+    "dtc": "P0654-87",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Engine RPM Output Circuit - Missing Message"
+  },
+  {
+    "spn": 190,
+    "fmi": 9,
+    "dtc": "P0654-87",
+    "ecu": "MECU (0x27)",
+    "description": "Engine RPM - PGN 0xF004 missing / SPN190 not available [>=0xFF00]"
+  },
+  {
+    "spn": 190,
+    "fmi": 9,
+    "dtc": "U0100-88",
+    "ecu": "Display (0x28)",
+    "description": "Lost communication with Engine ECU"
+  },
+  {
+    "spn": 190,
+    "fmi": 19,
+    "dtc": "P0321-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - EEC1 signal - Engine Speed value out of range"
+  },
+  {
+    "spn": 190,
+    "fmi": 19,
+    "dtc": "P0654-86",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Engine RPM Output Circuit - Signal Invalid"
+  },
+  {
+    "spn": 190,
+    "fmi": 19,
+    "dtc": "P0654-86",
+    "ecu": "MECU (0x27)",
+    "description": "Engine Speed PRM - SPN190 value deemed invalid [>=Capped Value]"
+  },
+  {
+    "spn": 190,
+    "fmi": 19,
+    "dtc": "P0654-86",
+    "ecu": "Display (0x28)",
+    "description": "Engine Speed Signal - Data Invalid"
+  },
+  {
+    "spn": 191,
+    "fmi": 9,
+    "dtc": "P0720-87",
+    "ecu": "MECU (0x27)",
+    "description": "Output Speed Sensor Circuit - Missing Message"
+  },
+  {
+    "spn": 191,
+    "fmi": 19,
+    "dtc": "P0720-86",
+    "ecu": "MECU (0x27)",
+    "description": "Output Speed Sensor Circuit - Signal Invalid"
+  },
+  {
+    "spn": 237,
+    "fmi": 2,
+    "dtc": "P0610-46",
+    "ecu": "Engine (0x00)",
+    "description": "ECU Variant coding configuration fault - NVM Corrupted"
+  },
+  {
+    "spn": 237,
+    "fmi": 31,
+    "dtc": "P0610-51",
+    "ecu": "Engine (0x00)",
+    "description": "ECU Variant coding configuration fault - Not programmed"
+  },
+  {
+    "spn": 444,
+    "fmi": 4,
+    "dtc": "U1901-16",
+    "ecu": "Livelink (0x4A)",
+    "description": "LIVELINK - INTERNAL VOLTAGE BELOW NORMAL"
+  },
+  {
+    "spn": 523,
+    "fmi": 9,
+    "dtc": "P171D-87",
+    "ecu": "MECU (0x27)",
+    "description": "Transmission Current Gear - Missing Message"
+  },
+  {
+    "spn": 523,
+    "fmi": 9,
+    "dtc": "U0103-87",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Transmission Current Gear Data - Missing Message"
+  },
+  {
+    "spn": 523,
+    "fmi": 19,
+    "dtc": "P171D-86",
+    "ecu": "MECU (0x27)",
+    "description": "Transmission Current Gear - Signal Invalid"
+  },
+  {
+    "spn": 523,
+    "fmi": 31,
+    "dtc": "P1893-29",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Transmission Current Gear Data - Missing Message"
+  },
+  {
+    "spn": 524,
+    "fmi": 9,
+    "dtc": "P1700-87",
+    "ecu": "MECU (0x27)",
+    "description": "Transmission Selected Gear - Missing Message"
+  },
+  {
+    "spn": 524,
+    "fmi": 19,
+    "dtc": "P1700-86",
+    "ecu": "MECU (0x27)",
+    "description": "Transmission Selected Gear - Signal Invalid"
+  },
+  {
+    "spn": 544,
+    "fmi": 2,
+    "dtc": "U2B04-86",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - EC1 signal - Engine Reference Torque value out of range"
+  },
+  {
+    "spn": 573,
+    "fmi": 9,
+    "dtc": "P170B-87",
+    "ecu": "MECU (0x27)",
+    "description": "Torque Convertor Lock Up - Missing Message"
+  },
+  {
+    "spn": 573,
+    "fmi": 11,
+    "dtc": "P170B-01",
+    "ecu": "Transmission (0x03)",
+    "description": "LUC solenoid electrical fault"
+  },
+  {
+    "spn": 573,
+    "fmi": 19,
+    "dtc": "P170B-86",
+    "ecu": "MECU (0x27)",
+    "description": "Torque Convertor Lock Up - Signal Invalid"
+  },
+  {
+    "spn": 611,
+    "fmi": 19,
+    "dtc": "P060C-00",
+    "ecu": "DCU (0x3D)",
+    "description": "DCU software reset performed"
+  },
+  {
+    "spn": 612,
+    "fmi": 19,
+    "dtc": "P060C-94",
+    "ecu": "DCU (0x3D)",
+    "description": "DCU software reset performed"
+  },
+  {
+    "spn": 628,
+    "fmi": 12,
+    "dtc": "U1918-96",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Immobiliser Internal Fault (Memory Checksum Failure)"
+  },
+  {
+    "spn": 629,
+    "fmi": 12,
+    "dtc": "P060B-49",
+    "ecu": "Engine (0x00)",
+    "description": "Analogue to digital converter inside ECU - Global for all sensor inputs"
+  },
+  {
+    "spn": 630,
+    "fmi": 19,
+    "dtc": "P060C-41",
+    "ecu": "DCU (0x3D)",
+    "description": "DCU software reset performed"
+  },
+  {
+    "spn": 630,
+    "fmi": 31,
+    "dtc": "P0602-00",
+    "ecu": "Engine (0x00)",
+    "description": "RAM corruption affecting Injector C2I data"
+  },
+  {
+    "spn": 636,
+    "fmi": 2,
+    "dtc": "P0371-66",
+    "ecu": "Engine (0x00)",
+    "description": "Crank shaft sensor - signal is too close to the previous one"
+  },
+  {
+    "spn": 636,
+    "fmi": 31,
+    "dtc": "P0336-85",
+    "ecu": "Engine (0x00)",
+    "description": "Crank shaft sensor - signal overspeed"
+  },
+  {
+    "spn": 637,
+    "fmi": 2,
+    "dtc": "P0341-FD",
+    "ecu": "Engine (0x00)",
+    "description": "Cam shaft sensor - signal drift higher than threshold"
+  },
+  {
+    "spn": 637,
+    "fmi": 31,
+    "dtc": "P0341-99",
+    "ecu": "Engine (0x00)",
+    "description": "Cam shaft sensor - signal last learnt value is outside of limits"
+  },
+  {
+    "spn": 651,
+    "fmi": 5,
+    "dtc": "P0201-13",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 1 - Injector 0 Open Circuit fault (OC)"
+  },
+  {
+    "spn": 652,
+    "fmi": 5,
+    "dtc": "P0202-13",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 2 - Injector 3 Open Circuit fault (OC)"
+  },
+  {
+    "spn": 653,
+    "fmi": 5,
+    "dtc": "P0203-13",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 3 - Injector 1 Open Circuit fault (OC)"
+  },
+  {
+    "spn": 654,
+    "fmi": 5,
+    "dtc": "P0204-13",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 4 - Injector 2 Open Circuit fault (OC)"
+  },
+  {
+    "spn": 677,
+    "fmi": 3,
+    "dtc": "P0615-12",
+    "ecu": "Engine (0x00)",
+    "description": "Start Inhibit Relay - Low side drive (LSD) detected as Short Circuit to Battery Voltage (SC2V)"
+  },
+  {
+    "spn": 677,
+    "fmi": 4,
+    "dtc": "P0615-11",
+    "ecu": "Engine (0x00)",
+    "description": "Start Inhibit Relay - Low side drive (LSD) detected as Short Circuit to Ground (SC2G)"
+  },
+  {
+    "spn": 677,
+    "fmi": 5,
+    "dtc": "P0615-13",
+    "ecu": "Engine (0x00)",
+    "description": "Start Inhibit Relay - (12V supply to relay coil missing, relay coil or Low side drive from ECU is OC)"
+  },
+  {
+    "spn": 679,
+    "fmi": 3,
+    "dtc": "P0092-12",
+    "ecu": "Engine (0x00)",
+    "description": "HPV (LSD) short circuit to Battery circuit (SC2VBATT) fault is detected"
+  },
+  {
+    "spn": 679,
+    "fmi": 4,
+    "dtc": "P0091-11",
+    "ecu": "Engine (0x00)",
+    "description": "HPV (LSD) short circuit to Ground circuit (SC2G) fault is detected"
+  },
+  {
+    "spn": 679,
+    "fmi": 5,
+    "dtc": "P0090-13",
+    "ecu": "Engine (0x00)",
+    "description": "HPV driver signal open circuit (OC) fault is detected"
+  },
+  {
+    "spn": 682,
+    "fmi": 2,
+    "dtc": "P1717-08",
+    "ecu": "Transmission (0x03)",
+    "description": "CAN data unavailable"
+  },
+  {
+    "spn": 701,
+    "fmi": 3,
+    "dtc": "U1910-17",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Relay 1 Failure - voltage detected when relay off"
+  },
+  {
+    "spn": 701,
+    "fmi": 4,
+    "dtc": "U1910-16",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Relay 1 Failure - no voltage detected when relay on"
+  },
+  {
+    "spn": 702,
+    "fmi": 3,
+    "dtc": "U1911-17",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Relay 2 Failure - voltage detected when relay off"
+  },
+  {
+    "spn": 702,
+    "fmi": 4,
+    "dtc": "U1911-16",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Relay 2 Failure - no voltage detected when relay on"
+  },
+  {
+    "spn": 703,
+    "fmi": 3,
+    "dtc": "U1912-17",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Relay 3 Failure - voltage detected when relay off"
+  },
+  {
+    "spn": 703,
+    "fmi": 4,
+    "dtc": "U1912-16",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Relay 3 Failure - no voltage detected when relay on"
+  },
+  {
+    "spn": 725,
+    "fmi": 19,
+    "dtc": "P0350-02",
+    "ecu": "DCU (0x3D)",
+    "description": "Error monitoring for system protection based on ignition switch input"
+  },
+  {
+    "spn": 974,
+    "fmi": 9,
+    "dtc": "P2120-87",
+    "ecu": "MECU (0x27)",
+    "description": "Hand Throttle Percent - PGN 0xF003 missing / SPN974 not available [=0xFF]"
+  },
+  {
+    "spn": 974,
+    "fmi": 19,
+    "dtc": "P2120-86",
+    "ecu": "MECU (0x27)",
+    "description": "Hand Throttle Percent - SPN974 value deemed invalid"
+  },
+  {
+    "spn": 974,
+    "fmi": 31,
+    "dtc": "P2138-FA",
+    "ecu": "Engine (0x00)",
+    "description": "Hand Throttle Corrolation track 1 over track 2 fault detected (>7% difference)"
+  },
+  {
+    "spn": 1075,
+    "fmi": 3,
+    "dtc": "P0629-12",
+    "ecu": "Engine (0x00)",
+    "description": "Fuel Lift Pump relay - Low side drive (LSD) detected as Short Circuit to Battery Voltage (SC2V)"
+  },
+  {
+    "spn": 1075,
+    "fmi": 4,
+    "dtc": "P0628-11",
+    "ecu": "Engine (0x00)",
+    "description": "Fuel Lift Pump relay - Low side drive (LSD) detected as Short Circuit to Ground (SC2G)"
+  },
+  {
+    "spn": 1075,
+    "fmi": 5,
+    "dtc": "P0627-13",
+    "ecu": "Engine (0x00)",
+    "description": "Fuel Lift Pump relay - (12V supply to relay coil missing, relay coil or LSD from ECU is OC)"
+  },
+  {
+    "spn": 1076,
+    "fmi": 8,
+    "dtc": "P0004-03",
+    "ecu": "Engine (0x00)",
+    "description": "Rail pressure control fault by the IMV. Occurs when the PWM is clamped by a high value"
+  },
+  {
+    "spn": 1081,
+    "fmi": 9,
+    "dtc": "P0381-87",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Glow Plug/Heater Indicator Circuit - Missing Message"
+  },
+  {
+    "spn": 1081,
+    "fmi": 19,
+    "dtc": "P0381-86",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Glow Plug/Heater Indicator Circuit – Signal Invalid"
+  },
+  {
+    "spn": 1081,
+    "fmi": 19,
+    "dtc": "P0381-86",
+    "ecu": "Display (0x28)",
+    "description": "Wait to Start - Data Invalid"
+  },
+  {
+    "spn": 1127,
+    "fmi": 21,
+    "dtc": "P0299-00",
+    "ecu": "Engine (0x00)",
+    "description": "Turbo High Pressure System - Turbo Underboost condition detected"
+  },
+  {
+    "spn": 1180,
+    "fmi": 3,
+    "dtc": "P0546-12",
+    "ecu": "Engine (0x00)",
+    "description": "Turbine in temperature (T3) sensor - signal high fault (Sensor or SC2V / OC)"
+  },
+  {
+    "spn": 1180,
+    "fmi": 4,
+    "dtc": "P0545-11",
+    "ecu": "Engine (0x00)",
+    "description": "Turbine in temperature (T3) sensor - signal low fault (Sensor or SC2G)"
+  },
+  {
+    "spn": 1209,
+    "fmi": 3,
+    "dtc": "P0471-12",
+    "ecu": "Engine (0x00)",
+    "description": "Exhaust manifold pressure (P3) sensor - signal high fault - (Sensor or SC2V)"
+  },
+  {
+    "spn": 1209,
+    "fmi": 4,
+    "dtc": "P0470-11",
+    "ecu": "Engine (0x00)",
+    "description": "Exhaust manifold pressure (P3) sensor - signal low fault - (Sensor or SC2G)"
+  },
+  {
+    "spn": 1209,
+    "fmi": 10,
+    "dtc": "P0471-64",
+    "ecu": "Engine (0x00)",
+    "description": "Exhaust manifold pressure (P3) signal plausibility fault"
+  },
+  {
+    "spn": 1209,
+    "fmi": 20,
+    "dtc": "P0471-24",
+    "ecu": "Engine (0x00)",
+    "description": "Exhaust manifold pressure (P3) sensor - signal drift high fault (>20kPa above Atmospheric)"
+  },
+  {
+    "spn": 1209,
+    "fmi": 21,
+    "dtc": "P0471-23",
+    "ecu": "Engine (0x00)",
+    "description": "Exhaust manifold pressure (P3) sensor - signal drift low fault (>20kPa below Atmospheric)"
+  },
+  {
+    "spn": 1221,
+    "fmi": 31,
+    "dtc": "P061B-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Detected a Zero Torque Monitoring fault (Pulse detection at foot-off condition)"
+  },
+  {
+    "spn": 1440,
+    "fmi": 19,
+    "dtc": "U0105-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - PROSCR2 signal - Total engine injection quantity value out of range"
+  },
+  {
+    "spn": 1485,
+    "fmi": 7,
+    "dtc": "P0685-71",
+    "ecu": "Engine (0x00)",
+    "description": "Main ECU Power hold relay stuck"
+  },
+  {
+    "spn": 1485,
+    "fmi": 14,
+    "dtc": "P0685-00",
+    "ecu": "Engine (0x00)",
+    "description": "Main ECU Power hold relay unexpected low state"
+  },
+  {
+    "spn": 1487,
+    "fmi": 9,
+    "dtc": "U024A-87",
+    "ecu": "MECU (0x27)",
+    "description": "Illumination Brightness - PGN 0xD000 missing"
+  },
+  {
+    "spn": 1487,
+    "fmi": 19,
+    "dtc": "U024A-86",
+    "ecu": "MECU (0x27)",
+    "description": "Illumination Brightness - SPN1487 value deemed invalid"
+  },
+  {
+    "spn": 1487,
+    "fmi": 31,
+    "dtc": "U024A-87",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Display Illumination – Message Timeout"
+  },
+  {
+    "spn": 1612,
+    "fmi": 3,
+    "dtc": "P062D-12",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinders 1&4 - Injector Bank 0 fault shorted to Battery (SC2VBATT)"
+  },
+  {
+    "spn": 1612,
+    "fmi": 6,
+    "dtc": "P062D-11",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinders 1&4 - Injector Bank 0 fault, shorted to Ground (SC2G)"
+  },
+  {
+    "spn": 1613,
+    "fmi": 3,
+    "dtc": "P062E-12",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinders 2&3 - Injector Bank 1 fault shorted to Battery (SC2VBATT)"
+  },
+  {
+    "spn": 1613,
+    "fmi": 6,
+    "dtc": "P062E-11",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinders 2&3 - Injector Bank 1 fault shorted to Ground (SC2G)"
+  },
+  {
+    "spn": 1714,
+    "fmi": 2,
+    "dtc": "B00B7-29",
+    "ecu": "MECU (0x27)",
+    "description": "Both Front and Rear seat switches active simultaneously"
+  },
+  {
+    "spn": 1761,
+    "fmi": 1,
+    "dtc": "P203F-7B",
+    "ecu": "Display (0x28)",
+    "description": "DEF Critically Low"
+  },
+  {
+    "spn": 1761,
+    "fmi": 1,
+    "dtc": "P203F-7B",
+    "ecu": "DCU (0x3D)",
+    "description": "DEF Tank level low and empty"
+  },
+  {
+    "spn": 1761,
+    "fmi": 9,
+    "dtc": "P203A-87",
+    "ecu": "Display (0x28)",
+    "description": "Lost Communication with After Treatment ECU"
+  },
+  {
+    "spn": 1761,
+    "fmi": 16,
+    "dtc": "P203B-22",
+    "ecu": "DCU (0x3D)",
+    "description": "Diesel Exhaust Fluid Level physical signal above maximum limit detected by Tank head unit"
+  },
+  {
+    "spn": 1761,
+    "fmi": 18,
+    "dtc": "P203F-21",
+    "ecu": "DCU (0x3D)",
+    "description": "Diesel Exhaust Fluid Level physical signal below minimum limit detected by Tank head unit"
+  },
+  {
+    "spn": 1761,
+    "fmi": 19,
+    "dtc": "P203A-86",
+    "ecu": "Display (0x28)",
+    "description": "DEF Level - Data Invalid"
+  },
+  {
+    "spn": 1761,
+    "fmi": 19,
+    "dtc": "P203B-86",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1T1I signal - Diesel Exhaust Fluid Tank Level value out of range"
+  },
+  {
+    "spn": 1762,
+    "fmi": 3,
+    "dtc": "P0935-17",
+    "ecu": "MECU (0x27)",
+    "description": "Pressure Sensor Voltage Above Normal Operating Range [More than 4.75V]"
+  },
+  {
+    "spn": 1762,
+    "fmi": 4,
+    "dtc": "P0934-16",
+    "ecu": "MECU (0x27)",
+    "description": "Pressure Sensor Voltage Below Normal Operating Range [Less than 0.25V]"
+  },
+  {
+    "spn": 2392,
+    "fmi": 11,
+    "dtc": "P170D-01",
+    "ecu": "Transmission (0x03)",
+    "description": "Reverse lamp electrical fault"
+  },
+  {
+    "spn": 2612,
+    "fmi": 3,
+    "dtc": "P170F-17",
+    "ecu": "MECU (0x27)",
+    "description": "2WD Solenoid Circuit - Shorted to High Source [Vbatt]"
+  },
+  {
+    "spn": 2612,
+    "fmi": 4,
+    "dtc": "P170F-16",
+    "ecu": "MECU (0x27)",
+    "description": "2WD Solenoid Circuit - Shorted To Low Source [Ground]"
+  },
+  {
+    "spn": 2612,
+    "fmi": 5,
+    "dtc": "P170F-13",
+    "ecu": "MECU (0x27)",
+    "description": "2WD Solenoid Circuit - Circuit Open"
+  },
+  {
+    "spn": 2612,
+    "fmi": 11,
+    "dtc": "P170F-01",
+    "ecu": "Transmission (0x03)",
+    "description": "4WD solenoid electrical fault"
+  },
+  {
+    "spn": 2630,
+    "fmi": 3,
+    "dtc": "P007D-12",
+    "ecu": "Engine (0x00)",
+    "description": "Intercooler out temperature sensor signal high fault - (Sensor or SC2V / OC)"
+  },
+  {
+    "spn": 2630,
+    "fmi": 4,
+    "dtc": "P007C-11",
+    "ecu": "Engine (0x00)",
+    "description": "Intercooler out temperature sensor signal low fault - (Sensor or SC2G)"
+  },
+  {
+    "spn": 2634,
+    "fmi": 14,
+    "dtc": "P20EA-72",
+    "ecu": "DCU (0x3D)",
+    "description": "DCU relay early opening"
+  },
+  {
+    "spn": 2634,
+    "fmi": 31,
+    "dtc": "P20EB-71",
+    "ecu": "DCU (0x3D)",
+    "description": "DCU relay stuck"
+  },
+  {
+    "spn": 2659,
+    "fmi": 1,
+    "dtc": "P0401-9D",
+    "ecu": "Engine (0x00)",
+    "description": "EGR High Pressure System - EGR low flow detected (Severe)"
+  },
+  {
+    "spn": 2659,
+    "fmi": 18,
+    "dtc": "P0401-9C",
+    "ecu": "Engine (0x00)",
+    "description": "EGR High Pressure System - EGR low flow detected (Moderate)"
+  },
+  {
+    "spn": 2791,
+    "fmi": 2,
+    "dtc": "P0403-1C",
+    "ecu": "Engine (0x00)",
+    "description": "EGR valve H-bridge drive supply voltage out of range"
+  },
+  {
+    "spn": 2791,
+    "fmi": 3,
+    "dtc": "P0403-12",
+    "ecu": "Engine (0x00)",
+    "description": "EGR valve H-bridge drive short circuit to battery on positive side"
+  },
+  {
+    "spn": 2791,
+    "fmi": 4,
+    "dtc": "P0405-11",
+    "ecu": "Engine (0x00)",
+    "description": "EGR valve H-bridge drive short circuit to ground on negative side"
+  },
+  {
+    "spn": 2791,
+    "fmi": 5,
+    "dtc": "P0403-13",
+    "ecu": "Engine (0x00)",
+    "description": "EGR valve H-bridge drive open circuit"
+  },
+  {
+    "spn": 2791,
+    "fmi": 16,
+    "dtc": "P0403-98",
+    "ecu": "Engine (0x00)",
+    "description": "EGR valve H-bridge drive temp >165°C"
+  },
+  {
+    "spn": 2791,
+    "fmi": 31,
+    "dtc": "P0403-00",
+    "ecu": "Engine (0x00)",
+    "description": "EGR High Pressure System - EGR valve position control fault - (position error >10% for >3s)"
+  },
+  {
+    "spn": 2808,
+    "fmi": 0,
+    "dtc": "U1916-85",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Key / Keypad Code Memory Full"
+  },
+  {
+    "spn": 2808,
+    "fmi": 13,
+    "dtc": "U1916-56",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Keypad System - Invalid Keypad Code Entered"
+  },
+  {
+    "spn": 2850,
+    "fmi": 31,
+    "dtc": "U1915-09",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Transponder System - Antenna Fault"
+  },
+  {
+    "spn": 2899,
+    "fmi": 3,
+    "dtc": "P0384-12",
+    "ecu": "Engine (0x00)",
+    "description": "Glow Plug Relay - Low side drive (LSD) detected as Short Circuit to Battery Voltage (SC2V)"
+  },
+  {
+    "spn": 2899,
+    "fmi": 4,
+    "dtc": "P0383-11",
+    "ecu": "Engine (0x00)",
+    "description": "Glow Plug Relay - Low side drive (LSD) detected as Short Circuit to Ground (SC2G)"
+  },
+  {
+    "spn": 2899,
+    "fmi": 5,
+    "dtc": "P0380-13",
+    "ecu": "Engine (0x00)",
+    "description": "Glow Plug Relay - (12V supply to relay coil missing, relay coil or LSD from ECU is OC)"
+  },
+  {
+    "spn": 2900,
+    "fmi": 11,
+    "dtc": "P170C-01",
+    "ecu": "Transmission (0x03)",
+    "description": "Neutral start electrical fault"
+  },
+  {
+    "spn": 2904,
+    "fmi": 31,
+    "dtc": "P0602-57",
+    "ecu": "Engine (0x00)",
+    "description": "ECU Production software not compatible with ECU hardware (Replace ECU for C1 sample)"
+  },
+  {
+    "spn": 3031,
+    "fmi": 3,
+    "dtc": "P205D-17",
+    "ecu": "DCU (0x3D)",
+    "description": "DEF Tank temperature signal voltage above maximum limit"
+  },
+  {
+    "spn": 3031,
+    "fmi": 4,
+    "dtc": "P205C-16",
+    "ecu": "DCU (0x3D)",
+    "description": "DEF Tank temperature signal voltage below minimum limit"
+  },
+  {
+    "spn": 3031,
+    "fmi": 11,
+    "dtc": "P205B-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Error to indicate over heating of DEF Tank"
+  },
+  {
+    "spn": 3031,
+    "fmi": 13,
+    "dtc": "P205E-81",
+    "ecu": "DCU (0x3D)",
+    "description": "Error with DEF Tank temperature signal via CAN"
+  },
+  {
+    "spn": 3031,
+    "fmi": 19,
+    "dtc": "P205E-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1T1I signal - Diesel Exhaust Fluid Tank temperature value out of range"
+  },
+  {
+    "spn": 3031,
+    "fmi": 31,
+    "dtc": "P205B-06",
+    "ecu": "DCU (0x3D)",
+    "description": "Error in increase of DEF Tank temperature"
+  },
+  {
+    "spn": 3216,
+    "fmi": 5,
+    "dtc": "P2200-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Upstream NOx sensor open circuit"
+  },
+  {
+    "spn": 3216,
+    "fmi": 19,
+    "dtc": "U059E-93",
+    "ecu": "Engine (0x00)",
+    "description": "CAN bus - AT1IG1 signal - NOx concentration from upstream NOx sensor value out of range at ECU"
+  },
+  {
+    "spn": 3216,
+    "fmi": 19,
+    "dtc": "U059E-93",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1I1 signal - NOx concentration from upstream NOx sensor value out of range"
+  },
+  {
+    "spn": 3216,
+    "fmi": 31,
+    "dtc": "P2200-02",
+    "ecu": "DCU (0x3D)",
+    "description": "Upstream NOx sensor short circuit to gnd or batt"
+  },
+  {
+    "spn": 3218,
+    "fmi": 0,
+    "dtc": "P2200-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Upstream NOx sensor wire diagnosis-error in voltage supply"
+  },
+  {
+    "spn": 3218,
+    "fmi": 19,
+    "dtc": "U059E-84",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1I1 signal - power signal status from upstream NOx sensor value out of range"
+  },
+  {
+    "spn": 3219,
+    "fmi": 19,
+    "dtc": "U059E-00",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1I1 signal - temp signal status from downstream NOx sensor value out of range"
+  },
+  {
+    "spn": 3220,
+    "fmi": 19,
+    "dtc": "U059E-97",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1I1 signal - NOx signal status from upstream NOx sensor value out of range"
+  },
+  {
+    "spn": 3221,
+    "fmi": 31,
+    "dtc": "U059E-08",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1I1 signal - O2 signal status from upstream NOx sensor value out of range"
+  },
+  {
+    "spn": 3222,
+    "fmi": 11,
+    "dtc": "P2209-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Upstream NOx sensor heater not available"
+  },
+  {
+    "spn": 3222,
+    "fmi": 14,
+    "dtc": "P2209-02",
+    "ecu": "DCU (0x3D)",
+    "description": "Upstream NOx sensor heater not heated quickly"
+  },
+  {
+    "spn": 3224,
+    "fmi": 19,
+    "dtc": "U0401-61",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - PROSCR2 signal - Model value for NOx Concentration upstream value out of range"
+  },
+  {
+    "spn": 3226,
+    "fmi": 5,
+    "dtc": "P2201-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Downstream NOx sensor open circuit"
+  },
+  {
+    "spn": 3226,
+    "fmi": 19,
+    "dtc": "U059F-93",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1O1 signal - NOx concentration from downstream NOx sensor value out of range"
+  },
+  {
+    "spn": 3226,
+    "fmi": 31,
+    "dtc": "P2201-1C",
+    "ecu": "DCU (0x3D)",
+    "description": "Downstream NOx sensor short circuit to gnd or batt"
+  },
+  {
+    "spn": 3228,
+    "fmi": 11,
+    "dtc": "P2201-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Downstream NOx sensor wire diagnosis-error in voltage supply"
+  },
+  {
+    "spn": 3228,
+    "fmi": 19,
+    "dtc": "U059F-84",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1O1 signal - power signal status from downstream NOx sensor value out of range"
+  },
+  {
+    "spn": 3229,
+    "fmi": 19,
+    "dtc": "U059F-00",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1O1 signal - temp signal status from upstream NOx sensor value out of range"
+  },
+  {
+    "spn": 3230,
+    "fmi": 19,
+    "dtc": "U059F-97",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1O1 signal - NOx signal status from downstream NOx sensor value out of range"
+  },
+  {
+    "spn": 3231,
+    "fmi": 31,
+    "dtc": "U059F-08",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1O1 signal - O2 signal status from downstream NOx sensor value out of range"
+  },
+  {
+    "spn": 3232,
+    "fmi": 11,
+    "dtc": "P2208-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Downstream NOx sensor heater not available"
+  },
+  {
+    "spn": 3232,
+    "fmi": 14,
+    "dtc": "P2208-02",
+    "ecu": "DCU (0x3D)",
+    "description": "Downstream NOx sensor heater not heated quickly"
+  },
+  {
+    "spn": 3236,
+    "fmi": 2,
+    "dtc": "P2413-86",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - EEC3 signal - Exhaust gas mass flow value out of range"
+  },
+  {
+    "spn": 3242,
+    "fmi": 2,
+    "dtc": "P2084-8F",
+    "ecu": "Engine (0x00)",
+    "description": "DPF In temperature sensor signal noise fault"
+  },
+  {
+    "spn": 3242,
+    "fmi": 3,
+    "dtc": "P2033-12",
+    "ecu": "Engine (0x00)",
+    "description": "DPF In temperature sensor signal high fault - (Sensor or SC2V / OC)"
+  },
+  {
+    "spn": 3242,
+    "fmi": 4,
+    "dtc": "P2032-11",
+    "ecu": "Engine (0x00)",
+    "description": "DPF In temperature sensor signal low fault - (Sensor or SC2G)"
+  },
+  {
+    "spn": 3242,
+    "fmi": 10,
+    "dtc": "P2084-64",
+    "ecu": "Engine (0x00)",
+    "description": "DPF In temperature sensor signal plausibility fault"
+  },
+  {
+    "spn": 3242,
+    "fmi": 11,
+    "dtc": "P20E2-FA",
+    "ecu": "Engine (0x00)",
+    "description": "DPF In temperature sensor cross check fault, suspect sensor fitment location incorrect"
+  },
+  {
+    "spn": 3246,
+    "fmi": 2,
+    "dtc": "P242B-8F",
+    "ecu": "Engine (0x00)",
+    "description": "DPF Out temperature sensor signal noise fault"
+  },
+  {
+    "spn": 3246,
+    "fmi": 3,
+    "dtc": "P242D-00",
+    "ecu": "Engine (0x00)",
+    "description": "DPF Out temperature sensor signal high fault - (Sensor or SC2V / OC)"
+  },
+  {
+    "spn": 3246,
+    "fmi": 4,
+    "dtc": "P242C-00",
+    "ecu": "Engine (0x00)",
+    "description": "DPF Out temperature sensor signal low fault - (Sesnor or SC2G)"
+  },
+  {
+    "spn": 3246,
+    "fmi": 10,
+    "dtc": "P242B-64",
+    "ecu": "Engine (0x00)",
+    "description": "DPF Out temperature sensor signal plausibility fault"
+  },
+  {
+    "spn": 3246,
+    "fmi": 11,
+    "dtc": "P20E3-FA",
+    "ecu": "Engine (0x00)",
+    "description": "DPF Out temperature sensor cross check fault, suspect sensor fitment location incorrect"
+  },
+  {
+    "spn": 3246,
+    "fmi": 13,
+    "dtc": "U2B07-81",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1OG2 message - Incorrect data length"
+  },
+  {
+    "spn": 3246,
+    "fmi": 19,
+    "dtc": "U2B07-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1OG2 message - Time out"
+  },
+  {
+    "spn": 3251,
+    "fmi": 10,
+    "dtc": "P2453-64",
+    "ecu": "Engine (0x00)",
+    "description": "DPF Delta pressure sensor signal plausibility fault detected"
+  },
+  {
+    "spn": 3251,
+    "fmi": 31,
+    "dtc": "P2453-87",
+    "ecu": "Engine (0x00)",
+    "description": "Differential pressure SENT sensor - Sensor disconnected or wiring OC"
+  },
+  {
+    "spn": 3253,
+    "fmi": 10,
+    "dtc": "P2453-99",
+    "ecu": "Engine (0x00)",
+    "description": "DPF Delta Pressure sensor offset deviation fault"
+  },
+  {
+    "spn": 3361,
+    "fmi": 0,
+    "dtc": "P202E-4B",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on dosing valve driver over temperature"
+  },
+  {
+    "spn": 3361,
+    "fmi": 3,
+    "dtc": "P202E-12",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on dosing valve short circuit to battery"
+  },
+  {
+    "spn": 3361,
+    "fmi": 4,
+    "dtc": "P202E-14",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on dosing valve short to ground or open circuit"
+  },
+  {
+    "spn": 3361,
+    "fmi": 5,
+    "dtc": "P202E-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on dosing valve short circuit to battery on high side or open load"
+  },
+  {
+    "spn": 3361,
+    "fmi": 11,
+    "dtc": "P202E-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on dosing valve short circuit"
+  },
+  {
+    "spn": 3363,
+    "fmi": 0,
+    "dtc": "P209F-4B",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for over temperature of DEF Tank heater actuator powerstage"
+  },
+  {
+    "spn": 3363,
+    "fmi": 3,
+    "dtc": "P202C-15",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to battery of DEF Tank heater actuator powerstage"
+  },
+  {
+    "spn": 3363,
+    "fmi": 5,
+    "dtc": "P202A-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for open load of DEF Tank heater actuator powerstage"
+  },
+  {
+    "spn": 3363,
+    "fmi": 6,
+    "dtc": "P202B-14",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to ground of DEF Tank heater actuator powerstage"
+  },
+  {
+    "spn": 3364,
+    "fmi": 19,
+    "dtc": "P207F-87",
+    "ecu": "DCU (0x3D)",
+    "description": "Diesel Exhaust Fluid property error detected by the Tank head unit"
+  },
+  {
+    "spn": 3470,
+    "fmi": 2,
+    "dtc": "P0045-1C",
+    "ecu": "Engine (0x00)",
+    "description": "Turbocharger H-bridge drive supply voltage out of range"
+  },
+  {
+    "spn": 3470,
+    "fmi": 3,
+    "dtc": "P0048-12",
+    "ecu": "Engine (0x00)",
+    "description": "Turbocharger H-bridge drive short circuit to Battery on negative side"
+  },
+  {
+    "spn": 3470,
+    "fmi": 4,
+    "dtc": "P0047-11",
+    "ecu": "Engine (0x00)",
+    "description": "Turbocharger H-bridge drive short circuit to Ground on negative side"
+  },
+  {
+    "spn": 3470,
+    "fmi": 5,
+    "dtc": "P0045-13",
+    "ecu": "Engine (0x00)",
+    "description": "Turbocharger H-bridge drive open circuit"
+  },
+  {
+    "spn": 3470,
+    "fmi": 16,
+    "dtc": "P0045-98",
+    "ecu": "Engine (0x00)",
+    "description": "Turbo High Pressure System - Turbo H-Bridge driver in ECU fault: Over temperature detected"
+  },
+  {
+    "spn": 3470,
+    "fmi": 31,
+    "dtc": "P0033-00",
+    "ecu": "Engine (0x00)",
+    "description": "Turbo High Pressure System - Turbo actuator position control fault - (position error >13.5% for >3s)"
+  },
+  {
+    "spn": 3509,
+    "fmi": 3,
+    "dtc": "P0643-17",
+    "ecu": "MECU (0x27)",
+    "description": "Sensor Supply Voltage Above Normal Operating Range [ More than 5.5V]"
+  },
+  {
+    "spn": 3509,
+    "fmi": 4,
+    "dtc": "P0642-16",
+    "ecu": "MECU (0x27)",
+    "description": "Sensor Supply Voltage Below Normal Operating Range [Less than 4.5V]"
+  },
+  {
+    "spn": 3509,
+    "fmi": 19,
+    "dtc": "P06A6-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Sensor supply 1 monitoring error through DCU"
+  },
+  {
+    "spn": 3510,
+    "fmi": 19,
+    "dtc": "P06A7-00",
+    "ecu": "DCU (0x3D)",
+    "description": "DCU memory read error"
+  },
+  {
+    "spn": 3513,
+    "fmi": 19,
+    "dtc": "P2043-86",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - A1DEFI signal - Diesel Exhaust Fluid temperature 2 value out of range"
+  },
+  {
+    "spn": 3516,
+    "fmi": 19,
+    "dtc": "P207F-86",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - A1DEFI signal - Diesel Exhaust Fluid concentration value out of range"
+  },
+  {
+    "spn": 3521,
+    "fmi": 13,
+    "dtc": "P203B-81",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - A1DEFI message from Tank head unit - Incorrect data length"
+  },
+  {
+    "spn": 3521,
+    "fmi": 19,
+    "dtc": "P203B-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - A1DEFI message from Tank head unit - Time out"
+  },
+  {
+    "spn": 3532,
+    "fmi": 13,
+    "dtc": "P2043-81",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1T1I message from Tank head unit - Incorrect data length"
+  },
+  {
+    "spn": 3532,
+    "fmi": 19,
+    "dtc": "P2043-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1T1I message from Tank head unit - Time out"
+  },
+  {
+    "spn": 3543,
+    "fmi": 19,
+    "dtc": "U0401-86",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - PROSCR2 signal - Engine operation status value out of range"
+  },
+  {
+    "spn": 3675,
+    "fmi": 3,
+    "dtc": "P2565-00",
+    "ecu": "Engine (0x00)",
+    "description": "Turbo High Pressure System - Turbo actuator position feedback signal high error - (Valve, feedback sensor or SC2V)"
+  },
+  {
+    "spn": 3675,
+    "fmi": 4,
+    "dtc": "P2564-00",
+    "ecu": "Engine (0x00)",
+    "description": "Turbo High Pressure System - Turbo actuator position feedback signal high error - (Valve, feedback sensor or SC2G)"
+  },
+  {
+    "spn": 3695,
+    "fmi": 19,
+    "dtc": "U0140-87",
+    "ecu": "Engine (0x00)",
+    "description": "J1939 CAN message fault timeout - Cab Message 1 (CM1)"
+  },
+  {
+    "spn": 3698,
+    "fmi": 19,
+    "dtc": "P1122-86",
+    "ecu": "Display (0x28)",
+    "description": "HEST Lamp Data - Data Invalid"
+  },
+  {
+    "spn": 3699,
+    "fmi": 2,
+    "dtc": "U2B0B-86",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - DPFC1 signal - Diesel Particulate Filter status value out of range"
+  },
+  {
+    "spn": 3699,
+    "fmi": 13,
+    "dtc": "U2B0B-81",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - DPFC1 message - Incorrect data length"
+  },
+  {
+    "spn": 3699,
+    "fmi": 19,
+    "dtc": "U2B0B-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - DPFC1 message - Time out"
+  },
+  {
+    "spn": 3700,
+    "fmi": 9,
+    "dtc": "P1123-87",
+    "ecu": "MECU (0x27)",
+    "description": "DPF Active Regen Status - Missing Message"
+  },
+  {
+    "spn": 3700,
+    "fmi": 19,
+    "dtc": "P1123-86",
+    "ecu": "Display (0x28)",
+    "description": "DPF Active Regen Status - Data Invalid"
+  },
+  {
+    "spn": 3701,
+    "fmi": 9,
+    "dtc": "P1124-87",
+    "ecu": "MECU (0x27)",
+    "description": "DPF Status - Missing Message"
+  },
+  {
+    "spn": 3701,
+    "fmi": 19,
+    "dtc": "P1124-86",
+    "ecu": "MECU (0x27)",
+    "description": "DPF Status - Data Invalid"
+  },
+  {
+    "spn": 3701,
+    "fmi": 19,
+    "dtc": "P1124-86",
+    "ecu": "Display (0x28)",
+    "description": "DPF Active Status - Data Invalid"
+  },
+  {
+    "spn": 3703,
+    "fmi": 9,
+    "dtc": "P1125-87",
+    "ecu": "MECU (0x27)",
+    "description": "DPF Active Regen Inhibit Switch - Missing Message"
+  },
+  {
+    "spn": 3703,
+    "fmi": 19,
+    "dtc": "P1125-86",
+    "ecu": "MECU (0x27)",
+    "description": "DPF Active Regen Inhibit Switch - Data Invalid"
+  },
+  {
+    "spn": 3703,
+    "fmi": 19,
+    "dtc": "P1125-86",
+    "ecu": "Display (0x28)",
+    "description": "DPF Active Regen Inhibited Status - Data Invalid"
+  },
+  {
+    "spn": 3719,
+    "fmi": 0,
+    "dtc": "P246C-06",
+    "ecu": "Engine (0x00)",
+    "description": "DPF detected as being plugged from the model-based calibration"
+  },
+  {
+    "spn": 3719,
+    "fmi": 2,
+    "dtc": "U2B0A-86",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1S1 signal - Diesel Particulate Filter Soot load value out of range"
+  },
+  {
+    "spn": 3719,
+    "fmi": 13,
+    "dtc": "U2B0A-81",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1S1 message - Incorrect data length"
+  },
+  {
+    "spn": 3719,
+    "fmi": 16,
+    "dtc": "P2463-06",
+    "ecu": "Engine (0x00)",
+    "description": "DPF detected as being pre-plugged from model-based calibration"
+  },
+  {
+    "spn": 3719,
+    "fmi": 19,
+    "dtc": "U2B0A-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1S1 message - Time out"
+  },
+  {
+    "spn": 3720,
+    "fmi": 0,
+    "dtc": "P242F-97",
+    "ecu": "Engine (0x00)",
+    "description": "Diesel Particulate Filter Restriction - Max Ash accumulation reached"
+  },
+  {
+    "spn": 3720,
+    "fmi": 9,
+    "dtc": "P242F-65",
+    "ecu": "Engine (0x00)",
+    "description": "Diesel Particulate Filter - Ash learn frequency fault"
+  },
+  {
+    "spn": 4175,
+    "fmi": 9,
+    "dtc": "P111F-87",
+    "ecu": "MECU (0x27)",
+    "description": "DPF Active Forced Status - Missing Message"
+  },
+  {
+    "spn": 4175,
+    "fmi": 19,
+    "dtc": "P111F-86",
+    "ecu": "MECU (0x27)",
+    "description": "DPF Active Forced Status - Data Invalid"
+  },
+  {
+    "spn": 4334,
+    "fmi": 0,
+    "dtc": "P20E9-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Over pressure error regardless of supply module state"
+  },
+  {
+    "spn": 4334,
+    "fmi": 1,
+    "dtc": "P204B-61",
+    "ecu": "DCU (0x3D)",
+    "description": "Error while monitoring of pressure buildup"
+  },
+  {
+    "spn": 4334,
+    "fmi": 18,
+    "dtc": "P204C-21",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for pump pressure physical signal below lower limit"
+  },
+  {
+    "spn": 4334,
+    "fmi": 20,
+    "dtc": "P20E9-85",
+    "ecu": "DCU (0x3D)",
+    "description": "Over pressure error in metering control state"
+  },
+  {
+    "spn": 4334,
+    "fmi": 21,
+    "dtc": "P20E8-84",
+    "ecu": "DCU (0x3D)",
+    "description": "Under pressure error in metering control state"
+  },
+  {
+    "spn": 4334,
+    "fmi": 31,
+    "dtc": "P204B-26",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on rate of pressure reduction"
+  },
+  {
+    "spn": 4337,
+    "fmi": 0,
+    "dtc": "P20AD-06",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on supply module temperature"
+  },
+  {
+    "spn": 4337,
+    "fmi": 16,
+    "dtc": "P20AD-22",
+    "ecu": "DCU (0x3D)",
+    "description": "Supply module temperature duty cycle above maximum range"
+  },
+  {
+    "spn": 4337,
+    "fmi": 18,
+    "dtc": "P20AD-21",
+    "ecu": "DCU (0x3D)",
+    "description": "Supply module temperature duty cycle below minimum range"
+  },
+  {
+    "spn": 4337,
+    "fmi": 31,
+    "dtc": "P20AD-92",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on supply module temperature cold start"
+  },
+  {
+    "spn": 4340,
+    "fmi": 4,
+    "dtc": "P20BB-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to ground or open load on heater relay of backflow line"
+  },
+  {
+    "spn": 4340,
+    "fmi": 5,
+    "dtc": "P20B9-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for open load on heater relay of backflow line"
+  },
+  {
+    "spn": 4342,
+    "fmi": 3,
+    "dtc": "P20BE-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on heater relays for short to battery"
+  },
+  {
+    "spn": 4342,
+    "fmi": 4,
+    "dtc": "P20BF-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to ground or open load on heater relay of pressure line"
+  },
+  {
+    "spn": 4342,
+    "fmi": 5,
+    "dtc": "P20BD-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for open load on heater relay of pressure line"
+  },
+  {
+    "spn": 4344,
+    "fmi": 4,
+    "dtc": "P20C3-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to ground or open load on heater relay of suction line"
+  },
+  {
+    "spn": 4344,
+    "fmi": 5,
+    "dtc": "P20C1-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for open load on heater relay of suction line"
+  },
+  {
+    "spn": 4354,
+    "fmi": 0,
+    "dtc": "P20BA-4B",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for over temperature of DEF backflow line heater actuator powerstage"
+  },
+  {
+    "spn": 4354,
+    "fmi": 3,
+    "dtc": "P20BC-15",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to battery of DEF backflow line heater actuator powerstage"
+  },
+  {
+    "spn": 4354,
+    "fmi": 4,
+    "dtc": "P20BB-14",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to ground of DEF backflow line heater actuator powerstage"
+  },
+  {
+    "spn": 4354,
+    "fmi": 5,
+    "dtc": "P20B9-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for open load of DEF backflow line heater actuator powerstage"
+  },
+  {
+    "spn": 4355,
+    "fmi": 0,
+    "dtc": "P20BE-4B",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for over temperature of DEF pressure line heater actuator powerstage"
+  },
+  {
+    "spn": 4355,
+    "fmi": 3,
+    "dtc": "P20C0-15",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to battery of DEF pressure line heater actuator powerstage"
+  },
+  {
+    "spn": 4355,
+    "fmi": 4,
+    "dtc": "P20BF-14",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to ground of DEF pressure line heater actuator powerstage"
+  },
+  {
+    "spn": 4355,
+    "fmi": 5,
+    "dtc": "P20BD-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for open load on heater relay of pressure line"
+  },
+  {
+    "spn": 4356,
+    "fmi": 0,
+    "dtc": "P20C2-4B",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for over temperature of DEF suction line heater actuator powerstage"
+  },
+  {
+    "spn": 4356,
+    "fmi": 3,
+    "dtc": "P20C4-15",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to battery of DEF suction line heater actuator powerstage"
+  },
+  {
+    "spn": 4356,
+    "fmi": 4,
+    "dtc": "P20C3-14",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to ground of DEF suction line heater actuator powerstage"
+  },
+  {
+    "spn": 4356,
+    "fmi": 5,
+    "dtc": "P20C1-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for open load of DEF suction line heater actuator powerstage"
+  },
+  {
+    "spn": 4357,
+    "fmi": 0,
+    "dtc": "P20B6-4B",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for over temperature of supply module heater actuator powerstage"
+  },
+  {
+    "spn": 4357,
+    "fmi": 3,
+    "dtc": "P20B8-15",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to battery of supply module heater actuator powerstage"
+  },
+  {
+    "spn": 4357,
+    "fmi": 5,
+    "dtc": "P20B5-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for open load of supply module heater actuator powerstage"
+  },
+  {
+    "spn": 4360,
+    "fmi": 0,
+    "dtc": "P242B-17",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on catalyst temperature sensor plausibility above max threshold"
+  },
+  {
+    "spn": 4360,
+    "fmi": 1,
+    "dtc": "P242B-16",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on catalyst temperature sensor plausibility below min threshold"
+  },
+  {
+    "spn": 4360,
+    "fmi": 3,
+    "dtc": "P242D-17",
+    "ecu": "DCU (0x3D)",
+    "description": "Exhaust catalyst temperature T4 voltage signal above maximum limit (Not applicable, sensor harwired into the ECU sent to DCU via CAN)"
+  },
+  {
+    "spn": 4360,
+    "fmi": 4,
+    "dtc": "P242C-16",
+    "ecu": "DCU (0x3D)",
+    "description": "Exhaust catalyst temperature T4 voltage signal below minimum limit (Not applicable, sensor harwired into the ECU sent to DCU via CAN)"
+  },
+  {
+    "spn": 4360,
+    "fmi": 11,
+    "dtc": "P242B-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on SCR catalyst upstream temperature sensor static plausibility"
+  },
+  {
+    "spn": 4364,
+    "fmi": 19,
+    "dtc": "P2000-06",
+    "ecu": "DCU (0x3D)",
+    "description": "SCR Conversion efficiency is below the threshold (Could be due to tampering if Dosing Module removed)"
+  },
+  {
+    "spn": 4365,
+    "fmi": 13,
+    "dtc": "P205B-24",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on Tank temperature sensor plausibility exceeds maximum threshold"
+  },
+  {
+    "spn": 4365,
+    "fmi": 17,
+    "dtc": "P205B-23",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on Tank temperature sensor plausibility below minimum threshold"
+  },
+  {
+    "spn": 4366,
+    "fmi": 2,
+    "dtc": "P20BE-93",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on pressure line to perform afterrun"
+  },
+  {
+    "spn": 4367,
+    "fmi": 3,
+    "dtc": "P203B-15",
+    "ecu": "DCU (0x3D)",
+    "description": "Diesel Exhaust Fluid Level sensor open circuit or shorted high detected by the Tank head unit"
+  },
+  {
+    "spn": 4367,
+    "fmi": 4,
+    "dtc": "P203B-14",
+    "ecu": "DCU (0x3D)",
+    "description": "Diesel Exhaust Fluid Level sensor short circuit to ground detected by the Tank head unit"
+  },
+  {
+    "spn": 4374,
+    "fmi": 0,
+    "dtc": "P208B-4B",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for over temperature of supply module pump motor"
+  },
+  {
+    "spn": 4374,
+    "fmi": 3,
+    "dtc": "P208D-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short circuit to battery of supply module pump motor"
+  },
+  {
+    "spn": 4374,
+    "fmi": 4,
+    "dtc": "P208C-14",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short circuit to ground of supply module pump motor"
+  },
+  {
+    "spn": 4374,
+    "fmi": 5,
+    "dtc": "P208A-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for open load of supply module pump motor"
+  },
+  {
+    "spn": 4374,
+    "fmi": 13,
+    "dtc": "P208B-02",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on supply module pump speed permanent deviation"
+  },
+  {
+    "spn": 4419,
+    "fmi": 19,
+    "dtc": "P2000-00",
+    "ecu": "DCU (0x3D)",
+    "description": "SCR Conversion efficiency is below the threshold (Could be due to tampering if Dosing Module removed)"
+  },
+  {
+    "spn": 4440,
+    "fmi": 16,
+    "dtc": "P208B-85",
+    "ecu": "DCU (0x3D)",
+    "description": "Supply module motor speed duty cycle above maximum range"
+  },
+  {
+    "spn": 4440,
+    "fmi": 18,
+    "dtc": "P208B-84",
+    "ecu": "DCU (0x3D)",
+    "description": "Supply module motor speed duty cycle below minimum range"
+  },
+  {
+    "spn": 4765,
+    "fmi": 2,
+    "dtc": "P0425-8F",
+    "ecu": "Engine (0x00)",
+    "description": "DOC In temperature sensor signal noise fault"
+  },
+  {
+    "spn": 4765,
+    "fmi": 3,
+    "dtc": "P0428-00",
+    "ecu": "Engine (0x00)",
+    "description": "DOC In temperature sensor signal high fault - (Sensor or wiring SC2V / OC)"
+  },
+  {
+    "spn": 4765,
+    "fmi": 4,
+    "dtc": "P0427-00",
+    "ecu": "Engine (0x00)",
+    "description": "DOC In temperature sensor signal low fault - (Sensor or SC2G)"
+  },
+  {
+    "spn": 4765,
+    "fmi": 10,
+    "dtc": "P0426-64",
+    "ecu": "Engine (0x00)",
+    "description": "DOC In temperature sensor signal plausibility fault"
+  },
+  {
+    "spn": 4765,
+    "fmi": 11,
+    "dtc": "P046A-FA",
+    "ecu": "Engine (0x00)",
+    "description": "DOC In temperature sensor cross check fault, suspect sensor fitment location incorrect"
+  },
+  {
+    "spn": 4765,
+    "fmi": 13,
+    "dtc": "U2B05-81",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1I2 message - Incorrect data length"
+  },
+  {
+    "spn": 4765,
+    "fmi": 19,
+    "dtc": "U2B05-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1I2 message - Time out"
+  },
+  {
+    "spn": 4781,
+    "fmi": 0,
+    "dtc": "P246C-00",
+    "ecu": "Engine (0x00)",
+    "description": "DPF detected as being plugged from DP sensor"
+  },
+  {
+    "spn": 4781,
+    "fmi": 16,
+    "dtc": "P2463-00",
+    "ecu": "Engine (0x00)",
+    "description": "DPF detected as being pre-plugged from DP sensor"
+  },
+  {
+    "spn": 4814,
+    "fmi": 3,
+    "dtc": "P2603-12",
+    "ecu": "Engine (0x00)",
+    "description": "After-treatment Coolant run on pump high fault (SC2V)"
+  },
+  {
+    "spn": 4814,
+    "fmi": 4,
+    "dtc": "P2602-11",
+    "ecu": "Engine (0x00)",
+    "description": "After-treatment Coolant run on pump low fault (SC2G)"
+  },
+  {
+    "spn": 4814,
+    "fmi": 5,
+    "dtc": "P2600-13",
+    "ecu": "Engine (0x00)",
+    "description": "After-treatment Coolant run on pump open circuit fault (OC)"
+  },
+  {
+    "spn": 4814,
+    "fmi": 7,
+    "dtc": "P2601-77",
+    "ecu": "Engine (0x00)",
+    "description": "After-treatment Coolant run on pump stuck impellar"
+  },
+  {
+    "spn": 4814,
+    "fmi": 31,
+    "dtc": "P2601-79",
+    "ecu": "Engine (0x00)",
+    "description": "After-treatment Coolant run on pump lost impellar"
+  },
+  {
+    "spn": 5000,
+    "fmi": 2,
+    "dtc": "P1700-01",
+    "ecu": "Transmission (0x03)",
+    "description": "Gear selector logical error"
+  },
+  {
+    "spn": 5010,
+    "fmi": 2,
+    "dtc": "P1701-09",
+    "ecu": "Transmission (0x03)",
+    "description": "Column switch electrical fault"
+  },
+  {
+    "spn": 5024,
+    "fmi": 19,
+    "dtc": "U059E-9A",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1IGC1 signal - heater ratio from upstream NOx sensor value out of range"
+  },
+  {
+    "spn": 5031,
+    "fmi": 19,
+    "dtc": "U059F-9A",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1OGC1 signal - heater ratio from downstream NOx sensor value out of range"
+  },
+  {
+    "spn": 5082,
+    "fmi": 9,
+    "dtc": "P0521-87",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Engine Oil Pressure Sensor/Switch Range/Performance - Missing Message"
+  },
+  {
+    "spn": 5082,
+    "fmi": 19,
+    "dtc": "P0521-86",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Engine Oil Pressure Sensor/Switch Range/Performance - Signal Invalid"
+  },
+  {
+    "spn": 5082,
+    "fmi": 19,
+    "dtc": "P0521-86",
+    "ecu": "Display (0x28)",
+    "description": "Engine Oil Pressure Low Lamp Command - Data Invalid"
+  },
+  {
+    "spn": 5302,
+    "fmi": 19,
+    "dtc": "P2000-02",
+    "ecu": "DCU (0x3D)",
+    "description": "SCR Conversion efficiency is below the threshold (Suspect NOx sensor fitment location incorrect, possibly swapped)"
+  },
+  {
+    "spn": 5304,
+    "fmi": 19,
+    "dtc": "P2000-04",
+    "ecu": "DCU (0x3D)",
+    "description": "SCR Conversion efficiency is below the threshold (range 3 - after DEF refill)"
+  },
+  {
+    "spn": 5392,
+    "fmi": 16,
+    "dtc": "P202E-02",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on dosing valve plausibility"
+  },
+  {
+    "spn": 5419,
+    "fmi": 2,
+    "dtc": "P2100-1C",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle H-bridge drive supply voltage out of range"
+  },
+  {
+    "spn": 5419,
+    "fmi": 3,
+    "dtc": "P2100-12",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle H-bridge drive short circuit to Battery on positive side"
+  },
+  {
+    "spn": 5419,
+    "fmi": 4,
+    "dtc": "P2102-11",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle H-bridge drive short circuit to Ground on negative side"
+  },
+  {
+    "spn": 5419,
+    "fmi": 5,
+    "dtc": "P2100-13",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle H-bridge drive open circuit"
+  },
+  {
+    "spn": 5419,
+    "fmi": 16,
+    "dtc": "P2100-98",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle H-bridge drive temp >165°C"
+  },
+  {
+    "spn": 5423,
+    "fmi": 3,
+    "dtc": "P21A9-12",
+    "ecu": "DCU (0x3D)",
+    "description": "Short circuit to battery of actuator relay 4 (Supply Module heater supply)"
+  },
+  {
+    "spn": 5423,
+    "fmi": 4,
+    "dtc": "P21AB-14",
+    "ecu": "DCU (0x3D)",
+    "description": "Short circuit to ground of actuator relay 4 (Supply Module heater supply)"
+  },
+  {
+    "spn": 5423,
+    "fmi": 11,
+    "dtc": "P0659-12",
+    "ecu": "DCU (0x3D)",
+    "description": "Short circuit to battery of actuator relay 1"
+  },
+  {
+    "spn": 5423,
+    "fmi": 15,
+    "dtc": "P2686-12",
+    "ecu": "DCU (0x3D)",
+    "description": "Short circuit to battery of actuator relay 3 (Heated line relay and Tank heater valve supply)"
+  },
+  {
+    "spn": 5423,
+    "fmi": 16,
+    "dtc": "P2671-12",
+    "ecu": "DCU (0x3D)",
+    "description": "Short circuit to battery of actuator relay 2 (Supply Module Main and Backflow pumps supply)"
+  },
+  {
+    "spn": 5423,
+    "fmi": 17,
+    "dtc": "P2685-14",
+    "ecu": "DCU (0x3D)",
+    "description": "Short circuit to ground of actuator relay 3 (Heated line relay and Tank heater valve supply)"
+  },
+  {
+    "spn": 5423,
+    "fmi": 18,
+    "dtc": "P2670-14",
+    "ecu": "DCU (0x3D)",
+    "description": "Short circuit to ground of actuator relay 2 (Supply Module Main and Backflow pumps supply)"
+  },
+  {
+    "spn": 5423,
+    "fmi": 31,
+    "dtc": "P0658-14",
+    "ecu": "DCU (0x3D)",
+    "description": "Short circuit to ground of actuator relay 1"
+  },
+  {
+    "spn": 5435,
+    "fmi": 16,
+    "dtc": "P204B-17",
+    "ecu": "DCU (0x3D)",
+    "description": "Measured value of pressure sensor above the tolerable limit"
+  },
+  {
+    "spn": 5435,
+    "fmi": 18,
+    "dtc": "P204B-16",
+    "ecu": "DCU (0x3D)",
+    "description": "Measured value of pressure sensor below the tolerable limit"
+  },
+  {
+    "spn": 5438,
+    "fmi": 3,
+    "dtc": "P204D-17",
+    "ecu": "DCU (0x3D)",
+    "description": "Pump pressure signal above the maximum voltage limit"
+  },
+  {
+    "spn": 5438,
+    "fmi": 4,
+    "dtc": "P204C-16",
+    "ecu": "DCU (0x3D)",
+    "description": "Pump pressure signal below the minimum voltage limit"
+  },
+  {
+    "spn": 5451,
+    "fmi": 7,
+    "dtc": "P00AF-4A",
+    "ecu": "Engine (0x00)",
+    "description": "Turbocharger hardware not compatible with ECU software"
+  },
+  {
+    "spn": 5491,
+    "fmi": 0,
+    "dtc": "P219D-4B",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for over temperature of DEF heater relay actuator powerstage"
+  },
+  {
+    "spn": 5491,
+    "fmi": 3,
+    "dtc": "P219E-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to battery of DEF heater relay actuator powerstage"
+  },
+  {
+    "spn": 5491,
+    "fmi": 5,
+    "dtc": "P219D-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for open load of DEF heater relay actuator powerstage"
+  },
+  {
+    "spn": 5491,
+    "fmi": 6,
+    "dtc": "P219F-14",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to ground of DEF heater relay actuator powerstage"
+  },
+  {
+    "spn": 5531,
+    "fmi": 4,
+    "dtc": "P0562-02",
+    "ecu": "DCU (0x3D)",
+    "description": "Low or High battery voltage supply to DCU"
+  },
+  {
+    "spn": 6709,
+    "fmi": 19,
+    "dtc": "P1128-86",
+    "ecu": "Display (0x28)",
+    "description": "Engine Red Stop Lamp Command - Data Invalid"
+  },
+  {
+    "spn": 65131,
+    "fmi": 12,
+    "dtc": "U1915-96",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Transponder System - No Transponder Key Detected In Key"
+  },
+  {
+    "spn": 65131,
+    "fmi": 13,
+    "dtc": "U1915-56",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Transponder System - Invalid Key Detected"
+  },
+  {
+    "spn": 516139,
+    "fmi": 19,
+    "dtc": "U190E-06",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Immobiliser - Anti Tamper Lockout LiveLink"
+  },
+  {
+    "spn": 516139,
+    "fmi": 31,
+    "dtc": "U190E-87",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Immobiliser - Anti Tamper Lockout Engine"
+  },
+  {
+    "spn": 516225,
+    "fmi": 2,
+    "dtc": "U1917-2F",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Engine - Communications Fault"
+  },
+  {
+    "spn": 516225,
+    "fmi": 9,
+    "dtc": "U1917-87",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Engine - No Communication"
+  },
+  {
+    "spn": 516225,
+    "fmi": 10,
+    "dtc": "U1917-04",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Engine - Error State"
+  },
+  {
+    "spn": 516225,
+    "fmi": 12,
+    "dtc": "U1917-96",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Engine - Disarm Failure"
+  },
+  {
+    "spn": 516225,
+    "fmi": 31,
+    "dtc": "U1917-09",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Engine - ECU Lockout (Anti Scan)"
+  },
+  {
+    "spn": 516226,
+    "fmi": 12,
+    "dtc": "U1914-96",
+    "ecu": "Immobiliser (0x1D)",
+    "description": "Immobiliser Lockout (5 Incorrect Access Attempts)"
+  },
+  {
+    "spn": 516252,
+    "fmi": 7,
+    "dtc": "B112E-94",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Button 1 Stuck"
+  },
+  {
+    "spn": 516252,
+    "fmi": 31,
+    "dtc": "B1128-93",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Button 1 Failure"
+  },
+  {
+    "spn": 516253,
+    "fmi": 7,
+    "dtc": "B112F-94",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Button 2 Stuck"
+  },
+  {
+    "spn": 516253,
+    "fmi": 31,
+    "dtc": "B1129-93",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Button 2 Failure"
+  },
+  {
+    "spn": 516254,
+    "fmi": 7,
+    "dtc": "B1130-94",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Button 3 Stuck"
+  },
+  {
+    "spn": 516254,
+    "fmi": 31,
+    "dtc": "B112A-93",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Button 3 Failure"
+  },
+  {
+    "spn": 516255,
+    "fmi": 7,
+    "dtc": "B1131-94",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Button 4 Stuck"
+  },
+  {
+    "spn": 516255,
+    "fmi": 31,
+    "dtc": "B112B-93",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Button 4 Failure"
+  },
+  {
+    "spn": 516256,
+    "fmi": 7,
+    "dtc": "B1132-94",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Button 5 Stuck"
+  },
+  {
+    "spn": 516256,
+    "fmi": 31,
+    "dtc": "B112C-93",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Button 5 Failure"
+  },
+  {
+    "spn": 516257,
+    "fmi": 7,
+    "dtc": "B1133-94",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Button 6 Stuck"
+  },
+  {
+    "spn": 516257,
+    "fmi": 31,
+    "dtc": "B112D-93",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Button 6 Failure"
+  },
+  {
+    "spn": 516264,
+    "fmi": 31,
+    "dtc": "B113E-88",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Bus Idle Error"
+  },
+  {
+    "spn": 516265,
+    "fmi": 31,
+    "dtc": "B113F-88",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "LED Bus Idle Error"
+  },
+  {
+    "spn": 516269,
+    "fmi": 9,
+    "dtc": "P1119-87",
+    "ecu": "MECU (0x27)",
+    "description": "Rotary Button 6 Status - Missing Message"
+  },
+  {
+    "spn": 516269,
+    "fmi": 19,
+    "dtc": "P1119-86",
+    "ecu": "MECU (0x27)",
+    "description": "Rotary Button 6 Status - Data Invalid"
+  },
+  {
+    "spn": 516270,
+    "fmi": 2,
+    "dtc": "B1146-05",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Encoder Data Erratic"
+  },
+  {
+    "spn": 516271,
+    "fmi": 31,
+    "dtc": "B036D-01",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Rotary Button 1 LED Failure"
+  },
+  {
+    "spn": 516272,
+    "fmi": 31,
+    "dtc": "B0370-01",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Rotary Button 2 LED Failure"
+  },
+  {
+    "spn": 516273,
+    "fmi": 31,
+    "dtc": "B0373-01",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Rotary Button 3 LED Failure"
+  },
+  {
+    "spn": 516274,
+    "fmi": 31,
+    "dtc": "B0376-01",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Rotary Button 4 LED Failure"
+  },
+  {
+    "spn": 516275,
+    "fmi": 31,
+    "dtc": "B0379-01",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Rotary Button 5 LED Failure"
+  },
+  {
+    "spn": 516276,
+    "fmi": 31,
+    "dtc": "B037C-01",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Rotary Button 6 LED Failure"
+  },
+  {
+    "spn": 516278,
+    "fmi": 9,
+    "dtc": "P111A-87",
+    "ecu": "MECU (0x27)",
+    "description": "Front Worklights Status - Missing Message"
+  },
+  {
+    "spn": 516278,
+    "fmi": 19,
+    "dtc": "P111A-86",
+    "ecu": "MECU (0x27)",
+    "description": "Front Worklights Status - Data Invalid"
+  },
+  {
+    "spn": 516279,
+    "fmi": 9,
+    "dtc": "P111B-87",
+    "ecu": "MECU (0x27)",
+    "description": "Rear Worklights Status - Missing Message"
+  },
+  {
+    "spn": 516279,
+    "fmi": 19,
+    "dtc": "P111B-86",
+    "ecu": "MECU (0x27)",
+    "description": "Rear Worklights Status - Data Invalid"
+  },
+  {
+    "spn": 516281,
+    "fmi": 9,
+    "dtc": "P111C-87",
+    "ecu": "MECU (0x27)",
+    "description": "Direction Indicator Telltale Status - Missing Message"
+  },
+  {
+    "spn": 516281,
+    "fmi": 19,
+    "dtc": "P111C-86",
+    "ecu": "MECU (0x27)",
+    "description": "Direction Indicator Telltale Status - Data Invalid"
+  },
+  {
+    "spn": 516295,
+    "fmi": 9,
+    "dtc": "P1129-87",
+    "ecu": "MECU (0x27)",
+    "description": "Gauge Backlight Status - Missing Message"
+  },
+  {
+    "spn": 516295,
+    "fmi": 9,
+    "dtc": "U0141-88",
+    "ecu": "Display (0x28)",
+    "description": "Lost Communication with Front Warning Cluster"
+  },
+  {
+    "spn": 516295,
+    "fmi": 19,
+    "dtc": "P1129-86",
+    "ecu": "MECU (0x27)",
+    "description": "Gauge Backlight Status - Data Invalid"
+  },
+  {
+    "spn": 516295,
+    "fmi": 19,
+    "dtc": "P1129-86",
+    "ecu": "Display (0x28)",
+    "description": "Road Lamp Status - Data Invalid"
+  },
+  {
+    "spn": 516379,
+    "fmi": 9,
+    "dtc": "P111D-87",
+    "ecu": "MECU (0x27)",
+    "description": "4WD Switch Status - Missing Message"
+  },
+  {
+    "spn": 516379,
+    "fmi": 19,
+    "dtc": "P111D-86",
+    "ecu": "MECU (0x27)",
+    "description": "4WD Switch Status - Data Invalid"
+  },
+  {
+    "spn": 516560,
+    "fmi": 19,
+    "dtc": "P112D-86",
+    "ecu": "Display (0x28)",
+    "description": "Trans Oil Pressure Switch Status - Data Invalid"
+  },
+  {
+    "spn": 516574,
+    "fmi": 19,
+    "dtc": "P112A-86",
+    "ecu": "Display (0x28)",
+    "description": "Air Filter Blocked - Data Invalid"
+  },
+  {
+    "spn": 516575,
+    "fmi": 19,
+    "dtc": "P112B-86",
+    "ecu": "Display (0x28)",
+    "description": "Trans Oil Temp Switch Status - Data Invalid"
+  },
+  {
+    "spn": 516620,
+    "fmi": 1,
+    "dtc": "B1002-21",
+    "ecu": "Display (0x28)",
+    "description": "Alternator Not Charging"
+  },
+  {
+    "spn": 516620,
+    "fmi": 19,
+    "dtc": "P112C-86",
+    "ecu": "Display (0x28)",
+    "description": "Alternator Charging Status - Data Invalid"
+  },
+  {
+    "spn": 516632,
+    "fmi": 9,
+    "dtc": "U1128-87",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Park Brake Signal - Missing Message"
+  },
+  {
+    "spn": 516632,
+    "fmi": 19,
+    "dtc": "U1417-86",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Park Brake Signal - Invalid Data Received"
+  },
+  {
+    "spn": 516976,
+    "fmi": 3,
+    "dtc": "B0381-17",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Rotary PS Voltage High"
+  },
+  {
+    "spn": 516976,
+    "fmi": 4,
+    "dtc": "B0380-16",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Rotary PS Voltage Low"
+  },
+  {
+    "spn": 516976,
+    "fmi": 5,
+    "dtc": "B0382-18",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Rotary PS Current Low"
+  },
+  {
+    "spn": 516976,
+    "fmi": 6,
+    "dtc": "B0383-19",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Rotary PS Current High"
+  },
+  {
+    "spn": 516980,
+    "fmi": 2,
+    "dtc": "B1139-42",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "EEPROM Complete Failure"
+  },
+  {
+    "spn": 516980,
+    "fmi": 31,
+    "dtc": "B0386-47",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Rotary Watchdog Timer Error"
+  },
+  {
+    "spn": 516981,
+    "fmi": 31,
+    "dtc": "B113A-47",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Watchdog Timer Error"
+  },
+  {
+    "spn": 516982,
+    "fmi": 31,
+    "dtc": "B0384-44",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Rotary EEPROM Corruption"
+  },
+  {
+    "spn": 516983,
+    "fmi": 31,
+    "dtc": "B113C-9A",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "EMI Failure"
+  },
+  {
+    "spn": 516984,
+    "fmi": 31,
+    "dtc": "B0385-49",
+    "ecu": "Rotary Encoder (0x68)",
+    "description": "Rotary Crystal Oscillator Failure"
+  },
+  {
+    "spn": 517433,
+    "fmi": 3,
+    "dtc": "C1403-12",
+    "ecu": "MECU (0x27)",
+    "description": "LH Stab Lever Track #1 Voltage Above Normal Operating Range [More than 4.75V]"
+  },
+  {
+    "spn": 517433,
+    "fmi": 4,
+    "dtc": "C1403-11",
+    "ecu": "MECU (0x27)",
+    "description": "LH Stab Lever Track #1 Voltage Below Normal Operating Range [Less than 0.25V]"
+  },
+  {
+    "spn": 517434,
+    "fmi": 3,
+    "dtc": "C1404-12",
+    "ecu": "MECU (0x27)",
+    "description": "LH Stab Lever Track #2 Voltage Above Normal Operating Range [More than 4.75V]"
+  },
+  {
+    "spn": 517434,
+    "fmi": 4,
+    "dtc": "C1404-11",
+    "ecu": "MECU (0x27)",
+    "description": "LH Stab Lever Track #2 Voltage Below Normal Operating Range [Less than 0.25V]"
+  },
+  {
+    "spn": 517435,
+    "fmi": 3,
+    "dtc": "C1405-12",
+    "ecu": "MECU (0x27)",
+    "description": "RH Stab Lever Track #1 Voltage Above Normal Operating Range [More than 4.75V]"
+  },
+  {
+    "spn": 517435,
+    "fmi": 4,
+    "dtc": "C1405-11",
+    "ecu": "MECU (0x27)",
+    "description": "RH Stab Lever Track #1 Voltage Below Normal Operating Range [Less than 0.25V]"
+  },
+  {
+    "spn": 517436,
+    "fmi": 3,
+    "dtc": "C1406-12",
+    "ecu": "MECU (0x27)",
+    "description": "RH Stab Lever Track #2 Voltage Above Normal Operating Range [More than 4.75V]"
+  },
+  {
+    "spn": 517436,
+    "fmi": 4,
+    "dtc": "C1406-11",
+    "ecu": "MECU (0x27)",
+    "description": "RH Stab Lever Track #2 Voltage Below Normal Operating Range [ Less than 0.25V]"
+  },
+  {
+    "spn": 517533,
+    "fmi": 9,
+    "dtc": "C140D-87",
+    "ecu": "Front Cluster (0x21)",
+    "description": "SRS Status - Missing Message"
+  },
+  {
+    "spn": 517533,
+    "fmi": 19,
+    "dtc": "C140D-86",
+    "ecu": "Front Cluster (0x21)",
+    "description": "SRS Status - Data Invalid"
+  },
+  {
+    "spn": 517581,
+    "fmi": 19,
+    "dtc": "P112E-86",
+    "ecu": "Display (0x28)",
+    "description": "Coolant Level Switch Status - Data Invalid"
+  },
+  {
+    "spn": 517640,
+    "fmi": 19,
+    "dtc": "U040F-29",
+    "ecu": "Display (0x28)",
+    "description": "Inducement Lamp Command - Data Invalid"
+  },
+  {
+    "spn": 517643,
+    "fmi": 9,
+    "dtc": "P2101-87",
+    "ecu": "MECU (0x27)",
+    "description": "Foot Pedal Input - Missing Message"
+  },
+  {
+    "spn": 517653,
+    "fmi": 9,
+    "dtc": "U0257-87",
+    "ecu": "MECU (0x27)",
+    "description": "Stationary Refresh Request Data - Missing Message"
+  },
+  {
+    "spn": 517713,
+    "fmi": 19,
+    "dtc": "P112F-86",
+    "ecu": "Display (0x28)",
+    "description": "Washer Fluid Level Switch Status - Data Invalid"
+  },
+  {
+    "spn": 518013,
+    "fmi": 19,
+    "dtc": "P1036-86",
+    "ecu": "Display (0x28)",
+    "description": "Auto Idle Status - Data Invalid"
+  },
+  {
+    "spn": 518015,
+    "fmi": 9,
+    "dtc": "U0140-88",
+    "ecu": "Display (0x28)",
+    "description": "Lost Communication with Body Control Module"
+  },
+  {
+    "spn": 518290,
+    "fmi": 2,
+    "dtc": "P081D-29",
+    "ecu": "MECU (0x27)",
+    "description": "Direction Selection Switch - Signal Disagreement"
+  },
+  {
+    "spn": 519350,
+    "fmi": 9,
+    "dtc": "P1118-87",
+    "ecu": "MECU (0x27)",
+    "description": "Eng OK to Stop - Missing Message"
+  },
+  {
+    "spn": 519350,
+    "fmi": 19,
+    "dtc": "P1118-86",
+    "ecu": "MECU (0x27)",
+    "description": "Eng OK to Stop - Data Invalid"
+  },
+  {
+    "spn": 519885,
+    "fmi": 9,
+    "dtc": "P17E0-87",
+    "ecu": "MECU (0x27)",
+    "description": "Speed Sensor Frequency - Missing Message"
+  },
+  {
+    "spn": 519885,
+    "fmi": 19,
+    "dtc": "P17E0-86",
+    "ecu": "MECU (0x27)",
+    "description": "Speed Sensor Frequency - Data Invalid"
+  },
+  {
+    "spn": 519886,
+    "fmi": 9,
+    "dtc": "P17E1-87",
+    "ecu": "MECU (0x27)",
+    "description": "Speed Sensor Operational Mode - Missing Message"
+  },
+  {
+    "spn": 519886,
+    "fmi": 19,
+    "dtc": "P17E1-86",
+    "ecu": "MECU (0x27)",
+    "description": "Speed Sensor Operational Mode - Data Invalid"
+  },
+  {
+    "spn": 519887,
+    "fmi": 9,
+    "dtc": "P17E2-87",
+    "ecu": "MECU (0x27)",
+    "description": "Speed Sensor Pulse Counter - Missing Message"
+  },
+  {
+    "spn": 519887,
+    "fmi": 19,
+    "dtc": "P17E2-86",
+    "ecu": "MECU (0x27)",
+    "description": "Speed Sensor Pulse Counter - Data Invalid"
+  },
+  {
+    "spn": 519888,
+    "fmi": 9,
+    "dtc": "P17E3-87",
+    "ecu": "MECU (0x27)",
+    "description": "Speed Sensor Forward Direction - Missing Message"
+  },
+  {
+    "spn": 519888,
+    "fmi": 19,
+    "dtc": "P17E3-86",
+    "ecu": "MECU (0x27)",
+    "description": "Speed Sensor Forward Direction - Data Invalid"
+  },
+  {
+    "spn": 519889,
+    "fmi": 9,
+    "dtc": "P17E4-87",
+    "ecu": "MECU (0x27)",
+    "description": "Speed Sensor Reverse Direction - Missing Message"
+  },
+  {
+    "spn": 519889,
+    "fmi": 19,
+    "dtc": "P17E4-86",
+    "ecu": "MECU (0x27)",
+    "description": "Speed Sensor Reverse Direction - Data Invalid"
+  },
+  {
+    "spn": 520348,
+    "fmi": 11,
+    "dtc": "P1712-01",
+    "ecu": "Transmission (0x03)",
+    "description": "Low oil pressure lamp electrical fault"
+  },
+  {
+    "spn": 520355,
+    "fmi": 2,
+    "dtc": "P1702-09",
+    "ecu": "Transmission (0x03)",
+    "description": "Joystick electrical fault"
+  },
+  {
+    "spn": 520357,
+    "fmi": 11,
+    "dtc": "P1705-01",
+    "ecu": "Transmission (0x03)",
+    "description": "T solenoid electrical fault"
+  },
+  {
+    "spn": 520358,
+    "fmi": 11,
+    "dtc": "P1706-01",
+    "ecu": "Transmission (0x03)",
+    "description": "W solenoid electrical fault"
+  },
+  {
+    "spn": 520359,
+    "fmi": 11,
+    "dtc": "P1707-01",
+    "ecu": "Transmission (0x03)",
+    "description": "U solenoid electrical fault"
+  },
+  {
+    "spn": 520360,
+    "fmi": 11,
+    "dtc": "P1708-01",
+    "ecu": "Transmission (0x03)",
+    "description": "V solenoid electrical fault"
+  },
+  {
+    "spn": 520361,
+    "fmi": 11,
+    "dtc": "P1709-01",
+    "ecu": "Transmission (0x03)",
+    "description": "X solenoid electrical fault"
+  },
+  {
+    "spn": 520362,
+    "fmi": 11,
+    "dtc": "P170A-01",
+    "ecu": "Transmission (0x03)",
+    "description": "Y solenoid electrical fault"
+  },
+  {
+    "spn": 520363,
+    "fmi": 11,
+    "dtc": "P170E-01",
+    "ecu": "Transmission (0x03)",
+    "description": "Z solenoid electrical fault"
+  },
+  {
+    "spn": 520364,
+    "fmi": 13,
+    "dtc": "P1714-05",
+    "ecu": "Transmission (0x03)",
+    "description": "No setup file - blank ECU"
+  },
+  {
+    "spn": 520365,
+    "fmi": 11,
+    "dtc": "P1711-01",
+    "ecu": "Transmission (0x03)",
+    "description": "ECU buffered speed signal electrical fault"
+  },
+  {
+    "spn": 520366,
+    "fmi": 11,
+    "dtc": "P1713-01",
+    "ecu": "Transmission (0x03)",
+    "description": "Kickdown/pressure electrical fault"
+  },
+  {
+    "spn": 520367,
+    "fmi": 11,
+    "dtc": "P1710-01",
+    "ecu": "Transmission (0x03)",
+    "description": "Driver indicator electrical fault"
+  },
+  {
+    "spn": 520377,
+    "fmi": 9,
+    "dtc": "P1120-87",
+    "ecu": "Transmission (0x03)",
+    "description": "Throttle Lock Status missing"
+  },
+  {
+    "spn": 520377,
+    "fmi": 9,
+    "dtc": "U0104-87",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Throttle Lock Data - Missing Message"
+  },
+  {
+    "spn": 520377,
+    "fmi": 19,
+    "dtc": "P1120-86",
+    "ecu": "Transmission (0x03)",
+    "description": "Throttle Lock Status invalid"
+  },
+  {
+    "spn": 520377,
+    "fmi": 19,
+    "dtc": "U0405-86",
+    "ecu": "Front Cluster (0x21)",
+    "description": "Throttle Lock Data - Invalid Data Received"
+  },
+  {
+    "spn": 520381,
+    "fmi": 2,
+    "dtc": "C140F-29",
+    "ecu": "MECU (0x27)",
+    "description": "SRS Type Undefined in MECU"
+  },
+  {
+    "spn": 520382,
+    "fmi": 2,
+    "dtc": "P1714-29",
+    "ecu": "MECU (0x27)",
+    "description": "Gearbox Type Undefined in MECU"
+  },
+  {
+    "spn": 520403,
+    "fmi": 31,
+    "dtc": "C151D-46",
+    "ecu": "MECU (0x27)",
+    "description": "EEPROM Erase Failed"
+  },
+  {
+    "spn": 520410,
+    "fmi": 3,
+    "dtc": "C1400-12",
+    "ecu": "MECU (0x27)",
+    "description": "SRS Relay Control - Shorted to High Source [Vbatt]"
+  },
+  {
+    "spn": 520410,
+    "fmi": 4,
+    "dtc": "C1400-11",
+    "ecu": "MECU (0x27)",
+    "description": "SRS Relay Control - Shorted To Low Source [Ground]"
+  },
+  {
+    "spn": 520410,
+    "fmi": 5,
+    "dtc": "C1400-13",
+    "ecu": "MECU (0x27)",
+    "description": "SRS Relay Control - Open Circuit"
+  },
+  {
+    "spn": 520413,
+    "fmi": 3,
+    "dtc": "C1407-12",
+    "ecu": "MECU (0x27)",
+    "description": "LH Stabiliser Retract Circuit - Shorted to High Source [Vbatt]"
+  },
+  {
+    "spn": 520413,
+    "fmi": 4,
+    "dtc": "C1407-11",
+    "ecu": "MECU (0x27)",
+    "description": "LH Stabiliser Retract Circuit - Shorted To Low Source [Ground]"
+  },
+  {
+    "spn": 520413,
+    "fmi": 5,
+    "dtc": "C1407-13",
+    "ecu": "MECU (0x27)",
+    "description": "LH Stabiliser Retract Circuit - Circuit Open"
+  },
+  {
+    "spn": 520414,
+    "fmi": 3,
+    "dtc": "C1408-12",
+    "ecu": "MECU (0x27)",
+    "description": "LH Stabiliser Extend Circuit - Shorted to High Source [Vbatt]"
+  },
+  {
+    "spn": 520414,
+    "fmi": 4,
+    "dtc": "C1408-11",
+    "ecu": "MECU (0x27)",
+    "description": "LH Stabiliser Extend Circuit - Shorted To Low Source [Ground]"
+  },
+  {
+    "spn": 520414,
+    "fmi": 5,
+    "dtc": "C1408-13",
+    "ecu": "MECU (0x27)",
+    "description": "LH Stabiliser Extend Circuit - Circuit Open"
+  },
+  {
+    "spn": 520415,
+    "fmi": 3,
+    "dtc": "C1409-12",
+    "ecu": "MECU (0x27)",
+    "description": "LH Stabiliser GND Return Circuit - Shorted to High Source [Vbatt]"
+  },
+  {
+    "spn": 520415,
+    "fmi": 4,
+    "dtc": "C1409-11",
+    "ecu": "MECU (0x27)",
+    "description": "LH Stabiliser GND Return Circuit - Shorted To Low Source [Ground]"
+  },
+  {
+    "spn": 520416,
+    "fmi": 3,
+    "dtc": "C140A-12",
+    "ecu": "MECU (0x27)",
+    "description": "RH Stabiliser Retract Circuit - Shorted to High Source [Vbatt]"
+  },
+  {
+    "spn": 520416,
+    "fmi": 4,
+    "dtc": "C140A-11",
+    "ecu": "MECU (0x27)",
+    "description": "RH Stabiliser Retract Circuit - Shorted To Low Source [Ground]"
+  },
+  {
+    "spn": 520416,
+    "fmi": 5,
+    "dtc": "C140A-13",
+    "ecu": "MECU (0x27)",
+    "description": "RH Stabiliser Retract Circuit - Circuit Open"
+  },
+  {
+    "spn": 520417,
+    "fmi": 3,
+    "dtc": "C140B-12",
+    "ecu": "MECU (0x27)",
+    "description": "RH Stabiliser Extend Circuit - Shorted to High Source [Vbatt]"
+  },
+  {
+    "spn": 520417,
+    "fmi": 4,
+    "dtc": "C140B-11",
+    "ecu": "MECU (0x27)",
+    "description": "RH Stabiliser Extend Circuit - Shorted To Low Source [Ground]"
+  },
+  {
+    "spn": 520417,
+    "fmi": 5,
+    "dtc": "C140B-13",
+    "ecu": "MECU (0x27)",
+    "description": "RH Stabiliser Extend Circuit - Circuit Open"
+  },
+  {
+    "spn": 520418,
+    "fmi": 3,
+    "dtc": "C140C-12",
+    "ecu": "MECU (0x27)",
+    "description": "RH Stabiliser GND Return Circuit - Shorted to High Source [Vbatt]"
+  },
+  {
+    "spn": 520418,
+    "fmi": 4,
+    "dtc": "C140C-11",
+    "ecu": "MECU (0x27)",
+    "description": "RH Stabiliser GND Return Circuit - Shorted To Low Source [Ground]"
+  },
+  {
+    "spn": 520419,
+    "fmi": 2,
+    "dtc": "P1945-29",
+    "ecu": "MECU (0x27)",
+    "description": "Hydraulic Type Undefined in MECU"
+  },
+  {
+    "spn": 520420,
+    "fmi": 2,
+    "dtc": "C1404-29",
+    "ecu": "MECU (0x27)",
+    "description": "LH Stabiliser Lever - Track Disagreement"
+  },
+  {
+    "spn": 520421,
+    "fmi": 2,
+    "dtc": "C1406-29",
+    "ecu": "MECU (0x27)",
+    "description": "RH Stabiliser Lever - Track Disagreement"
+  },
+  {
+    "spn": 520422,
+    "fmi": 2,
+    "dtc": "P2101-29",
+    "ecu": "MECU (0x27)",
+    "description": "Pedal Input Delay Undefined in MECU"
+  },
+  {
+    "spn": 520423,
+    "fmi": 2,
+    "dtc": "C1410-29",
+    "ecu": "MECU (0x27)",
+    "description": "Stabiliser Levers - Both Levers not in Neutral at Power Up"
+  },
+  {
+    "spn": 520424,
+    "fmi": 2,
+    "dtc": "C1411-29",
+    "ecu": "MECU (0x27)",
+    "description": "Stabiliser Levers - LH Lever not in Neutral at Power Up"
+  },
+  {
+    "spn": 520425,
+    "fmi": 2,
+    "dtc": "C1412-29",
+    "ecu": "MECU (0x27)",
+    "description": "Stabiliser Levers - RH Lever not in Neutral at Power Up"
+  },
+  {
+    "spn": 520427,
+    "fmi": 2,
+    "dtc": "B1010-29",
+    "ecu": "MECU (0x27)",
+    "description": "Engine Type Undefined in MECU"
+  },
+  {
+    "spn": 520488,
+    "fmi": 31,
+    "dtc": "P1687-12",
+    "ecu": "MECU (0x27)",
+    "description": "Power Management System - Wake Up Input Shorted to High Source"
+  },
+  {
+    "spn": 520489,
+    "fmi": 31,
+    "dtc": "P168B-35",
+    "ecu": "MECU (0x27)",
+    "description": "Power Management System - Wake Up Input De-Energized Performance - Too Late"
+  },
+  {
+    "spn": 520490,
+    "fmi": 31,
+    "dtc": "B00B8-29",
+    "ecu": "MECU (0x27)",
+    "description": "Front Seat Switch - Signal Disagreement"
+  },
+  {
+    "spn": 520491,
+    "fmi": 31,
+    "dtc": "B00B9-29",
+    "ecu": "MECU (0x27)",
+    "description": "Rear Seat Switch - Signal Disagreement"
+  },
+  {
+    "spn": 520492,
+    "fmi": 31,
+    "dtc": "B10B7-29",
+    "ecu": "MECU (0x27)",
+    "description": "Service Selection Switch - Signal Disagreement"
+  },
+  {
+    "spn": 520493,
+    "fmi": 3,
+    "dtc": "C1200-17",
+    "ecu": "MECU (0x27)",
+    "description": "Managed Power Circuit - Shorted to High Source [Vbatt]"
+  },
+  {
+    "spn": 520493,
+    "fmi": 4,
+    "dtc": "C1200-16",
+    "ecu": "MECU (0x27)",
+    "description": "Managed Power Circuit - Shorted To Low Source [Ground]"
+  },
+  {
+    "spn": 520494,
+    "fmi": 3,
+    "dtc": "C1201-17",
+    "ecu": "MECU (0x27)",
+    "description": "WUCU Trigger Circuit - Shorted to High Source [Vbatt]"
+  },
+  {
+    "spn": 520494,
+    "fmi": 4,
+    "dtc": "C1201-16",
+    "ecu": "MECU (0x27)",
+    "description": "WUCU Trigger Circuit - Shorted To Low Source [Ground]"
+  },
+  {
+    "spn": 520495,
+    "fmi": 3,
+    "dtc": "C1202-17",
+    "ecu": "MECU (0x27)",
+    "description": "Loader Energise Circuit - Shorted to High Source [Vbatt]"
+  },
+  {
+    "spn": 520495,
+    "fmi": 4,
+    "dtc": "C1202-16",
+    "ecu": "MECU (0x27)",
+    "description": "Loader Energise Circuit - Shorted To Low Source [Ground]"
+  },
+  {
+    "spn": 520495,
+    "fmi": 5,
+    "dtc": "C1202-13",
+    "ecu": "MECU (0x27)",
+    "description": "Loader Energise Circuit - Circuit Open"
+  },
+  {
+    "spn": 520496,
+    "fmi": 3,
+    "dtc": "C1203-17",
+    "ecu": "MECU (0x27)",
+    "description": "Excavator Energise Circuit - Shorted to High Source [Vbatt]"
+  },
+  {
+    "spn": 520496,
+    "fmi": 4,
+    "dtc": "C1203-16",
+    "ecu": "MECU (0x27)",
+    "description": "Excavator Energise Circuit - Shorted To Low Source [Ground]"
+  },
+  {
+    "spn": 520496,
+    "fmi": 5,
+    "dtc": "C1203-13",
+    "ecu": "MECU (0x27)",
+    "description": "Excavator Energise Circuit - Circuit Open"
+  },
+  {
+    "spn": 520497,
+    "fmi": 2,
+    "dtc": "C1204-29",
+    "ecu": "MECU (0x27)",
+    "description": "Automation Pack ID Undefined in MECU"
+  },
+  {
+    "spn": 520498,
+    "fmi": 2,
+    "dtc": "C1205-29",
+    "ecu": "MECU (0x27)",
+    "description": "4WD Type Undefined in MECU"
+  },
+  {
+    "spn": 520499,
+    "fmi": 2,
+    "dtc": "C1206-29",
+    "ecu": "MECU (0x27)",
+    "description": "Auto Measure Undefined in MECU"
+  },
+  {
+    "spn": 520594,
+    "fmi": 2,
+    "dtc": "C1207-29",
+    "ecu": "MECU (0x27)",
+    "description": "Center Mount Flag Undefined in MECU"
+  },
+  {
+    "spn": 520595,
+    "fmi": 31,
+    "dtc": "P1721-68",
+    "ecu": "MECU (0x27)",
+    "description": "Road Speed Control - System Fault Active"
+  },
+  {
+    "spn": 520596,
+    "fmi": 2,
+    "dtc": "P1721-62",
+    "ecu": "MECU (0x27)",
+    "description": "Road Speed Disagreement"
+  },
+  {
+    "spn": 520712,
+    "fmi": 0,
+    "dtc": "U1904-85",
+    "ecu": "Livelink (0x4A)",
+    "description": "LIVELINK - ECU ABOVE TEMPERATURE THRESHOLD"
+  },
+  {
+    "spn": 520712,
+    "fmi": 1,
+    "dtc": "U1905-84",
+    "ecu": "Livelink (0x4A)",
+    "description": "LIVELINK - ECU BELOW TEMPERATURE THRESHOLD"
+  },
+  {
+    "spn": 520713,
+    "fmi": 12,
+    "dtc": "U1906-96",
+    "ecu": "Livelink (0x4A)",
+    "description": "LIVELINK - ACCELEROMETER INTERNAL FAILURE"
+  },
+  {
+    "spn": 520714,
+    "fmi": 31,
+    "dtc": "U1907-09",
+    "ecu": "Livelink (0x4A)",
+    "description": "LIVELINK - MODEM JAMMED"
+  },
+  {
+    "spn": 520728,
+    "fmi": 19,
+    "dtc": "U0401-29",
+    "ecu": "Display (0x28)",
+    "description": "Invalid Data Received From ECM/PCM \"A\""
+  },
+  {
+    "spn": 520871,
+    "fmi": 12,
+    "dtc": "U1909-96",
+    "ecu": "Livelink (0x4A)",
+    "description": "LIVELINK - NO COMMS WITH GPS MODULE"
+  },
+  {
+    "spn": 520871,
+    "fmi": 31,
+    "dtc": "U1908-09",
+    "ecu": "Livelink (0x4A)",
+    "description": "LIVELINK - GPS ANTENNA NOT OK"
+  },
+  {
+    "spn": 520872,
+    "fmi": 12,
+    "dtc": "U190B-96",
+    "ecu": "Livelink (0x4A)",
+    "description": "LIVELINK - NO COMMS WITH GSM MODULE"
+  },
+  {
+    "spn": 520872,
+    "fmi": 14,
+    "dtc": "U190C-86",
+    "ecu": "Livelink (0x4A)",
+    "description": "LIVELINK - GSM NETWORK REGISTRATION FAILED"
+  },
+  {
+    "spn": 520872,
+    "fmi": 31,
+    "dtc": "U190A-09",
+    "ecu": "Livelink (0x4A)",
+    "description": "LIVELINK - SIM CARD FAILURE"
+  },
+  {
+    "spn": 520963,
+    "fmi": 9,
+    "dtc": "P1040-87",
+    "ecu": "MECU (0x27)",
+    "description": "Forward Switch - Missing Message"
+  },
+  {
+    "spn": 520963,
+    "fmi": 19,
+    "dtc": "P1040-86",
+    "ecu": "MECU (0x27)",
+    "description": "Forward Switch - Data Invalid"
+  },
+  {
+    "spn": 520970,
+    "fmi": 9,
+    "dtc": "P1041-87",
+    "ecu": "MECU (0x27)",
+    "description": "Reverse Switch - Missing Message"
+  },
+  {
+    "spn": 520970,
+    "fmi": 19,
+    "dtc": "P1041-86",
+    "ecu": "MECU (0x27)",
+    "description": "Reverse Switch - Data Invalid"
+  },
+  {
+    "spn": 521002,
+    "fmi": 2,
+    "dtc": "P2552-F7",
+    "ecu": "Engine (0x00)",
+    "description": "Foot pedal signal fault set (triggers limp home mode)"
+  },
+  {
+    "spn": 521005,
+    "fmi": 2,
+    "dtc": "P218B-F7",
+    "ecu": "Engine (0x00)",
+    "description": "Hand Throttle signal fault set (triggers limp home mode)"
+  },
+  {
+    "spn": 521006,
+    "fmi": 2,
+    "dtc": "P218C-F8",
+    "ecu": "Engine (0x00)",
+    "description": "Hand Throttle signal fault set (triggers reduced torque mode)"
+  },
+  {
+    "spn": 521010,
+    "fmi": 3,
+    "dtc": "P0123-12",
+    "ecu": "Engine (0x00)",
+    "description": "Foot pedal signal track 1 high fault - (Sensor or 5VREF/Signal SC2V / Ground OC)"
+  },
+  {
+    "spn": 521010,
+    "fmi": 4,
+    "dtc": "P0122-11",
+    "ecu": "Engine (0x00)",
+    "description": "Foot pedal signal track 1 low fault - (Sensor or 5VREF/Signal SC2G / OC)"
+  },
+  {
+    "spn": 521011,
+    "fmi": 3,
+    "dtc": "P0223-12",
+    "ecu": "Engine (0x00)",
+    "description": "Foot pedal signal track 2 high fault - (Sensor or 5VREF/Signal SC2V / Ground OC)"
+  },
+  {
+    "spn": 521011,
+    "fmi": 4,
+    "dtc": "P0222-11",
+    "ecu": "Engine (0x00)",
+    "description": "Foot pedal signal track 2 low fault - (Sensor or 5VREF/Signal SC2G / OC)"
+  },
+  {
+    "spn": 521013,
+    "fmi": 3,
+    "dtc": "P2123-12",
+    "ecu": "Engine (0x00)",
+    "description": "Hand Throttle signal track 1 high fault - (Sensor or 5VREF/Signal SC2V / Ground OC)"
+  },
+  {
+    "spn": 521013,
+    "fmi": 4,
+    "dtc": "P2122-11",
+    "ecu": "Engine (0x00)",
+    "description": "Hand Throttle signal track 1 low fault - (Sensor or 5VREF/Signal SC2G / OC)"
+  },
+  {
+    "spn": 521014,
+    "fmi": 3,
+    "dtc": "P2128-12",
+    "ecu": "Engine (0x00)",
+    "description": "Hand Throttle signal track 2 high fault - (Sensor or 5VREF/Signal SC2V / Ground OC)"
+  },
+  {
+    "spn": 521014,
+    "fmi": 4,
+    "dtc": "P2127-11",
+    "ecu": "Engine (0x00)",
+    "description": "Hand Throttle signal track 2 low fault - (Sensor or 5VREF/Signal SC2G / OC)"
+  },
+  {
+    "spn": 521015,
+    "fmi": 31,
+    "dtc": "P0088-63",
+    "ecu": "Engine (0x00)",
+    "description": "Rail Pressure overpressure timeout"
+  },
+  {
+    "spn": 521017,
+    "fmi": 10,
+    "dtc": "P2269-64",
+    "ecu": "Engine (0x00)",
+    "description": "Water in fuel sensor signal plausibility 1 or 2 (measured voltage not relevant)"
+  },
+  {
+    "spn": 521017,
+    "fmi": 31,
+    "dtc": "P2269-00",
+    "ecu": "Engine (0x00)",
+    "description": "Water in fuel detected from any source"
+  },
+  {
+    "spn": 521021,
+    "fmi": 31,
+    "dtc": "P055F-FF",
+    "ecu": "Engine (0x00)",
+    "description": "Oil Pressure value has exceeded its calibrated high threshold - engine running"
+  },
+  {
+    "spn": 521022,
+    "fmi": 31,
+    "dtc": "P0524-FF",
+    "ecu": "Engine (0x00)",
+    "description": "Oil Pressure value has exceeded its calibrated low threshold - engine running"
+  },
+  {
+    "spn": 521031,
+    "fmi": 3,
+    "dtc": "P0103-24",
+    "ecu": "Engine (0x00)",
+    "description": "AMF electrical sensor high fault"
+  },
+  {
+    "spn": 521031,
+    "fmi": 4,
+    "dtc": "P0102-23",
+    "ecu": "Engine (0x00)",
+    "description": "AMF electrical sensor low fault"
+  },
+  {
+    "spn": 521031,
+    "fmi": 19,
+    "dtc": "P00B7-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - ET1 signal - Engine Coolant temperature value out of range"
+  },
+  {
+    "spn": 521032,
+    "fmi": 3,
+    "dtc": "P0191-24",
+    "ecu": "Engine (0x00)",
+    "description": "Rail Pressure Sensor fault. Above maximum threshold (out of range at key-on)"
+  },
+  {
+    "spn": 521032,
+    "fmi": 4,
+    "dtc": "P0191-23",
+    "ecu": "Engine (0x00)",
+    "description": "Rail Pressure Sensor fault. Below minimum threshold (out of range at key-on)"
+  },
+  {
+    "spn": 521032,
+    "fmi": 11,
+    "dtc": "P0191-2A",
+    "ecu": "Engine (0x00)",
+    "description": "Rail Pressure Sensor fault. Exceeds threshold (out of range at key-on)"
+  },
+  {
+    "spn": 521050,
+    "fmi": 31,
+    "dtc": "P062F-49",
+    "ecu": "Engine (0x00)",
+    "description": "ECU non volatile memory fault"
+  },
+  {
+    "spn": 521051,
+    "fmi": 2,
+    "dtc": "P0374-31",
+    "ecu": "Engine (0x00)",
+    "description": "Crank shaft sensor - signal lost (no CPS signal seen in 1 Cam rotation)"
+  },
+  {
+    "spn": 521052,
+    "fmi": 2,
+    "dtc": "P0372-31",
+    "ecu": "Engine (0x00)",
+    "description": "Crank shaft sensor - signal elapsed time between trigger events is too high"
+  },
+  {
+    "spn": 521054,
+    "fmi": 2,
+    "dtc": "P0336-31",
+    "ecu": "Engine (0x00)",
+    "description": "Crank shaft sensor - signal gap lost"
+  },
+  {
+    "spn": 521055,
+    "fmi": 2,
+    "dtc": "P0341-2F",
+    "ecu": "Engine (0x00)",
+    "description": "Cam shaft sensor - signal erratic response"
+  },
+  {
+    "spn": 521056,
+    "fmi": 2,
+    "dtc": "P0341-31",
+    "ecu": "Engine (0x00)",
+    "description": "Cam shaft sensor - signal lost (no Cam signal seen in 2 Crank rotations)"
+  },
+  {
+    "spn": 521057,
+    "fmi": 2,
+    "dtc": "P0344-31",
+    "ecu": "Engine (0x00)",
+    "description": "Cam shaft sensor - signal missing (event within the expected window)"
+  },
+  {
+    "spn": 521058,
+    "fmi": 2,
+    "dtc": "P0341-85",
+    "ecu": "Engine (0x00)",
+    "description": "Cam shaft sensor - signal overspeed detected"
+  },
+  {
+    "spn": 521060,
+    "fmi": 19,
+    "dtc": "U0036-00",
+    "ecu": "Engine (0x00)",
+    "description": "CAN Bus Diagnostics - CAN-0 250kB Bus off fault detected (Bus wires short circuit)"
+  },
+  {
+    "spn": 521061,
+    "fmi": 19,
+    "dtc": "U0045-00",
+    "ecu": "Engine (0x00)",
+    "description": "CAN Bus Diagnostics - CAN-1 500kB Bus off fault detected (Bus wires short circuit)"
+  },
+  {
+    "spn": 521077,
+    "fmi": 2,
+    "dtc": "P1509-86",
+    "ecu": "Engine (0x00)",
+    "description": "CAN fault detected - TSC1 P1 Control Purpose (Idle Speed Governor) error with either (range, checksum, counter)"
+  },
+  {
+    "spn": 521077,
+    "fmi": 20,
+    "dtc": "P1509-85",
+    "ecu": "Engine (0x00)",
+    "description": "CAN fault detected - TSC1 P1 Control Purpose (Idle Speed Governor) error too many messages received"
+  },
+  {
+    "spn": 521093,
+    "fmi": 3,
+    "dtc": "P02EE-19",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 1 - Injector 0 Short Circuit HSD to LSD"
+  },
+  {
+    "spn": 521094,
+    "fmi": 31,
+    "dtc": "P029B-9D",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 1 - Injector 0 absolute MDP value is below threshold"
+  },
+  {
+    "spn": 521097,
+    "fmi": 31,
+    "dtc": "P029A-9B",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 1 - Injector 0 drift fault, fuelling error higher than threshold when operating in the high pressure zone"
+  },
+  {
+    "spn": 521098,
+    "fmi": 31,
+    "dtc": "P029A-9C",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 1 - Injector 0 drift fault, fuelling error higher than threshold when operating in low pressure zone"
+  },
+  {
+    "spn": 521099,
+    "fmi": 31,
+    "dtc": "P029A-00",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 1 - Injector 0 drift fault, fuelling error higher than threshold when operating in medium pressure zone"
+  },
+  {
+    "spn": 521103,
+    "fmi": 31,
+    "dtc": "P029B-9B",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 1 - Injector 0 drift fault, fuelling error lower than threshold when operating in high pressure zone"
+  },
+  {
+    "spn": 521104,
+    "fmi": 31,
+    "dtc": "P029B-9C",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 1 - Injector 0 drift fault, fuelling error lower than threshold when operating in low pressure zone"
+  },
+  {
+    "spn": 521105,
+    "fmi": 31,
+    "dtc": "P029B-00",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 1 - Injector 0 drift fault, fuelling error lower than threshold when operating in medium pressure zone"
+  },
+  {
+    "spn": 521112,
+    "fmi": 3,
+    "dtc": "P02EF-19",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 2 - Injector 3 Short Circuit HSD to LSD"
+  },
+  {
+    "spn": 521113,
+    "fmi": 31,
+    "dtc": "P029F-9D",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 2 - Injector 3 absolute MDP value is below threshold"
+  },
+  {
+    "spn": 521114,
+    "fmi": 31,
+    "dtc": "P130C-00",
+    "ecu": "Engine (0x00)",
+    "description": "No MDP update has occurred in fuelling zone 3 - environmental entry conditions not being satisfied"
+  },
+  {
+    "spn": 521116,
+    "fmi": 31,
+    "dtc": "P029E-9B",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 2 - Injector 3 drift fault, fuelling error higher than threshold when operating in the high pressure zone"
+  },
+  {
+    "spn": 521117,
+    "fmi": 31,
+    "dtc": "P029E-9C",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 2 - Injector 3 drift fault, fuelling error higher than threshold when operating in low pressure zone"
+  },
+  {
+    "spn": 521118,
+    "fmi": 31,
+    "dtc": "P029E-00",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 2 - Injector 3 drift fault, fuelling error higher than threshold when operating in medium pressure zone"
+  },
+  {
+    "spn": 521122,
+    "fmi": 31,
+    "dtc": "P029F-9B",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 2 - Injector 3 drift fault, fuelling error lower than threshold when operating in high pressure zone"
+  },
+  {
+    "spn": 521123,
+    "fmi": 31,
+    "dtc": "P029F-9C",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 2 - Injector 3 drift fault, fuelling error lower than threshold when operating in low pressure zone"
+  },
+  {
+    "spn": 521124,
+    "fmi": 31,
+    "dtc": "P029F-00",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 2 - Injector 3 drift fault, fuelling error lower than threshold when operating in medium pressure zone"
+  },
+  {
+    "spn": 521131,
+    "fmi": 3,
+    "dtc": "P02F0-19",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 3 - Injector 1 Short Circuit HSD to LSD"
+  },
+  {
+    "spn": 521132,
+    "fmi": 31,
+    "dtc": "P02A3-9D",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 3 - Injector 1 absolute MDP value is below threshold"
+  },
+  {
+    "spn": 521133,
+    "fmi": 31,
+    "dtc": "P130A-00",
+    "ecu": "Engine (0x00)",
+    "description": "No MDP update has occurred in fuelling zone 1 - environmental entry conditions not being satisfied"
+  },
+  {
+    "spn": 521135,
+    "fmi": 31,
+    "dtc": "P02A2-9B",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 3 - Injector 1 drift fault, fuelling error higher than threshold when operating in the high pressure zone"
+  },
+  {
+    "spn": 521136,
+    "fmi": 31,
+    "dtc": "P02A2-9C",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 3 - Injector 1 drift fault, fuelling error higher than threshold when operating in low pressure zone"
+  },
+  {
+    "spn": 521137,
+    "fmi": 31,
+    "dtc": "P02A2-00",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 3 - Injector 1 drift fault, fuelling error higher than threshold when operating in medium pressure zone"
+  },
+  {
+    "spn": 521141,
+    "fmi": 31,
+    "dtc": "P02A3-9B",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 3 - Injector 1 drift fault, fuelling error lower than threshold when operating in high pressure zone"
+  },
+  {
+    "spn": 521142,
+    "fmi": 31,
+    "dtc": "P02A3-9C",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 3 - Injector 1 drift fault, fuelling error lower than threshold when operating in low pressure zone"
+  },
+  {
+    "spn": 521143,
+    "fmi": 31,
+    "dtc": "P02A3-00",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 3 - Injector 1 drift fault, fuelling error lower than threshold when operating in medium pressure zone"
+  },
+  {
+    "spn": 521150,
+    "fmi": 3,
+    "dtc": "P02F1-19",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 4 - Injector 2 Short Circuit HSD to LSD"
+  },
+  {
+    "spn": 521151,
+    "fmi": 31,
+    "dtc": "P02A7-9D",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 4 - Injector 2 absolute MDP value is below threshold"
+  },
+  {
+    "spn": 521152,
+    "fmi": 31,
+    "dtc": "P130B-00",
+    "ecu": "Engine (0x00)",
+    "description": "No MDP update has occurred in fuelling zone 2 - environmental entry conditions not being satisfied"
+  },
+  {
+    "spn": 521154,
+    "fmi": 31,
+    "dtc": "P02A6-9B",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 4 - Injector 2 drift fault, fuelling error higher than threshold when operating in the high pressure zone"
+  },
+  {
+    "spn": 521155,
+    "fmi": 31,
+    "dtc": "P02A6-9C",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 4 - Injector 2 drift fault, fuelling error higher than threshold when operating in low pressure zone"
+  },
+  {
+    "spn": 521156,
+    "fmi": 31,
+    "dtc": "P02A6-00",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 4 - Injector 2 drift fault, fuelling error higher than threshold when operating in medium pressure zone"
+  },
+  {
+    "spn": 521160,
+    "fmi": 31,
+    "dtc": "P02A7-9B",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 4 - Injector 2 drift fault, fuelling error lower than threshold when operating in high pressure zone"
+  },
+  {
+    "spn": 521161,
+    "fmi": 31,
+    "dtc": "P02A7-9C",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 4 - Injector 2 drift fault, fuelling error lower than threshold when operating in low pressure zone"
+  },
+  {
+    "spn": 521162,
+    "fmi": 31,
+    "dtc": "P02A7-00",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 4 - Injector 2 drift fault, fuelling error lower than threshold when operating in medium pressure zone"
+  },
+  {
+    "spn": 521175,
+    "fmi": 31,
+    "dtc": "P0325-00",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinders 1&2 - Accelerometer fault (signal/noise ratio too low in idle)"
+  },
+  {
+    "spn": 521176,
+    "fmi": 31,
+    "dtc": "P0330-00",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinders 3&4 - Accelerometer fault (signal/noise ratio too low in idle)"
+  },
+  {
+    "spn": 521185,
+    "fmi": 0,
+    "dtc": "P0088-00",
+    "ecu": "Engine (0x00)",
+    "description": "Rail over pressure fault during IMV only control (over absolute maximum system pressure limit)"
+  },
+  {
+    "spn": 521185,
+    "fmi": 3,
+    "dtc": "P0002-85",
+    "ecu": "Engine (0x00)",
+    "description": "Rail pressure control error (pressure error too high)."
+  },
+  {
+    "spn": 521185,
+    "fmi": 4,
+    "dtc": "P0002-84",
+    "ecu": "Engine (0x00)",
+    "description": "Rail pressure control error (pressure error too low)."
+  },
+  {
+    "spn": 521186,
+    "fmi": 3,
+    "dtc": "P0004-85",
+    "ecu": "Engine (0x00)",
+    "description": "Rail pressure control feedback high error"
+  },
+  {
+    "spn": 521186,
+    "fmi": 4,
+    "dtc": "P0003-84",
+    "ecu": "Engine (0x00)",
+    "description": "Rail pressure control feedback low error"
+  },
+  {
+    "spn": 521187,
+    "fmi": 3,
+    "dtc": "P0004-12",
+    "ecu": "Engine (0x00)",
+    "description": "IMV (LSD) short circuit to Battery circuit (SC2VBATT) fault is detected"
+  },
+  {
+    "spn": 521187,
+    "fmi": 4,
+    "dtc": "P0003-11",
+    "ecu": "Engine (0x00)",
+    "description": "IMV (LSD) short circuit to Ground circuit (SC2G) fault is detected"
+  },
+  {
+    "spn": 521187,
+    "fmi": 5,
+    "dtc": "P0001-13",
+    "ecu": "Engine (0x00)",
+    "description": "IMV driver signal open circuit (OC) fault is detected"
+  },
+  {
+    "spn": 521197,
+    "fmi": 31,
+    "dtc": "P160A-00",
+    "ecu": "Engine (0x00)",
+    "description": "Used only for development"
+  },
+  {
+    "spn": 521199,
+    "fmi": 31,
+    "dtc": "P16D6-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Detected a difference between actual and calculated Engine speed"
+  },
+  {
+    "spn": 521209,
+    "fmi": 31,
+    "dtc": "P1604-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Detected ECU memory integrity fault (RAM integrity)"
+  },
+  {
+    "spn": 521215,
+    "fmi": 31,
+    "dtc": "P1623-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Monitoring Module has identified several errors and disabled the Fuel Injectors"
+  },
+  {
+    "spn": 521219,
+    "fmi": 31,
+    "dtc": "P160D-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM foot pedal fault"
+  },
+  {
+    "spn": 521241,
+    "fmi": 31,
+    "dtc": "P16D2-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Detected an error after resets in Reduced torque mode"
+  },
+  {
+    "spn": 521242,
+    "fmi": 7,
+    "dtc": "P0641-00",
+    "ecu": "Engine (0x00)",
+    "description": "ECU Internal 5V Supply 1 fault"
+  },
+  {
+    "spn": 521243,
+    "fmi": 7,
+    "dtc": "P0651-00",
+    "ecu": "Engine (0x00)",
+    "description": "ECU Internal 5V Supply 2 fault"
+  },
+  {
+    "spn": 521317,
+    "fmi": 13,
+    "dtc": "U059E-81",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1I1 message error from upstream NOx sensor - Incorrect data length"
+  },
+  {
+    "spn": 521317,
+    "fmi": 19,
+    "dtc": "U059E-87",
+    "ecu": "Engine (0x00)",
+    "description": "J1939 CAN message fault timeout - Aftertreatment 1 Intake Gas 1 (AT1IG1)"
+  },
+  {
+    "spn": 521317,
+    "fmi": 19,
+    "dtc": "U059E-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1I1 message error from upstream NOx sensor - Time out"
+  },
+  {
+    "spn": 521318,
+    "fmi": 14,
+    "dtc": "P2BAB-F0",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - EGR Level 2 Requested"
+  },
+  {
+    "spn": 521318,
+    "fmi": 16,
+    "dtc": "P2BAB-68",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - EGR Level 2 Enacted"
+  },
+  {
+    "spn": 521319,
+    "fmi": 19,
+    "dtc": "U059E-29",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1IGC1 message from upstream NOx sensor - Time out"
+  },
+  {
+    "spn": 521321,
+    "fmi": 13,
+    "dtc": "U059F-81",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1O1 message from downstream NOx sensor - Incorrect data length"
+  },
+  {
+    "spn": 521321,
+    "fmi": 19,
+    "dtc": "U059F-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1O1 message from downstream NOx sensor - Time out"
+  },
+  {
+    "spn": 521322,
+    "fmi": 19,
+    "dtc": "U059F-29",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - AT1OGC1 message from downstream NOx sensor - Time out"
+  },
+  {
+    "spn": 521323,
+    "fmi": 11,
+    "dtc": "U0029-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus passive error 250kbps"
+  },
+  {
+    "spn": 521323,
+    "fmi": 19,
+    "dtc": "U0029-88",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus off error 250kbps"
+  },
+  {
+    "spn": 521324,
+    "fmi": 11,
+    "dtc": "U0038-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus passive error 500kbps"
+  },
+  {
+    "spn": 521324,
+    "fmi": 19,
+    "dtc": "U0038-88",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus off error 500kbps"
+  },
+  {
+    "spn": 521325,
+    "fmi": 14,
+    "dtc": "P2BA8-F0",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Interruption Level 2 Requested"
+  },
+  {
+    "spn": 521325,
+    "fmi": 16,
+    "dtc": "P2BA8-68",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Interruption Level 2 Enacted"
+  },
+  {
+    "spn": 521326,
+    "fmi": 14,
+    "dtc": "P2BAA-F0",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Consumption Level 2 Requested"
+  },
+  {
+    "spn": 521326,
+    "fmi": 16,
+    "dtc": "P2BAA-68",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Consumption Level 2 Enacted"
+  },
+  {
+    "spn": 521327,
+    "fmi": 14,
+    "dtc": "P2BA9-F0",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Quality Level 2 Requested"
+  },
+  {
+    "spn": 521327,
+    "fmi": 16,
+    "dtc": "P2BA9-68",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Quality Level 2 Enacted"
+  },
+  {
+    "spn": 521328,
+    "fmi": 14,
+    "dtc": "P2BAE-F0",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - System Tampering Level 2 Requested"
+  },
+  {
+    "spn": 521328,
+    "fmi": 16,
+    "dtc": "P2BAE-68",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - System Tampering Level 2 Enacted"
+  },
+  {
+    "spn": 521329,
+    "fmi": 19,
+    "dtc": "U0401-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - either EEC1, EEC3, ET1, PROSCR2 messages - Time out"
+  },
+  {
+    "spn": 521330,
+    "fmi": 13,
+    "dtc": "U0401-81",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - either EEC1, EEC3, ET1, PROSCR2 messages - Incorrect data length"
+  },
+  {
+    "spn": 521332,
+    "fmi": 13,
+    "dtc": "P2413-81",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - PROSCR14 message - Incorrect data length"
+  },
+  {
+    "spn": 521332,
+    "fmi": 19,
+    "dtc": "P2413-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - PROSCR14 message - Time out or EGR Impeded fault data"
+  },
+  {
+    "spn": 521335,
+    "fmi": 19,
+    "dtc": "P060A-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Monitoring error on DCU"
+  },
+  {
+    "spn": 521351,
+    "fmi": 19,
+    "dtc": "P0606-02",
+    "ecu": "DCU (0x3D)",
+    "description": "Peripheral monitoring error on DCU"
+  },
+  {
+    "spn": 521363,
+    "fmi": 19,
+    "dtc": "P204B-29",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on pressure line while monitoring for blockage"
+  },
+  {
+    "spn": 521364,
+    "fmi": 19,
+    "dtc": "P204B-02",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on pressure line & dosing valve while monitoring for blockage"
+  },
+  {
+    "spn": 521365,
+    "fmi": 19,
+    "dtc": "P204B-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Error while monitoring the stabilisation of pressure"
+  },
+  {
+    "spn": 521366,
+    "fmi": 19,
+    "dtc": "P204F-06",
+    "ecu": "DCU (0x3D)",
+    "description": "Error to detect the clogged filter"
+  },
+  {
+    "spn": 521367,
+    "fmi": 14,
+    "dtc": "P2BAB-94",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - EGR Level 1 Requested"
+  },
+  {
+    "spn": 521367,
+    "fmi": 15,
+    "dtc": "P2BAB-92",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - EGR Level 1 Enacted"
+  },
+  {
+    "spn": 521368,
+    "fmi": 0,
+    "dtc": "P2BAB-9A",
+    "ecu": "Engine (0x00)",
+    "description": "EGR Level3 Enacted"
+  },
+  {
+    "spn": 521368,
+    "fmi": 14,
+    "dtc": "P2BAB-F1",
+    "ecu": "Engine (0x00)",
+    "description": "EGR Level3 Requested"
+  },
+  {
+    "spn": 521369,
+    "fmi": 14,
+    "dtc": "P2BAB-00",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - EGR Warning Requested"
+  },
+  {
+    "spn": 521370,
+    "fmi": 14,
+    "dtc": "P2BA8-94",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Interruption Level 1 Requested"
+  },
+  {
+    "spn": 521370,
+    "fmi": 15,
+    "dtc": "P2BA8-92",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Interruption Level 1 Enacted"
+  },
+  {
+    "spn": 521371,
+    "fmi": 0,
+    "dtc": "P2BA8-9A",
+    "ecu": "Engine (0x00)",
+    "description": "Interruption Level3 Enacted"
+  },
+  {
+    "spn": 521371,
+    "fmi": 14,
+    "dtc": "P2BA8-F1",
+    "ecu": "Engine (0x00)",
+    "description": "Interruption Level3 Requested"
+  },
+  {
+    "spn": 521372,
+    "fmi": 14,
+    "dtc": "P2BA8-00",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Interruption Warning Requested"
+  },
+  {
+    "spn": 521373,
+    "fmi": 14,
+    "dtc": "P2BA7-7B",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Tank Level Warning Requested"
+  },
+  {
+    "spn": 521374,
+    "fmi": 14,
+    "dtc": "P2BAA-94",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Consumption Level 1 Requested"
+  },
+  {
+    "spn": 521374,
+    "fmi": 15,
+    "dtc": "P2BAA-92",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Consumption Level 1 Enacted"
+  },
+  {
+    "spn": 521375,
+    "fmi": 0,
+    "dtc": "P2BAA-9A",
+    "ecu": "Engine (0x00)",
+    "description": "Consumption Level3 Enacted"
+  },
+  {
+    "spn": 521375,
+    "fmi": 14,
+    "dtc": "P2BAA-F1",
+    "ecu": "Engine (0x00)",
+    "description": "Consumption Level3 Requested"
+  },
+  {
+    "spn": 521376,
+    "fmi": 14,
+    "dtc": "P2BAA-00",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Consumption Warning Requested"
+  },
+  {
+    "spn": 521377,
+    "fmi": 14,
+    "dtc": "P2BA9-94",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Quality Level 1 Requested"
+  },
+  {
+    "spn": 521377,
+    "fmi": 15,
+    "dtc": "P2BA9-92",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Quality Level 1 Enacted"
+  },
+  {
+    "spn": 521378,
+    "fmi": 0,
+    "dtc": "P2BA9-9A",
+    "ecu": "Engine (0x00)",
+    "description": "Quality Level3 Enacted"
+  },
+  {
+    "spn": 521378,
+    "fmi": 14,
+    "dtc": "P2BA9-F1",
+    "ecu": "Engine (0x00)",
+    "description": "Quality Level3 Requested"
+  },
+  {
+    "spn": 521379,
+    "fmi": 14,
+    "dtc": "P2BA9-00",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Quality Warning Requested"
+  },
+  {
+    "spn": 521380,
+    "fmi": 14,
+    "dtc": "P2BAE-94",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - System Tampering Level 1 Requested"
+  },
+  {
+    "spn": 521380,
+    "fmi": 15,
+    "dtc": "P2BAE-92",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - System Tampering Level 1 Enacted"
+  },
+  {
+    "spn": 521381,
+    "fmi": 0,
+    "dtc": "P2BAE-9A",
+    "ecu": "Engine (0x00)",
+    "description": "System Tampering Level 3 Enacted"
+  },
+  {
+    "spn": 521381,
+    "fmi": 14,
+    "dtc": "P2BAE-F1",
+    "ecu": "Engine (0x00)",
+    "description": "System Tampering Level 3 Requested"
+  },
+  {
+    "spn": 521382,
+    "fmi": 14,
+    "dtc": "P2BAE-00",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - System Tampering Warning"
+  },
+  {
+    "spn": 521387,
+    "fmi": 16,
+    "dtc": "P2428-17",
+    "ecu": "DCU (0x3D)",
+    "description": "Exhaust catalyst temperature (DPF In temp sensor) temperature above maximum limit (Received from the ECU via CAN)"
+  },
+  {
+    "spn": 521388,
+    "fmi": 18,
+    "dtc": "P242B-23",
+    "ecu": "DCU (0x3D)",
+    "description": "Exhaust catalyst temperature (DPF In temp sensor) temperature below minimum limit (Received from the ECU via CAN)"
+  },
+  {
+    "spn": 521389,
+    "fmi": 16,
+    "dtc": "P208B-22",
+    "ecu": "DCU (0x3D)",
+    "description": "Supply module internal duty cycle in invalid range"
+  },
+  {
+    "spn": 521389,
+    "fmi": 18,
+    "dtc": "P208B-21",
+    "ecu": "DCU (0x3D)",
+    "description": "Supply module internal duty cycle below min range"
+  },
+  {
+    "spn": 521390,
+    "fmi": 31,
+    "dtc": "P20A0-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for open load of backflow pump actuator powerstage"
+  },
+  {
+    "spn": 521391,
+    "fmi": 0,
+    "dtc": "P20A1-4B",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for over temperature of backflow pump actuator powerstage"
+  },
+  {
+    "spn": 521392,
+    "fmi": 3,
+    "dtc": "P20A3-13",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to battery of backflow pump actuator powerstage"
+  },
+  {
+    "spn": 521393,
+    "fmi": 4,
+    "dtc": "P20A2-14",
+    "ecu": "DCU (0x3D)",
+    "description": "Error for short to ground of backflow pump actuator powerstage"
+  },
+  {
+    "spn": 521394,
+    "fmi": 0,
+    "dtc": "P20BE-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on supply module heater"
+  },
+  {
+    "spn": 521394,
+    "fmi": 11,
+    "dtc": "P20BE-02",
+    "ecu": "DCU (0x3D)",
+    "description": "Error on supply module heater temperature sensor"
+  },
+  {
+    "spn": 521394,
+    "fmi": 16,
+    "dtc": "P20B6-22",
+    "ecu": "DCU (0x3D)",
+    "description": "Supply module heater temperature duty cycle above maximum range"
+  },
+  {
+    "spn": 521394,
+    "fmi": 18,
+    "dtc": "P20B6-21",
+    "ecu": "DCU (0x3D)",
+    "description": "Supply module heater temperature duty cycle below minimum range"
+  },
+  {
+    "spn": 521395,
+    "fmi": 31,
+    "dtc": "P204F-7A",
+    "ecu": "DCU (0x3D)",
+    "description": "Error to detect leakage during no dose"
+  },
+  {
+    "spn": 521397,
+    "fmi": 19,
+    "dtc": "P2A00-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Upstream NOx sensor not mounted or loose"
+  },
+  {
+    "spn": 521398,
+    "fmi": 19,
+    "dtc": "P2A01-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Downstream NOx sensor not mounted or loose"
+  },
+  {
+    "spn": 521418,
+    "fmi": 19,
+    "dtc": "P3401-87",
+    "ecu": "DCU (0x3D)",
+    "description": "Diesel Exhaust Fluid Concentration sensing element open circuit detected by the Tank head unit"
+  },
+  {
+    "spn": 521419,
+    "fmi": 19,
+    "dtc": "P3402-87",
+    "ecu": "DCU (0x3D)",
+    "description": "Diesel Exhaust Fluid Concentration high detected by the Tank head unit"
+  },
+  {
+    "spn": 521420,
+    "fmi": 19,
+    "dtc": "P3403-87",
+    "ecu": "DCU (0x3D)",
+    "description": "Diesel Exhaust Fluid Concentration low detected by the Tank head unit"
+  },
+  {
+    "spn": 521421,
+    "fmi": 19,
+    "dtc": "P3404-87",
+    "ecu": "DCU (0x3D)",
+    "description": "Diesel Exhaust Fluid Temperature2 sensor excessive ambient/operating temperature detected by the Tank head unit"
+  },
+  {
+    "spn": 521422,
+    "fmi": 19,
+    "dtc": "P3405-87",
+    "ecu": "DCU (0x3D)",
+    "description": "Diesel Exhaust Fluid Temperature2 is too high detected by the Tank head unit"
+  },
+  {
+    "spn": 521430,
+    "fmi": 19,
+    "dtc": "P3406-87",
+    "ecu": "DCU (0x3D)",
+    "description": "Diesel Exhaust Fluid Temperature2 is too low detected by the Tank head unit"
+  },
+  {
+    "spn": 521431,
+    "fmi": 19,
+    "dtc": "P3407-87",
+    "ecu": "DCU (0x3D)",
+    "description": "Diesel Exhaust Fluid Temperature2 sensor open circuit or shorted high detected by the Tank head unit"
+  },
+  {
+    "spn": 521432,
+    "fmi": 19,
+    "dtc": "P3408-87",
+    "ecu": "DCU (0x3D)",
+    "description": "Diesel Exhaust Fluid Temperature2 sensor short circuit to ground detected by the Tank head unit"
+  },
+  {
+    "spn": 521433,
+    "fmi": 19,
+    "dtc": "P3409-87",
+    "ecu": "DCU (0x3D)",
+    "description": "Diesel Exhaust Fluid Level sensor excessive ambient/operating detected by the Tank head unit"
+  },
+  {
+    "spn": 521450,
+    "fmi": 19,
+    "dtc": "P203B-00",
+    "ecu": "DCU (0x3D)",
+    "description": "Tank level signal error"
+  },
+  {
+    "spn": 521451,
+    "fmi": 14,
+    "dtc": "P2BA7-94",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Tank Level Level 1 Requested"
+  },
+  {
+    "spn": 521451,
+    "fmi": 15,
+    "dtc": "P2BA7-92",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Tank Level Level 1 Enacted"
+  },
+  {
+    "spn": 521452,
+    "fmi": 14,
+    "dtc": "P2BA7-F0",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Tank Level Level 2 Requested"
+  },
+  {
+    "spn": 521452,
+    "fmi": 16,
+    "dtc": "P2BA7-68",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Tank Level Level 2 Enacted"
+  },
+  {
+    "spn": 521453,
+    "fmi": 0,
+    "dtc": "P2BA7-9A",
+    "ecu": "Engine (0x00)",
+    "description": "Level Level3 Enacted"
+  },
+  {
+    "spn": 521453,
+    "fmi": 14,
+    "dtc": "P2BA7-F1",
+    "ecu": "Engine (0x00)",
+    "description": "Level Level3 Requested"
+  },
+  {
+    "spn": 521455,
+    "fmi": 19,
+    "dtc": "U010E-87",
+    "ecu": "Engine (0x00)",
+    "description": "J1939 CAN message fault timeout - Aftertreatment Inducement Status (JCBPM10) JCB-specific"
+  },
+  {
+    "spn": 521456,
+    "fmi": 19,
+    "dtc": "U040F-81",
+    "ecu": "Engine (0x00)",
+    "description": "Engine rating mismatch detected"
+  },
+  {
+    "spn": 521457,
+    "fmi": 19,
+    "dtc": "U010E-08",
+    "ecu": "Engine (0x00)",
+    "description": "J1939 CAN message fault timeout - DCU Engine Rating (PROSCRT2) JCB-specific"
+  },
+  {
+    "spn": 521458,
+    "fmi": 0,
+    "dtc": "P204F-9A",
+    "ecu": "Engine (0x00)",
+    "description": "Inducement Status - Repeat Offence Active"
+  },
+  {
+    "spn": 521459,
+    "fmi": 0,
+    "dtc": "P3424-85",
+    "ecu": "Engine (0x00)",
+    "description": "SCR Partially Blocked - Plugged"
+  },
+  {
+    "spn": 521460,
+    "fmi": 0,
+    "dtc": "P3425-85",
+    "ecu": "Engine (0x00)",
+    "description": "SCR Fully Blocked - Overloaded"
+  },
+  {
+    "spn": 521474,
+    "fmi": 31,
+    "dtc": "P1130-49",
+    "ecu": "Engine (0x00)",
+    "description": "CAN MAF Senor - Differential Pressure Sensor defect"
+  },
+  {
+    "spn": 521475,
+    "fmi": 31,
+    "dtc": "P1131-49",
+    "ecu": "Engine (0x00)",
+    "description": "CAN MAF Senor - Absolute Pressure Sensor defect"
+  },
+  {
+    "spn": 521476,
+    "fmi": 31,
+    "dtc": "P1132-49",
+    "ecu": "Engine (0x00)",
+    "description": "CAN MAF Senor - Temperature Sensor defect"
+  },
+  {
+    "spn": 521477,
+    "fmi": 0,
+    "dtc": "P1134-98",
+    "ecu": "Engine (0x00)",
+    "description": "CAN MAF Senor - Internal temperature >125°C"
+  },
+  {
+    "spn": 521477,
+    "fmi": 16,
+    "dtc": "P1133-00",
+    "ecu": "Engine (0x00)",
+    "description": "CAN MAF Senor - Internal temperature >120°C"
+  },
+  {
+    "spn": 521478,
+    "fmi": 0,
+    "dtc": "P1136-98",
+    "ecu": "Engine (0x00)",
+    "description": "CAN MAF Senor - Inlet Air temp >250°C"
+  },
+  {
+    "spn": 521478,
+    "fmi": 16,
+    "dtc": "P1135-00",
+    "ecu": "Engine (0x00)",
+    "description": "CAN MAF Senor - Inlet Air temp >230°C"
+  },
+  {
+    "spn": 521479,
+    "fmi": 19,
+    "dtc": "U2B00-87",
+    "ecu": "Engine (0x00)",
+    "description": "CAN MAF Sensor - Air flow/pressure/temperature CAN message missing, time out fault"
+  },
+  {
+    "spn": 521480,
+    "fmi": 19,
+    "dtc": "U2B01-87",
+    "ecu": "Engine (0x00)",
+    "description": "CAN MAF Sensor - Adaption/learn value CAN message missing, time out fault"
+  },
+  {
+    "spn": 521481,
+    "fmi": 2,
+    "dtc": "P2227-28",
+    "ecu": "Engine (0x00)",
+    "description": "Digital Barometric pressure sensor signal out of range"
+  },
+  {
+    "spn": 521481,
+    "fmi": 31,
+    "dtc": "P2226-02",
+    "ecu": "Engine (0x00)",
+    "description": "Digital Barometric pressure sensor failure"
+  },
+  {
+    "spn": 521482,
+    "fmi": 31,
+    "dtc": "P2226-04",
+    "ecu": "Engine (0x00)",
+    "description": "Digital Barometric pressure sensor serial peripheral interface failure"
+  },
+  {
+    "spn": 521483,
+    "fmi": 3,
+    "dtc": "P0560-17",
+    "ecu": "Engine (0x00)",
+    "description": "Battery Voltage internal monitoring has detected above the threshold"
+  },
+  {
+    "spn": 521483,
+    "fmi": 4,
+    "dtc": "P0560-16",
+    "ecu": "Engine (0x00)",
+    "description": "Battery Voltage internal monitoring has detected below the threshold"
+  },
+  {
+    "spn": 521484,
+    "fmi": 13,
+    "dtc": "P0602-F1",
+    "ecu": "Engine (0x00)",
+    "description": "Injector C2I data not programmed"
+  },
+  {
+    "spn": 521485,
+    "fmi": 13,
+    "dtc": "P0602-F2",
+    "ecu": "Engine (0x00)",
+    "description": "Injector C2I data not programmed"
+  },
+  {
+    "spn": 521486,
+    "fmi": 13,
+    "dtc": "P0602-F3",
+    "ecu": "Engine (0x00)",
+    "description": "Injector C2I data not programmed"
+  },
+  {
+    "spn": 521487,
+    "fmi": 13,
+    "dtc": "P0602-F4",
+    "ecu": "Engine (0x00)",
+    "description": "Injector C2I data not programmed"
+  },
+  {
+    "spn": 521489,
+    "fmi": 2,
+    "dtc": "P0630-46",
+    "ecu": "Engine (0x00)",
+    "description": "ECU Engine data plate information fault - NVM Corrupted"
+  },
+  {
+    "spn": 521489,
+    "fmi": 31,
+    "dtc": "P0630-51",
+    "ecu": "Engine (0x00)",
+    "description": "ECU Engine data plate information fault - Not programmed"
+  },
+  {
+    "spn": 521492,
+    "fmi": 12,
+    "dtc": "P060B-04",
+    "ecu": "Engine (0x00)",
+    "description": "ESM detected ADC fault"
+  },
+  {
+    "spn": 521493,
+    "fmi": 31,
+    "dtc": "P157F-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM detected fault with Battery Voltage"
+  },
+  {
+    "spn": 521496,
+    "fmi": 31,
+    "dtc": "P1640-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Detected a Bad Response From the Monitoring Module"
+  },
+  {
+    "spn": 521499,
+    "fmi": 31,
+    "dtc": "P1625-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Detected a Background Flow Check faiure"
+  },
+  {
+    "spn": 521506,
+    "fmi": 19,
+    "dtc": "U0029-00",
+    "ecu": "Engine (0x00)",
+    "description": "CAN Bus Diagnostics - CAN-0 250kB Passive fault detected (Bus wires open circuit or no other node responding)"
+  },
+  {
+    "spn": 521507,
+    "fmi": 19,
+    "dtc": "U0038-00",
+    "ecu": "Engine (0x00)",
+    "description": "CAN Bus Diagnostics - CAN-1 500kB Passive fault detected (Bus wires open circuit or no other node responding)"
+  },
+  {
+    "spn": 521508,
+    "fmi": 31,
+    "dtc": "P1560-00",
+    "ecu": "Engine (0x00)",
+    "description": "ECU External Voltage Diagnostics fault (ECU DCM-7.24)"
+  },
+  {
+    "spn": 521510,
+    "fmi": 31,
+    "dtc": "P129B-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Injector Trim MDP Fault - MDP Correction High Failure"
+  },
+  {
+    "spn": 521512,
+    "fmi": 31,
+    "dtc": "P02CC-00",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 1 - Injector 0, failed MDP update (due to convergence criteria, or conditions not being met during the update)."
+  },
+  {
+    "spn": 521513,
+    "fmi": 31,
+    "dtc": "P02D0-00",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 3 - Injector 1, failed MDP update (due to convergence criteria, or conditions not being met during the update)."
+  },
+  {
+    "spn": 521514,
+    "fmi": 31,
+    "dtc": "P02D2-00",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 4 - Injector 2, failed MDP update (due to convergence criteria, or conditions not being met during the update)."
+  },
+  {
+    "spn": 521515,
+    "fmi": 31,
+    "dtc": "P02CE-00",
+    "ecu": "Engine (0x00)",
+    "description": "Cylinder 2 - Injector 3, failed MDP update (due to convergence criteria, or conditions not being met during the update)."
+  },
+  {
+    "spn": 521516,
+    "fmi": 31,
+    "dtc": "P018F-00",
+    "ecu": "Engine (0x00)",
+    "description": "Fuel Pressure Regulator Limp Home Pressure Limiting Valve (LHPLV) detected as activated"
+  },
+  {
+    "spn": 521520,
+    "fmi": 3,
+    "dtc": "P244B-12",
+    "ecu": "Engine (0x00)",
+    "description": "Differential pressure SENT sensor - Signal input too high (ADC overflow)"
+  },
+  {
+    "spn": 521520,
+    "fmi": 4,
+    "dtc": "P244C-11",
+    "ecu": "Engine (0x00)",
+    "description": "Differential pressure SENT sensor - Signal input too low (ADC overflow)"
+  },
+  {
+    "spn": 521521,
+    "fmi": 31,
+    "dtc": "P1137-00",
+    "ecu": "Engine (0x00)",
+    "description": "Differential pressure SENT sensor - Signal path error, Built-In-Self-Test (BIST)"
+  },
+  {
+    "spn": 521522,
+    "fmi": 31,
+    "dtc": "P1138-00",
+    "ecu": "Engine (0x00)",
+    "description": "Differential pressure SENT sensor - Diode signal error (bond defect)"
+  },
+  {
+    "spn": 521523,
+    "fmi": 31,
+    "dtc": "P1139-00",
+    "ecu": "Engine (0x00)",
+    "description": "Differential pressure SENT sensor - Element error (bond defect, etc.)"
+  },
+  {
+    "spn": 521524,
+    "fmi": 3,
+    "dtc": "P244B-00",
+    "ecu": "Engine (0x00)",
+    "description": "Differential pressure SENT sensor - Signal too high (more than 10% of range)"
+  },
+  {
+    "spn": 521524,
+    "fmi": 4,
+    "dtc": "P244C-00",
+    "ecu": "Engine (0x00)",
+    "description": "Differential pressure SENT sensor - Signal too low (more than 10% of range)"
+  },
+  {
+    "spn": 521525,
+    "fmi": 31,
+    "dtc": "P113A-00",
+    "ecu": "Engine (0x00)",
+    "description": "Differential pressure SENT sensor - Signal processing and initialisation error (self-checks)"
+  },
+  {
+    "spn": 521526,
+    "fmi": 4,
+    "dtc": "P113B-11",
+    "ecu": "Engine (0x00)",
+    "description": "Differential pressure SENT sensor - Undervoltage detection <4,0V"
+  },
+  {
+    "spn": 521527,
+    "fmi": 6,
+    "dtc": "P0406-19",
+    "ecu": "Engine (0x00)",
+    "description": "EGR valve H-bridge drive over current on negative side"
+  },
+  {
+    "spn": 521529,
+    "fmi": 3,
+    "dtc": "P0406-12",
+    "ecu": "Engine (0x00)",
+    "description": "EGR valve H-bridge drive short circuit to battery on negative side"
+  },
+  {
+    "spn": 521534,
+    "fmi": 31,
+    "dtc": "P1141-47",
+    "ecu": "Engine (0x00)",
+    "description": "Engine Safety Monitor - Watchdog failure"
+  },
+  {
+    "spn": 521535,
+    "fmi": 31,
+    "dtc": "P1142-00",
+    "ecu": "Engine (0x00)",
+    "description": "EGR High Pressure System - EGR valve first close hard stop learning out of range"
+  },
+  {
+    "spn": 521537,
+    "fmi": 31,
+    "dtc": "P1144-00",
+    "ecu": "Engine (0x00)",
+    "description": "EGR High Pressure System - EGR valve close hard stop long deviation fault"
+  },
+  {
+    "spn": 521538,
+    "fmi": 31,
+    "dtc": "P1145-00",
+    "ecu": "Engine (0x00)",
+    "description": "EGR High Pressure System - EGR valve close hard stop short deviation fault"
+  },
+  {
+    "spn": 521541,
+    "fmi": 31,
+    "dtc": "P1148-00",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle Actuator - Throttle valve first close hard stop learning out of range"
+  },
+  {
+    "spn": 521542,
+    "fmi": 31,
+    "dtc": "P1149-00",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle Actuator - Throttle valve first open hard stop learning out of range"
+  },
+  {
+    "spn": 521543,
+    "fmi": 31,
+    "dtc": "P114A-00",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle Actuator - Throttle valve close hard stop long deviation fault"
+  },
+  {
+    "spn": 521544,
+    "fmi": 31,
+    "dtc": "P114B-00",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle Actuator - Throttle valve close hard stop short deviation fault"
+  },
+  {
+    "spn": 521545,
+    "fmi": 31,
+    "dtc": "P114C-00",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle Actuator - Throttle valve open hard stop long deviation fault"
+  },
+  {
+    "spn": 521546,
+    "fmi": 31,
+    "dtc": "P114D-00",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle Actuator - Throttle valve open hard stop short deviation fault"
+  },
+  {
+    "spn": 521547,
+    "fmi": 31,
+    "dtc": "P114E-00",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle Actuator - Throttle valve Anti-stuck procedure count exceeded calibrateable limit"
+  },
+  {
+    "spn": 521548,
+    "fmi": 6,
+    "dtc": "P2103-19",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle H-bridge drive over current on negative side"
+  },
+  {
+    "spn": 521550,
+    "fmi": 3,
+    "dtc": "P2103-12",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle H-bridge drive short circuit to Battery on negative side"
+  },
+  {
+    "spn": 521555,
+    "fmi": 31,
+    "dtc": "P1156-00",
+    "ecu": "Engine (0x00)",
+    "description": "Turbo High Pressure System - Turbo valve Anti-stuck procedure count exceeded calibrateable limit"
+  },
+  {
+    "spn": 521556,
+    "fmi": 31,
+    "dtc": "P1157-00",
+    "ecu": "Engine (0x00)",
+    "description": "Turbo High Pressure System - Turbo valve first close hard stop learning out of range"
+  },
+  {
+    "spn": 521558,
+    "fmi": 31,
+    "dtc": "P1159-00",
+    "ecu": "Engine (0x00)",
+    "description": "Turbo High Pressure System - Turbo valve close hard stop long deviation fault"
+  },
+  {
+    "spn": 521559,
+    "fmi": 31,
+    "dtc": "P115A-00",
+    "ecu": "Engine (0x00)",
+    "description": "Turbo High Pressure System - Turbo valve close hard stop short deviation fault"
+  },
+  {
+    "spn": 521563,
+    "fmi": 31,
+    "dtc": "P2453-95",
+    "ecu": "Engine (0x00)",
+    "description": "DPF Delta pressure sensor signal plausibility fault detected - (DPF hoses to DP sensor crossed)"
+  },
+  {
+    "spn": 521564,
+    "fmi": 31,
+    "dtc": "P2453-97",
+    "ecu": "Engine (0x00)",
+    "description": "DPF Delta pressure sensor signal plausibility fault detected - (DPF hoses to DP sensor blocked)"
+  },
+  {
+    "spn": 521565,
+    "fmi": 31,
+    "dtc": "P244A-93",
+    "ecu": "Engine (0x00)",
+    "description": "DPF detected as empty (substrate removed)"
+  },
+  {
+    "spn": 521566,
+    "fmi": 31,
+    "dtc": "P1160-00",
+    "ecu": "Engine (0x00)",
+    "description": "EGR High Pressure System - EGR valve Anti-stuck procedure count exceeded calibrateable limit"
+  },
+  {
+    "spn": 521569,
+    "fmi": 31,
+    "dtc": "P0403-71",
+    "ecu": "Engine (0x00)",
+    "description": "EGR High Pressure System - EGR valve Anti-stuck procedure has failed, the valve is stuck"
+  },
+  {
+    "spn": 521571,
+    "fmi": 31,
+    "dtc": "P2101-71",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle Actuator - Throttle valve Anti-stuck procedure has failed, the valve is stuck"
+  },
+  {
+    "spn": 521572,
+    "fmi": 31,
+    "dtc": "P0033-71",
+    "ecu": "Engine (0x00)",
+    "description": "Turbo High Pressure System - Turbo valve Anti-stuck procedure has failed, the valve is stuck"
+  },
+  {
+    "spn": 521573,
+    "fmi": 3,
+    "dtc": "P0004-17",
+    "ecu": "Engine (0x00)",
+    "description": "IMV (HSD) short circuit to Battery circuit (SC2VBATT) fault is detected"
+  },
+  {
+    "spn": 521573,
+    "fmi": 4,
+    "dtc": "P0003-16",
+    "ecu": "Engine (0x00)",
+    "description": "IMV (HSD) short circuit to Ground circuit (SC2G) fault is detected"
+  },
+  {
+    "spn": 522577,
+    "fmi": 3,
+    "dtc": "P0092-17",
+    "ecu": "Engine (0x00)",
+    "description": "HPV (HSD) short circuit to Battery circuit (SC2VBATT) fault is detected"
+  },
+  {
+    "spn": 522577,
+    "fmi": 4,
+    "dtc": "P0091-16",
+    "ecu": "Engine (0x00)",
+    "description": "HPV (HSD) short circuit to Ground circuit (SC2G) fault is detected"
+  },
+  {
+    "spn": 522578,
+    "fmi": 31,
+    "dtc": "P0092-1B",
+    "ecu": "Engine (0x00)",
+    "description": "High HPV resistance fault is detected"
+  },
+  {
+    "spn": 522579,
+    "fmi": 31,
+    "dtc": "P0091-1A",
+    "ecu": "Engine (0x00)",
+    "description": "Low HPV resistance fault is detected"
+  },
+  {
+    "spn": 522580,
+    "fmi": 31,
+    "dtc": "P0092-19",
+    "ecu": "Engine (0x00)",
+    "description": "High HPV current feedback fault is detected"
+  },
+  {
+    "spn": 522581,
+    "fmi": 31,
+    "dtc": "P0091-18",
+    "ecu": "Engine (0x00)",
+    "description": "Low HPV current feedback fault is detected"
+  },
+  {
+    "spn": 522582,
+    "fmi": 31,
+    "dtc": "P0092-35",
+    "ecu": "Engine (0x00)",
+    "description": "High HPV control current trim detection"
+  },
+  {
+    "spn": 522583,
+    "fmi": 31,
+    "dtc": "P0091-34",
+    "ecu": "Engine (0x00)",
+    "description": "Low HPV control current trim detection"
+  },
+  {
+    "spn": 522584,
+    "fmi": 31,
+    "dtc": "P0089-AC",
+    "ecu": "Engine (0x00)",
+    "description": "Rail under pressure fault during HPV only control. The rail pressure feedback has exceeded the allowed error below the demand"
+  },
+  {
+    "spn": 522585,
+    "fmi": 31,
+    "dtc": "P0089-AD",
+    "ecu": "Engine (0x00)",
+    "description": "Rail over pressure fault during HPV only control. The rail pressure feedback has exceeded the allowed error above the demand"
+  },
+  {
+    "spn": 522586,
+    "fmi": 31,
+    "dtc": "P1194-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Detected Clock Monitoring fault"
+  },
+  {
+    "spn": 522587,
+    "fmi": 31,
+    "dtc": "P1195-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Function Safety Monitoring fault detected"
+  },
+  {
+    "spn": 522588,
+    "fmi": 31,
+    "dtc": "P1196-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Level-2 Prime Fault Detected"
+  },
+  {
+    "spn": 522589,
+    "fmi": 31,
+    "dtc": "P1197-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM L2 QM scheduling monitoring fault soft"
+  },
+  {
+    "spn": 522590,
+    "fmi": 31,
+    "dtc": "P1198-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Lock Monitoring Fault Detected"
+  },
+  {
+    "spn": 522591,
+    "fmi": 31,
+    "dtc": "P1199-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Memory Integrity configuration fault"
+  },
+  {
+    "spn": 522592,
+    "fmi": 31,
+    "dtc": "P119A-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM MIC flash fault (MIC = Memory Integrity-test Config)"
+  },
+  {
+    "spn": 522593,
+    "fmi": 31,
+    "dtc": "P119B-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM memory protection fault"
+  },
+  {
+    "spn": 522594,
+    "fmi": 31,
+    "dtc": "P119C-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Pulse check fault"
+  },
+  {
+    "spn": 522595,
+    "fmi": 31,
+    "dtc": "P119D-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Pulse comparison fault"
+  },
+  {
+    "spn": 522596,
+    "fmi": 31,
+    "dtc": "P119E-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM scheduler monitoring fault"
+  },
+  {
+    "spn": 522597,
+    "fmi": 31,
+    "dtc": "P119F-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM SOP test OUTEN fault (SOP = Shut off path) - Outen signal will disable PWM command in case of ESM failure"
+  },
+  {
+    "spn": 522598,
+    "fmi": 31,
+    "dtc": "P11A0-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM SOP CAN fault"
+  },
+  {
+    "spn": 522599,
+    "fmi": 31,
+    "dtc": "P11A1-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM SOP test FC fault"
+  },
+  {
+    "spn": 522600,
+    "fmi": 31,
+    "dtc": "P11A2-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM SOP fuel pump fault"
+  },
+  {
+    "spn": 522601,
+    "fmi": 31,
+    "dtc": "P11A3-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM SOP test MM fault"
+  },
+  {
+    "spn": 522602,
+    "fmi": 31,
+    "dtc": "P11A4-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM SOP test on starter motor fault"
+  },
+  {
+    "spn": 522604,
+    "fmi": 2,
+    "dtc": "P1209-86",
+    "ecu": "Engine (0x00)",
+    "description": "CAN fault detected - TSC1 P32 Control Purpose (All Speed Governor) error with either (range, checksum, counter)"
+  },
+  {
+    "spn": 522604,
+    "fmi": 20,
+    "dtc": "P1209-85",
+    "ecu": "Engine (0x00)",
+    "description": "CAN fault detected - TSC1 P32 Control Purpose (All Speed Governor) error too many messages received"
+  },
+  {
+    "spn": 522605,
+    "fmi": 31,
+    "dtc": "P2459-7A",
+    "ecu": "Engine (0x00)",
+    "description": "Diesel Particulate Filter Regeneration Frequency: Oil Dilution Protection"
+  },
+  {
+    "spn": 522606,
+    "fmi": 31,
+    "dtc": "P2459-00",
+    "ecu": "Engine (0x00)",
+    "description": "DPF regeneration fault. Set if regens are too frequent"
+  },
+  {
+    "spn": 522607,
+    "fmi": 31,
+    "dtc": "P2459-85",
+    "ecu": "Engine (0x00)",
+    "description": "DPF number of incomplete regenerations - (Severe warning, Manual regen required)"
+  },
+  {
+    "spn": 522608,
+    "fmi": 31,
+    "dtc": "P2459-65",
+    "ecu": "Engine (0x00)",
+    "description": "Second threshold time since last DPF regeneration is elapsed"
+  },
+  {
+    "spn": 522609,
+    "fmi": 31,
+    "dtc": "P0403-08",
+    "ecu": "Engine (0x00)",
+    "description": "EGR valve H-bridge drive micro to device bus error"
+  },
+  {
+    "spn": 522610,
+    "fmi": 6,
+    "dtc": "P0403-19",
+    "ecu": "Engine (0x00)",
+    "description": "EGR valve H-bridge drive over current on positive side"
+  },
+  {
+    "spn": 522611,
+    "fmi": 4,
+    "dtc": "P0403-11",
+    "ecu": "Engine (0x00)",
+    "description": "EGR valve H-bridge drive short circuit to ground on positive side"
+  },
+  {
+    "spn": 522612,
+    "fmi": 31,
+    "dtc": "P2100-08",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle H-bridge drive micro to device bus error"
+  },
+  {
+    "spn": 522613,
+    "fmi": 6,
+    "dtc": "P2100-19",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle H-bridge drive over current on positive side"
+  },
+  {
+    "spn": 522614,
+    "fmi": 4,
+    "dtc": "P2100-11",
+    "ecu": "Engine (0x00)",
+    "description": "Intake Throttle H-bridge drive short circuit to Ground on positive side"
+  },
+  {
+    "spn": 522615,
+    "fmi": 31,
+    "dtc": "P0045-08",
+    "ecu": "Engine (0x00)",
+    "description": "Turbocharger H-bridge drive micro to device bus error"
+  },
+  {
+    "spn": 522616,
+    "fmi": 6,
+    "dtc": "P0048-19",
+    "ecu": "Engine (0x00)",
+    "description": "Turbocharger H-bridge drive over current on negative side"
+  },
+  {
+    "spn": 522617,
+    "fmi": 6,
+    "dtc": "P0045-19",
+    "ecu": "Engine (0x00)",
+    "description": "Turbocharger H-bridge drive over current on positive side"
+  },
+  {
+    "spn": 522618,
+    "fmi": 4,
+    "dtc": "P0045-11",
+    "ecu": "Engine (0x00)",
+    "description": "Turbocharger H-bridge drive short circuit to Ground on positive side"
+  },
+  {
+    "spn": 522619,
+    "fmi": 3,
+    "dtc": "P0045-12",
+    "ecu": "Engine (0x00)",
+    "description": "Turbocharger H-bridge drive short circuit to Battery on positive side"
+  },
+  {
+    "spn": 522620,
+    "fmi": 31,
+    "dtc": "P0089-64",
+    "ecu": "Engine (0x00)",
+    "description": "HPV slope drift detection"
+  },
+  {
+    "spn": 522621,
+    "fmi": 31,
+    "dtc": "P0089-25",
+    "ecu": "Engine (0x00)",
+    "description": "An abnormal variation of the slope has been detected since the last dirving cycle"
+  },
+  {
+    "spn": 522622,
+    "fmi": 31,
+    "dtc": "P0089-77",
+    "ecu": "Engine (0x00)",
+    "description": "HPV did not close before the requested time"
+  },
+  {
+    "spn": 522623,
+    "fmi": 31,
+    "dtc": "P116A-49",
+    "ecu": "Engine (0x00)",
+    "description": "Internal Control Module Monitoring Processor Group_0"
+  },
+  {
+    "spn": 522624,
+    "fmi": 31,
+    "dtc": "P116B-49",
+    "ecu": "Engine (0x00)",
+    "description": "Internal Control Module Monitoring Processor Group_1"
+  },
+  {
+    "spn": 522625,
+    "fmi": 31,
+    "dtc": "P116C-49",
+    "ecu": "Engine (0x00)",
+    "description": "Internal Control Module Monitoring Processor Group_2"
+  },
+  {
+    "spn": 522626,
+    "fmi": 31,
+    "dtc": "P116D-49",
+    "ecu": "Engine (0x00)",
+    "description": "Internal Control Module Monitoring Processor Group_5"
+  },
+  {
+    "spn": 522627,
+    "fmi": 31,
+    "dtc": "P116E-49",
+    "ecu": "Engine (0x00)",
+    "description": "Internal Control Module Monitoring Processor Group_6"
+  },
+  {
+    "spn": 522628,
+    "fmi": 31,
+    "dtc": "P116F-49",
+    "ecu": "Engine (0x00)",
+    "description": "Internal Control Module Monitoring Processor Group_7"
+  },
+  {
+    "spn": 522629,
+    "fmi": 31,
+    "dtc": "P11A6-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM reset monitoring fault"
+  },
+  {
+    "spn": 522630,
+    "fmi": 7,
+    "dtc": "P060A-49",
+    "ecu": "Engine (0x00)",
+    "description": "Fault detected with C2MIO IC in ECU"
+  },
+  {
+    "spn": 522633,
+    "fmi": 31,
+    "dtc": "P1164-85",
+    "ecu": "Engine (0x00)",
+    "description": "Post Injection fuel quantity high since last successful regen - (Severe warning, Manual regen required)"
+  },
+  {
+    "spn": 522634,
+    "fmi": 31,
+    "dtc": "P1165-66",
+    "ecu": "Engine (0x00)",
+    "description": "Post Injection fuel quantity high since last oil change - (Moderate warning, Work Machine harder)"
+  },
+  {
+    "spn": 522635,
+    "fmi": 31,
+    "dtc": "P1166-85",
+    "ecu": "Engine (0x00)",
+    "description": "Post Injection fuel quantity high since last oil change - (Severe warning, Replace Engine Oil & Filter)"
+  },
+  {
+    "spn": 522636,
+    "fmi": 2,
+    "dtc": "P2146-8F",
+    "ecu": "Engine (0x00)",
+    "description": "Injector boost voltage noisy, fuelling and/or timing inaccuracy"
+  },
+  {
+    "spn": 522636,
+    "fmi": 3,
+    "dtc": "P2148-00",
+    "ecu": "Engine (0x00)",
+    "description": "Injector boost voltage high, fuelling and/or timing inaccuracy"
+  },
+  {
+    "spn": 522636,
+    "fmi": 4,
+    "dtc": "P2147-00",
+    "ecu": "Engine (0x00)",
+    "description": "Injector boost voltage low, fuelling and/or timing inaccuracy"
+  },
+  {
+    "spn": 522637,
+    "fmi": 31,
+    "dtc": "P1170-00",
+    "ecu": "Engine (0x00)",
+    "description": "Exhaust temp Range switching in ECU is not working"
+  },
+  {
+    "spn": 522638,
+    "fmi": 7,
+    "dtc": "P0697-00",
+    "ecu": "Engine (0x00)",
+    "description": "ECU Internal 5V Supply 3 fault"
+  },
+  {
+    "spn": 522639,
+    "fmi": 7,
+    "dtc": "P06A3-00",
+    "ecu": "Engine (0x00)",
+    "description": "ECU Internal 5V Supply 4 fault"
+  },
+  {
+    "spn": 522640,
+    "fmi": 31,
+    "dtc": "P1171-00",
+    "ecu": "Engine (0x00)",
+    "description": "Unable to configure internal power supply"
+  },
+  {
+    "spn": 522641,
+    "fmi": 31,
+    "dtc": "P1172-00",
+    "ecu": "Engine (0x00)",
+    "description": "ECU power supply thermal fault"
+  },
+  {
+    "spn": 522642,
+    "fmi": 31,
+    "dtc": "P1173-00",
+    "ecu": "Engine (0x00)",
+    "description": "ECU internal power supply fault"
+  },
+  {
+    "spn": 522643,
+    "fmi": 31,
+    "dtc": "P1174-00",
+    "ecu": "Engine (0x00)",
+    "description": "ECU core supply issue"
+  },
+  {
+    "spn": 522644,
+    "fmi": 31,
+    "dtc": "P11A7-00",
+    "ecu": "Engine (0x00)",
+    "description": "ESM Detected incorrect calculation of Engine speed"
+  },
+  {
+    "spn": 522645,
+    "fmi": 2,
+    "dtc": "U2B08-86",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - PROSCR1 signal - Torque generating fuel quantity value out of range"
+  },
+  {
+    "spn": 522645,
+    "fmi": 13,
+    "dtc": "U2B08-81",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - PROSCR1 message - Incorrect data length"
+  },
+  {
+    "spn": 522645,
+    "fmi": 19,
+    "dtc": "U2B08-87",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - PROSCR1 message - Time out"
+  },
+  {
+    "spn": 522646,
+    "fmi": 2,
+    "dtc": "U2B09-86",
+    "ecu": "DCU (0x3D)",
+    "description": "CAN bus - PROSCR1 signal - Actual HC emission of engine upstream of SCR catalyst value out of range"
+  },
+  {
+    "spn": 522660,
+    "fmi": 19,
+    "dtc": "U2B20-87",
+    "ecu": "Engine (0x00)",
+    "description": "J1939 CAN message fault timeout - Electronic Engine Controller 3 (EEC3) from DCU"
+  },
+  {
+    "spn": 522661,
+    "fmi": 19,
+    "dtc": "U2B21-87",
+    "ecu": "Engine (0x00)",
+    "description": "J1939 CAN message fault timeout - Cooling Run on Pump Status (JCBPM12) JCB-specific"
+  }
+]

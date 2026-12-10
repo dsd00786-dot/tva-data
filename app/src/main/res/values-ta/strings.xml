@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVA Assist</string>
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_diagnostics">கண்டறிதல்</string>
+    <string name="nav_diagnose">கண்டறிதல்</string>
+    <string name="nav_videos">வீடியோ பயிற்சி</string>
+    <string name="nav_nearby">சேவைகள்</string>
+    <string name="nav_library">என் சுயவிவரம்</string>
+    <string name="nav_parts">உதிரி பாகங்கள்</string>
+    <string name="nav_services">சேவைகள்</string>
+    <string name="nav_profile">என் சுயவிவரம்</string>
+    <string name="service_diagnostics">கண்டறிதல்</string>
+    <string name="service_symptom_wizard">அறிகுறி சோதனை</string>
+    <string name="service_engine_scan">இன்ஜின் ஸ்கேன்</string>
+    <string name="service_jcb">ஜேசிபி சேவை</string>
+    <string name="service_car_obd">கார் கண்டறிதல்</string>
+    <string name="service_spare_parts">உதிரி பாகங்கள்</string>
+    <string name="service_schematics">தொழில்நுட்ப வரைபடம்</string>
+    <string name="service_masterclasses">வீடியோ பயிற்சி</string>
+    <string name="service_field_techs">களப் பொறியாளர்கள்</string>
+    <string name="service_home_repairs">வீட்டு பழுதுபார்ப்பு</string>
+    <string name="service_doc_locker">ஆவணப் பெட்டகம்</string>
+    <string name="service_fleet_spend">வாகனச் செலவு</string>
+    <string name="home_diagnostic_hub_title">கண்டறிதல் மற்றும் ஃப்ளீட் மையம்</string>
+    <string name="home_technical_categories_title">தொழில்நுட்ப பிரிவுகள்</string>
+    <string name="app_language_label">செயலி மொழி</string>
+    <string name="select_language_title">மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="view_original_english">View Original English</string>
+    <string name="settings_language_title">மொழி (Language)</string>
+    <string name="dtc_section_code">DTC குறியீடு</string>
+    <string name="dtc_section_original_english">அசல் ஆங்கில விளக்கம்</string>
+    <string name="dtc_section_translated_desc">பழுது விளக்கம்</string>
+    <string name="dtc_section_causes">சாத்தியமான காரணங்கள்</string>
+    <string name="dtc_section_symptoms">அறிகுறிகள்</string>
+    <string name="dtc_section_procedure">பரிசோதனை முறை</string>
+    <string name="dtc_section_repairs">பழுது நீக்கும் தீர்வுகள்</string>
+    <string name="dtc_section_safety">பாதுகாப்பு முன்னெச்சரிக்கைகள்</string>
+</resources>

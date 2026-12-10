@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVA Assist</string>
+    <string name="nav_home">首页</string>
+    <string name="nav_diagnostics">故障诊断</string>
+    <string name="nav_diagnose">故障诊断</string>
+    <string name="nav_videos">视频培训</string>
+    <string name="nav_nearby">服务</string>
+    <string name="nav_library">我的资料</string>
+    <string name="nav_parts">零配件</string>
+    <string name="nav_services">服务</string>
+    <string name="nav_profile">我的资料</string>
+    <string name="service_diagnostics">故障诊断</string>
+    <string name="service_symptom_wizard">症状排查</string>
+    <string name="service_engine_scan">发动机扫描</string>
+    <string name="service_jcb">JCB 服务</string>
+    <string name="service_car_obd">汽车诊断</string>
+    <string name="service_spare_parts">零配件</string>
+    <string name="service_schematics">技术电路图</string>
+    <string name="service_masterclasses">视频培训</string>
+    <string name="service_field_techs">现场技师</string>
+    <string name="service_home_repairs">上门维修</string>
+    <string name="service_doc_locker">证件柜</string>
+    <string name="service_fleet_spend">车队支出</string>
+    <string name="home_diagnostic_hub_title">诊断与车队中心</string>
+    <string name="home_technical_categories_title">技术分类</string>
+    <string name="app_language_label">应用语言</string>
+    <string name="select_language_title">选择语言</string>
+    <string name="view_original_english">View Original English</string>
+    <string name="settings_language_title">语言 (Language)</string>
+    <string name="dtc_section_code">DTC 故障码</string>
+    <string name="dtc_section_original_english">英文原版描述</string>
+    <string name="dtc_section_translated_desc">故障描述</string>
+    <string name="dtc_section_causes">可能原因</string>
+    <string name="dtc_section_symptoms">故障症状</string>
+    <string name="dtc_section_procedure">诊断步骤</string>
+    <string name="dtc_section_repairs">维修方案</string>
+    <string name="dtc_section_safety">安全注意事项</string>
+</resources>

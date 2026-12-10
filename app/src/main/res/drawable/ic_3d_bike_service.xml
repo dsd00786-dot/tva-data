@@ -1,0 +1,122 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Soft Ground Contact Shadow (matches ic_3d_jcb_service & ic_3d_car_service) -->
+    <path android:pathData="M6,53.5 C6,51 17.5,49 32,49 C46.5,49 58,51 58,53.5 C58,56 46.5,58 32,58 C17.5,58 6,56 6,53.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="32" android:centerY="53.5" android:gradientRadius="26">
+                <item android:offset="0.0" android:color="#66020617" />
+                <item android:offset="1.0" android:color="#00020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Rear 3D Sport Tire & Metallic Alloy Rim -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M14.5,42.5 m-9.5,0 a9.5,9.5 0 1,0 19,0 a9.5,9.5 0 1,0 -19,0" />
+    <path android:pathData="M14.5,42.5 m-5.6,0 a5.6,5.6 0 1,0 11.2,0 a5.6,5.6 0 1,0 -11.2,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="9" android:startY="37" android:endX="20" android:endY="48">
+                <item android:offset="0.0" android:color="#FFF8FAFC" />
+                <item android:offset="0.55" android:color="#FF94A3B8" />
+                <item android:offset="1.0" android:color="#FF334155" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M14.5,42.5 m-2.1,0 a2.1,2.1 0 1,0 4.2,0 a2.1,2.1 0 1,0 -4.2,0" />
+
+    <!-- Front 3D Sport Tire & Metallic Alloy Rim -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M49.5,42.5 m-9.5,0 a9.5,9.5 0 1,0 19,0 a9.5,9.5 0 1,0 -19,0" />
+    <path android:pathData="M49.5,42.5 m-5.6,0 a5.6,5.6 0 1,0 11.2,0 a5.6,5.6 0 1,0 -11.2,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="44" android:startY="37" android:endX="55" android:endY="48">
+                <item android:offset="0.0" android:color="#FFF8FAFC" />
+                <item android:offset="0.55" android:color="#FF94A3B8" />
+                <item android:offset="1.0" android:color="#FF334155" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M49.5,42.5 m-2.1,0 a2.1,2.1 0 1,0 4.2,0 a2.1,2.1 0 1,0 -4.2,0" />
+
+    <!-- Engine Crankcase & Chrome Exhaust Silencer -->
+    <path
+        android:fillColor="#334155"
+        android:pathData="M23,31.5 L37.5,31.5 L36.5,42 L24.5,42 Z" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M27,34.5 L35,34.5 L34.5,39.5 L27.5,39.5 Z" />
+    <path android:pathData="M10.5,40.5 L30.5,38 L30.5,41.8 L11,44.5 C9.6,44.5 9,42.2 10.5,40.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="10" android:startY="38" android:endX="31" android:endY="44.5">
+                <item android:offset="0.0" android:color="#FFF1F5F9" />
+                <item android:offset="0.55" android:color="#FF94A3B8" />
+                <item android:offset="1.0" android:color="#FF475569" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Rear Swingarm & Golden Front USD Forks -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M14.5,41 L29,35 L30,38.2 L15.5,43.8 Z" />
+    <path android:pathData="M39.5,18 L50.5,42 L47.5,43.2 L36.8,19.2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="37" android:startY="18" android:endX="50" android:endY="43">
+                <item android:offset="0.0" android:color="#FFFEF08A" />
+                <item android:offset="0.55" android:color="#FFFACC15" />
+                <item android:offset="1.0" android:color="#FFD97706" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Extruded 3D Crimson Depth Fairing & Tank -->
+    <path
+        android:fillColor="#7F1D1D"
+        android:pathData="M11.5,25.5 L23,25.5 L29,21.2 L42.5,21.2 L49,27 L40,34 L20.5,34 Z" />
+
+    <!-- Main 3D Sculpted Crimson Tank, Tail & Side Cowl -->
+    <path android:pathData="M10.5,23.8 L22,23.8 L28,18.8 L41.5,18.8 L48,24.8 L39,32 L19.5,32 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="12" android:startY="19" android:endX="48" android:endY="32">
+                <item android:offset="0.0" android:color="#FFFCA5A5" />
+                <item android:offset="0.35" android:color="#FFEF4444" />
+                <item android:offset="0.78" android:color="#FFDC2626" />
+                <item android:offset="1.0" android:color="#FF991B1B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Racing Stripe Highlight on Fuel Tank -->
+    <path
+        android:pathData="M28.5,22.2 L40.5,22.2"
+        android:strokeColor="#FECACA"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round" />
+
+    <!-- Sport Split Seat & Clip-On Handlebar -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M13,22.8 L25.5,22.8 L27.5,26.8 L14,26.8 Z" />
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M35.5,15.2 L43,15.2 L42,18.5 L35.5,18.5 Z" />
+
+    <!-- Dark Smoked Visor & Glowing LED Headlamp -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M42.5,17.5 L50.5,20.5 L48.5,26 L42,23.2 Z" />
+    <path
+        android:fillColor="#7DD3FC"
+        android:pathData="M48.2,21 L52.2,22.4 L51,25.4 L47.2,24.2 Z" />
+</vector>

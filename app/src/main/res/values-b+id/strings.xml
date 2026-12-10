@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVA Assist</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_diagnostics">Diagnostik</string>
+    <string name="nav_diagnose">Diagnostik</string>
+    <string name="nav_videos">Video Pelatihan</string>
+    <string name="nav_nearby">Layanan</string>
+    <string name="nav_library">Profil Saya</string>
+    <string name="nav_parts">Suku Cadang</string>
+    <string name="nav_services">Layanan</string>
+    <string name="nav_profile">Profil Saya</string>
+    <string name="service_diagnostics">Diagnostik</string>
+    <string name="service_symptom_wizard">Cek Gejala</string>
+    <string name="service_engine_scan">Scan Mesin</string>
+    <string name="service_jcb">Servis JCB</string>
+    <string name="service_car_obd">OBD-II Mobil</string>
+    <string name="service_spare_parts">Suku Cadang</string>
+    <string name="service_schematics">Skema Teknis</string>
+    <string name="service_masterclasses">Pelatihan Video</string>
+    <string name="service_field_techs">Teknisi Lapangan</string>
+    <string name="service_home_repairs">Perbaikan Rumah</string>
+    <string name="service_doc_locker">Loker Dokumen</string>
+    <string name="service_fleet_spend">Biaya Armada</string>
+    <string name="home_diagnostic_hub_title">Pusat Diagnostik &amp; Armada</string>
+    <string name="home_technical_categories_title">Kategori Teknis</string>
+    <string name="app_language_label">Bahasa Aplikasi</string>
+    <string name="select_language_title">Pilih Bahasa</string>
+    <string name="view_original_english">View Original English</string>
+    <string name="settings_language_title">Bahasa</string>
+    <string name="dtc_section_code">Kode DTC</string>
+    <string name="dtc_section_original_english">Deskripsi Asli (Inggris)</string>
+    <string name="dtc_section_translated_desc">Deskripsi Kerusakan</string>
+    <string name="dtc_section_causes">Kemungkinan Penyebab</string>
+    <string name="dtc_section_symptoms">Gejala</string>
+    <string name="dtc_section_procedure">Prosedur Diagnostik</string>
+    <string name="dtc_section_repairs">Solusi Perbaikan</string>
+    <string name="dtc_section_safety">Pencegahan Keselamatan</string>
+</resources>

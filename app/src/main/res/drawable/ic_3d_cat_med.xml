@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <path android:pathData="M10,55 C10,52.5 20,50.5 32,50.5 C44,50.5 54,52.5 54,55 C54,57.5 44,59.5 32,59.5 C20,59.5 10,57.5 10,55 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="32" android:centerY="55" android:gradientRadius="22">
+                <item android:offset="0.0" android:color="#66020617" />
+                <item android:offset="1.0" android:color="#00020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Handle -->
+    <path
+        android:pathData="M24,18 L24,13 C24,11.3 25.3,10 27,10 L37,10 C38.7,10 40,11.3 40,13 L40,18"
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="3.2" />
+
+    <!-- Extruded Case -->
+    <path android:fillColor="#020617" android:pathData="M11,19 L55,19 C57.2,19 59,20.8 59,23 L59,49 C59,51.2 57.2,53 55,53 L11,53 C8.8,53 7,51.2 7,49 L7,23 C7,20.8 8.8,19 11,19 Z" />
+    <path android:pathData="M9,16.5 L53,16.5 C55.2,16.5 57,18.3 57,20.5 L57,46.5 C57,48.7 55.2,50.5 53,50.5 L9,50.5 C6.8,50.5 5,48.7 5,46.5 L5,20.5 C5,18.3 6.8,16.5 9,16.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="5" android:startY="17" android:endX="57" android:endY="50">
+                <item android:offset="0.0" android:color="#FFFFFFFF" />
+                <item android:offset="0.5" android:color="#FFE2E8F0" />
+                <item android:offset="1.0" android:color="#FF94A3B8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3D Medical Telemetry Cross -->
+    <path android:fillColor="#E11D48" android:pathData="M28,23 L34,23 L34,44 L28,44 Z M20.5,30.5 L41.5,30.5 L41.5,36.5 L20.5,36.5 Z" />
+</vector>

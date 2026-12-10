@@ -1,0 +1,11 @@
+{
+  "appId": "com.tva.repairapp",
+  "appName": "TVA — Tech Vehicle Assistance",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#0b1120"
+  }
+}

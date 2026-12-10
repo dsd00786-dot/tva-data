@@ -1,0 +1,13788 @@
+﻿component_name_as_printed,connector_component_information,pdf_page,source_text
+A4 Hybrid / Electric Vehicle (Ev) Battery Pack (360KM),RT5-K18TY-AO-SGMW,201,"A4 Hybrid / Electric Vehicle (Ev) Battery Pack (360KM) 
+ 
+ 
+Connector Component Information 
+RT5-K18TY-AO-SGMW 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+PK  
+2325 
+0.5 
+CAN0-H (charging 
+communication line) 
+3 
+BN  
+1345 
+0.5 
+BMS connection 
+confirmation 
+4 
+RD  
+1135 
+0.5 
+A+ 
+5 
+WH/RD 
+52 
+0.5 
+IGN power supply 
+6 
+WH/RD 
+7034 
+0.5 
+B+ power 
+7 
+BU 
+1136 
+0.5 
+A- 
+8 
+- 
+- 
+- 
+Reserve 
+9 
+BK 
+8750 
+0.5 
+Ground 
+ 
+ 
+A4 Hybrid / Electric Vehicle (Ev) Battery Pack (360KM) (continued)"
+A4 Hybrid / Electric Vehicle (Ev) Battery Pack (360KM) (continued),RT5-K18TY-A0-SGMW,201,"A4 Hybrid / Electric Vehicle (Ev) Battery Pack (360KM) (continued) 
+ 
+ 
+Connector Component Information 
+RT5-K18TY-A0-SGMW 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+10 
+BU/YE 
+1343 
+0.5 
+Thermistor 2+ 
+11 
+YE  
+1341 
+0.5 
+Thermistor 1+ 
+12 
+YE/BU 
+1461 
+0.5 
+ECAN-H 
+13 
+OG  
+1344 
+0.5 
+Thermistor 2– 
+14 
+WH  
+1342 
+0.5 
+Thermistor 1– 
+15 
+WH/BU 
+1460 
+0.5 
+ECAN-L 
+16 
+- 
+- 
+- 
+Reserve 
+17 
+GN/RD 
+2326 
+0.5 
+CAN0-L (charging 
+communication line) 
+18 
+- 
+- 
+- 
+Reserve"
+A4 Hybrid / Electric Vehicle (Ev) Battery Pack(460KM),RT5-K18TY-AO-SGMW,202,"A4 Hybrid / Electric Vehicle (Ev) Battery Pack(460KM) 
+ 
+ 
+Connector Component Information 
+RT5-K18TY-AO-SGMW 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+PK 
+2325 
+0.5 
+CAN0-H (charging 
+communication line) 
+3 
+BN 
+1345 
+0.5 
+BMS connection 
+confirmation 
+4 
+RD 
+1135 
+0.5 
+A+ 
+5 
+WH/RD 
+52 
+0.5 
+IGN power supply 
+6 
+WH/RD 
+7034 
+0.5 
+B+ power 
+7 
+BU 
+1136 
+0.5 
+A- 
+8 
+- 
+- 
+- 
+Reserve 
+9 
+BK 
+8750 
+0.5 
+Ground 
+10 
+BU/YE 
+1343 
+0.5 
+Thermistor 2+ 
+A4 Hybrid / Electric Vehicle (Ev) Battery Pack(460KM) (continued)"
+A4 Hybrid / Electric Vehicle (Ev) Battery Pack(460KM) (continued),RT5-K18TY-AO-SGMW,202,"A4 Hybrid / Electric Vehicle (Ev) Battery Pack(460KM) (continued) 
+ 
+ 
+Connector Component Information 
+RT5-K18TY-AO-SGMW 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+11 
+YE 
+1341 
+0.5 
+Thermistor 1+ 
+12 
+YE/BU 
+1461 
+0.5 
+ECAN-H 
+13 
+OG 
+1344 
+0.5 
+Thermistor 2– 
+14 
+WH 
+1342 
+0.5 
+Thermistor 1– 
+15 
+WH/BU 
+1460 
+0.5 
+ECAN-L 
+16 
+- 
+- 
+- 
+Reserve 
+17 
+GN/RD 
+2326 
+0.5 
+CAN0-L (charging 
+communication line) 
+18 
+- 
+- 
+- 
+Reserve"
+A9A Driver's Side Exterior Rearview Mirror,6189-7602,203,"A9A Driver's Side Exterior Rearview Mirror 
+ 
+ 
+Connector Component Information 
+6189-7602 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+850 
+0.35 
+Ground 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+BU/BN 
+385 
+0.5 
+Common terminal of up 
+and down, left and right 
+motor control signals 
+4 
+RD 
+789 
+0.5 
+Right rearview mirror 
+up/down adjustment signal 
+5 
+GY 
+1784 
+0.5 
+Right rearview mirror 
+left/right adjustment signal 
+6 
+WH/GN 
+5154 
+0.5 
+Rearview mirror folding 
+power supply 
+7 
+RD/YE 
+5186 
+0.5 
+Rearview mirror unfolding 
+power supply 
+8-9 
+- 
+- 
+- 
+Reserve 
+10 
+BU/RD 
+5496 
+0.5 
+Right turn signal 
+A9B Passenger Side Exterior Rearview Mirror"
+A9B Passenger Side Exterior Rearview Mirror,6189-7602,203,"A9B Passenger Side Exterior Rearview Mirror 
+ 
+ 
+Connector Component Information 
+6189-7602 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+1151 
+0.5 
+Ground 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+BU/BN 
+385 
+0.5 
+Common terminal of up 
+and down, left and right 
+motor control signals 
+4 
+GY 
+702 
+0.5 
+Left rearview mirror 
+up/down adjustment signal 
+5 
+WH/GN 
+1617 
+0.5 
+Left/right adjustment 
+signal of left rearview 
+mirror 
+6 
+BU 
+5154 
+0.5 
+Rearview mirror folding 
+power supply 
+7 
+VT/YE 
+5186 
+0.5 
+Rearview mirror unfolding 
+power supply 
+8-9 
+- 
+- 
+- 
+Reserve 
+10 
+YE 
+5457 
+0.5 
+Left turn signal"
+A11W1 Bluetooth Host X1,1897122-3,204,"A11W1 Bluetooth Host X1 
+ 
+Connector Component Information 
+1897122-3 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/WH  
+376 
+2 
+B+ power 
+2 
+YE 
+1363 
+0.35 
+ICAN -H 
+3 
+BK/WH 
+412 
+0.5 
+Steering wheel switch  
+- 
+4 
+- 
+- 
+- 
+Reserve 
+5 
+BK 
+ 51 
+2 
+Ground 
+6 
+WH 
+1362 
+0.35 
+ICAN -L 
+7 
+YE 
+411 
+0.35 
+Steering wheel switch  
++ 
+8 
+OG/WH 
+70 
+0.5 
+ACC power 
+A11W1 Bluetooth Host X2"
+A11W1 Bluetooth Host X2,1897119-4,204,"A11W1 Bluetooth Host X2 
+ 
+Connector Component Information 
+1897119-4 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+GN/WH 
+117 
+0.75 
+Right front speaker- 
+3 
+BU 
+201 
+0.75 
+Left front speaker- 
+4 
+- 
+- 
+- 
+Reserve 
+5 
+- 
+- 
+- 
+Reserve 
+6 
+OG/RD 
+34 
+0.75 
+Right front speaker+ 
+7 
+WH 
+118 
+0.75 
+Left front speaker+ 
+8 
+- 
+- 
+- 
+Reserve"
+A11W1 Bluetooth Host X3,2294273-3,205,"A11W1 Bluetooth Host X3 
+ 
+ 
+Connector Component Information 
+2294273-3 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+342 
+0.5 
+USB Data- 
+2 
+BN 
+343 
+0.5 
+USB Data+ 
+3 
+BU 
+345 
+0.5 
+Power 
+4 
+BK 
+346 
+0.5 
+Ground 
+A11W1 Bluetooth Host X4"
+A11W1 Bluetooth Host X4,12294273-1,205,"A11W1 Bluetooth Host X4 
+ 
+ 
+Connector Component Information 
+12294273-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN 
+84 
+0.35 
+Driver’s Side MIC+ 
+2 
+WH 
+1185 
+0.35 
+Driver’s Side MIC- 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+- 
+- 
+- 
+Reserve"
+A13A Rear Sound Control Module,917978-1,206,"A13A Rear Sound Control Module 
+ 
+Connector Component Information 
+917978-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter  
+(mm²) 
+Function Signal 
+1 
+RD 
+252 
+1.5 
+Subwoofer 2+ 
+2 
+WH/RD 
+250 
+1.5 
+Subwoofer 1+ 
+3-4 
+- 
+- 
+- 
+Reserve 
+5 
+RD/BU 
+1592 
+1.5 
+B+ Power 
+6 
+RD/BU 
+1592 
+1.5 
+B+ Power 
+7 
+GN/RD 
+253 
+1.5 
+Subwoofer 2- 
+8 
+BK 
+251 
+1.5 
+Subwoofer 1- 
+9-10 
+- 
+- 
+- 
+Reserve 
+11 
+BK 
+2650 
+1.5 
+Ground 
+12 
+BK 
+2650 
+1.5 
+Ground 
+A13B Sound Control Module"
+A13B Sound Control Module,917989-1,206,"A13B Sound Control Module 
+ 
+Connector Component Information 
+917989-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter  
+(mm²) 
+Function Signal 
+1 
+YE/BN 
+255 
+0.75 
+Amplifier 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+VT/BK 
+115 
+0.75 
+Rear right speaker input+ 
+4 
+BN 
+118 
+0.75 
+Rear left speaker input+ 
+5 
+OG 
+341 
+0.75 
+Front right speaker input+ 
+6 
+WH/RD 
+1181 
+0.75 
+Front left speaker input+ 
+7 
+- 
+- 
+- 
+Reserve 
+8 
+WH 
+118 
+0.75 
+Left front speaker+ 
+9 
+VT/BK 
+277 
+0.75 
+Left rear speaker+ 
+10 
+OG/RD 
+34 
+0.75 
+Right front speaker+"
+A13B Sound Control Module (continued),917989-1,207,"A13B Sound Control Module (continued) 
+ 
+Connector Component Information 
+917989-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+11 
+YE 
+297 
+0.75 
+Right rear speaker+ 
+12 
+RD 
+254 
+0.5 
+Mute 
+13 
+- 
+- 
+- 
+Reserve 
+14 
+YE/BU 
+116 
+0.75 
+Rear right speaker input- 
+15 
+GY 
+119 
+0.75 
+Rear left speaker  
+input- 
+16 
+WH 
+1171 
+0.75 
+Front right speaker input- 
+17 
+GN 
+2011 
+0. 75 
+Front left speaker  
+input- 
+18 
+- 
+- 
+- 
+Reserve 
+19 
+BU 
+201 
+0.75 
+Left front speaker- 
+20 
+BN/YE 
+278 
+0.75 
+Left rear speaker- 
+A13B Sound Control Module (continued)"
+A13B Sound Control Module (continued),917989-1,207,"A13B Sound Control Module (continued) 
+ 
+Connector Component Information 
+917989-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+21 
+GN/WH 
+117 
+0.75 
+Right front speaker- 
+22 
+YE/BU 
+295 
+0.75 
+Right rear speaker-"
+B5LF Wheel Speed Sensor-Left Front,1-967644-1,208,"B5LF Wheel Speed Sensor-Left Front 
+ 
+ 
+Connector Component Information 
+1-967644-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+VT   
+73 
+0.5 
+Front left wheel speed 
+sensor power supply 
+2 
+GN   
+74 
+0.5 
+Front left wheel speed 
+sensor signal wire 
+B5LR Wheel Speed Sensor-Left Rear"
+B5LR Wheel Speed Sensor-Left Rear,1-967644-1,208,"B5LR Wheel Speed Sensor-Left Rear 
+ 
+ 
+Connector Component Information 
+1-967644-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN 
+3790 
+0.5 
+Rear left wheel speed 
+sensor power supply 
+2 
+YE 
+3789 
+0.5 
+Rear left wheel speed 
+sensor signal"
+B5RF Wheel Speed Sensor-Right Front,1-967644-1,209,"B5RF Wheel Speed Sensor-Right Front 
+ 
+ 
+Connector Component Information 
+1-967644-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/YE 
+75 
+0.5 
+Front right wheel speed 
+sensor power supply 
+2 
+RD  
+76 
+0.5 
+Front right wheel speed 
+sensor signal 
+B5RR Wheel Speed Sensor-Right Rear"
+B5RR Wheel Speed Sensor-Right Rear,1-967644-1,209,"B5RR Wheel Speed Sensor-Right Rear 
+ 
+ 
+Connector Component Information 
+1-967644-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GY 
+3792 
+0.5 
+Rear right wheel speed 
+sensor power supply 
+2 
+VT 
+3791 
+0.5 
+Rear right wheel speed 
+sensor signal"
+B10B Envgroundmental Light / Sunlight Sensor,MG642984,210,"B10B Envgroundmental Light / Sunlight Sensor 
+Connector Component Information 
+MG642984 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+9950 
+0.5 
+Ground 
+2 
+GN/RD 
+685 
+0.5 
+Sunlight Sensor signal 
+B20 Brake Fluid Level Switch"
+B20 Brake Fluid Level Switch,PP0489001,210,"B20 Brake Fluid Level Switch 
+ 
+ 
+Connector Component Information 
+PP0489001 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+PK 
+867 
+0.35 
+Brake fluid level signal 
+2 
+BK 
+1050 
+0.35 
+Ground"
+B34WL5 Radiator Water Inlet Water Temperature Sensor,1-2203769-1,211,"B34WL5 Radiator Water Inlet Water Temperature Sensor 
+ 
+ 
+Connector Component Information 
+1-2203769-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/BU 
+1428 
+0.5 
+Radiator inlet temperature 
+sensor signal 
+2 
+VT 
+1506 
+0.5 
+Radiator inlet temperature 
+sensor GND 
+B39 Air-Conditioner Evaporator Temperature Sensor"
+B39 Air-Conditioner Evaporator Temperature Sensor,3TS02FW,211,"B39 Air-Conditioner Evaporator Temperature Sensor 
+ 
+ 
+Connector Component Information 
+3TS02FW 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU/RD 
+1389 
+0.5 
+Evaporator temperature 
+sensor signal 
+2 
+BK   
+9950 
+0.5 
+Ground"
+B60 Passenger Sensing Sensor,98817-1021,212,"B60 Passenger Sensing Sensor 
+ 
+ 
+Connector Component Information 
+98817-1021 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+850 
+0.35 
+Ground 
+2 
+WH/GN 
+1666 
+0.35 
+Passenger presence 
+detection sensor signal 
+B60LR Passenger Sensing Sensor-Left"
+B60LR Passenger Sensing Sensor-Left,98817-1021,212,"B60LR Passenger Sensing Sensor-Left 
+ 
+ 
+Connector Component Information 
+98817-1021 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+850 
+0.35 
+Ground 
+2 
+BU 
+669 
+0.35 
+Passenger presence 
+detection sensor signal"
+B60RR Passenger Sensing Sensor-Right,98817-1021,213,"B60RR Passenger Sensing Sensor-Right 
+ 
+ 
+Connector Component Information 
+98817-1021 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+850 
+0.35 
+Ground 
+2 
+PK 
+673 
+0.35 
+Passenger presence 
+detection sensor signal 
+B60MR Passenger Sensing Sensor-Rear Center Side"
+B60MR Passenger Sensing Sensor-Rear Center Side,AIT2PB-02G-1AK,213,"B60MR Passenger Sensing Sensor-Rear Center Side 
+ 
+ 
+Connector Component Information 
+AIT2PB-02G-1AK 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+850 
+0.35 
+Ground 
+2 
+GY 
+671 
+0.35 
+Passenger presence 
+detection sensor signal"
+B63L Side Impact Sensor-Left,2-1718643-1,214,"B63L Side Impact Sensor-Left 
+ 
+ 
+Connector Component Information 
+2-1718643-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/BU 
+666 
+0.5 
+Ground 
+2 
+GN 
+667 
+0.5 
+Impact Sensor signal 
+B63R Side Impact Sensor-Right"
+B63R Side Impact Sensor-Right,2-1718643-1,214,"B63R Side Impact Sensor-Right 
+ 
+ 
+Connector Component Information 
+2-1718643-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/BK 
+664 
+0.5 
+Ground 
+2 
+BN 
+665 
+0.5 
+Impact Sensor signal"
+B7A Air Temperature Sensor-In-Vehicle,3A04FW,215,"B7A Air Temperature Sensor-In-Vehicle 
+ 
+ 
+Connector Component Information 
+3A04FW 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN 
+1429 
+0.5 
+Motor signal 
+2 
+BK 
+9950 
+0.5 
+Motor Ground 
+3 
+YE 
+1421 
+0.5 
+Sensor signal 
+4 
+BK 
+9950 
+0.5 
+Sensor Ground 
+B7DW1 Air Temperature Sensor-Left Air Duct Of Central Console"
+B7DW1 Air Temperature Sensor-Left Air Duct Of Central Console,3TKA02FW,215,"B7DW1 Air Temperature Sensor-Left Air Duct Of Central Console 
+ 
+Connector Component Information 
+3TKA02FW 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN 
+2118 
+0.5 
+Left Blowing Surface 
+Outlet Temperature 
+Collection 
+2 
+BK 
+9950 
+0.5 
+Ground"
+B7E Air Temperature Sensor-Right Lower Air Duct,3TKA02FW,216,"B7E Air Temperature Sensor-Right Lower Air Duct 
+ 
+Connector Component Information 
+3TKA02FW 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+2113 
+0.5 
+Left Blowing Foot Outlet 
+Air Temperature 
+Collection 
+2 
+BK 
+9950 
+0.5 
+Ground 
+B78E Left Middle Rear Object Sensor"
+B78E Left Middle Rear Object Sensor,MG641238-5,216,"B78E Left Middle Rear Object Sensor 
+ 
+Connector Component Information 
+MG641238-5 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+7166 
+0.5 
+Left middle rear object 
+sensor signal 
+2 
+BK 
+4350 
+0.5 
+Ground 
+3 
+GY 
+120 
+0.5 
+Power supply 
+4 
+OG 
+2244 
+0.5 
+LIN line"
+B78F Right-Center Rear Object Sensor,MG641238-5,217,"B78F Right-Center Rear Object Sensor 
+ 
+Connector Component Information 
+MG641238-5 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+7166 
+0.5 
+Right middle rear object 
+sensor signal 
+2 
+BK 
+4350 
+0.5 
+Ground 
+3 
+GY 
+120 
+0.5 
+Power supply 
+4 
+BK 
+4350 
+0.5 
+Ground 
+B78G Left Lateral Rear Object Sensor"
+B78G Left Lateral Rear Object Sensor,MG641238-5,217,"B78G Left Lateral Rear Object Sensor 
+ 
+Connector Component Information 
+MG641238-5 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+7166 
+0.5 
+Function Signal 
+3 
+BK 
+4350 
+0.5 
+Communication signal 
+between object sensors 
+3 
+GY 
+120 
+0.5 
+Ground 
+4 
+- 
+- 
+- 
+Power supply"
+B78H Right Lateral Rear Object Sensor,MG641238-5,218,"B78H Right Lateral Rear Object Sensor 
+ 
+Connector Component Information 
+MG641238-5 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+7166 
+0.5 
+Communication signal 
+between object sensors 
+3 
+BK 
+4350 
+0.5 
+Ground 
+3 
+GY 
+120 
+0.5 
+Power supply 
+4 
+BU 
+7166 
+0.5 
+Communication signal 
+between object sensors 
+B87 Rear-View Camera"
+B87 Rear-View Camera,2402264-1,218,"B87 Rear-View Camera 
+Connector Component Information 
+2402264-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+372 
+- 
+Video signal 
+2 
+- 
+370 
+- 
+Shield wire"
+B88D Driver Seat Belt Switch,MG610392,219,"B88D Driver Seat Belt Switch 
+ 
+ 
+Connector Component Information 
+MG610392 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+820 
+0.35 
+Ground 
+2 
+WH  
+127 
+0.5 
+Driver seat belt signal 
+B88P Passenger Seat Belt Switch"
+B88P Passenger Seat Belt Switch,MG610392,219,"B88P Passenger Seat Belt Switch 
+ 
+ 
+Connector Component Information 
+MG610392 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+850 
+0.5 
+Ground 
+2 
+GN/BU 
+266 
+0.5 
+Driver seat belt signal"
+B88MR Rear Middle Seat Belt Switch,MG610392,220,"B88MR Rear Middle Seat Belt Switch 
+ 
+ 
+Connector Component Information 
+MG610392 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GY 
+671 
+0.5 
+Seat belt reminder  
+2 
+GN 
+670 
+0.5 
+Seat belt lock switch 
+B88LR Left Rear Seat Belt Switch"
+B88LR Left Rear Seat Belt Switch,MG610392,220,"B88LR Left Rear Seat Belt Switch 
+ 
+ 
+Connector Component Information 
+MG610392 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BN 
+668 
+0.5 
+Seat belt lock switch 
+2 
+BU 
+669 
+0.5 
+Seat belt reminder"
+B88RR Right Rear Seat Belt Switch,MG610392,221,"B88RR Right Rear Seat Belt Switch 
+ 
+ 
+Connector Component Information 
+MG610392 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+OG 
+672 
+0.5 
+Seat belt lock switch 
+2 
+PK 
+673 
+0.5 
+Seat belt reminder  
+B9C Ambient Temperature Sensor"
+B9C Ambient Temperature Sensor,6195-0003,221,"B9C Ambient Temperature Sensor 
+ 
+Connector Component Information 
+6195-0003 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE 
+2125 
+0.5 
+Ambient temperature 
+sensor 
+2 
+BK 
+8750 
+0.5 
+Ground"
+B103 Brake Light Switch,MG610267,222,"B103 Brake Light Switch 
+ 
+ 
+Connector Component Information 
+MG610267 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+WH/RD 
+498 
+0.5 
+Brake switch signal 
+(normally open) 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+BU/RD 
+85 
+0.5 
+Brake switch signal 
+(normally closed) 
+B107 Accelerator Pedal Position Sensor"
+B107 Accelerator Pedal Position Sensor,6-929264-2,222,"B107 Accelerator Pedal Position Sensor 
+ 
+ 
+Connector Component Information 
+6-929264-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/BU 
+1274 
+0.35 
+Accelerator pedal sensor 2 
+power supply 
+2 
+RD/WH 
+1164 
+0.35 
+Accelerator pedal sensor 1 
+power supply 
+3 
+GY 
+1281 
+0.35 
+Accelerator pedal sensor 1 
+ground 
+4 
+BU/YE 
+1161 
+0.35 
+Accelerator pedal sensor 1 
+signal 
+5 
+GN 
+1272 
+0.35 
+Accelerator pedal sensor 2 
+ground 
+6 
+WH 
+1162 
+0.35 
+Accelerator pedal sensor 
+signal 2"
+B174 Forward-View Camera,2402264-1,223,"B174 Forward-View Camera 
+ 
+ 
+Connector Component Information 
+2402264-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+1132 
+- 
+Front camera video+ 
+2 
+- 
+1133 
+- 
+Front camera video- 
+B177 Rainfall / Ambient Light Sensor Module"
+B177 Rainfall / Ambient Light Sensor Module,1-1718346-1,223,"B177 Rainfall / Ambient Light Sensor Module 
+ 
+ 
+Connector Component Information 
+1-1718346-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+1450 
+0.5 
+Ground 
+2 
+BN 
+779 
+0.5 
+LIN Line 
+3 
+GY/YE 
+1022 
+0.5 
+IGN power"
+B225L Side Camera-Left Side,5-1924792-6,224,"B225L Side Camera-Left Side 
+ 
+ 
+Connector Component Information 
+5-1924792-6 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+9012 
+- 
+Left Camera Video+ 
+2 
+- 
+9013 
+- 
+Left Camera Video- 
+B225R Side Camera-Right Side"
+B225R Side Camera-Right Side,2402264-1,224,"B225R Side Camera-Right Side 
+ 
+ 
+Connector Component Information 
+2402264-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+1332 
+- 
+Right Camera Video+ 
+2 
+- 
+1333 
+- 
+Right Camera Video-"
+B24 Mobile Phone Microphone（BHM）,GT8E-2S-2C,225,"B24 Mobile Phone Microphone（BHM） 
+ 
+Connector Component Information 
+GT8E-2S-2C 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+1185 
+0.35 
+Driver microphone- 
+2 
+GN 
+84 
+0.35 
+Driver microphone+ 
+B24 Mobile Phone Microphone（TICE）"
+B24 Mobile Phone Microphone（TICE）,1473672-1,225,"B24 Mobile Phone Microphone（TICE） 
+ 
+ 
+Connector Component Information 
+1473672-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+83 
+0.5 
+Passenger  
+Microphone - 
+2 
+RD/WH 
+181 
+0.5 
+Passenger  
+microphone + 
+3 
+BK 
+1185 
+0.5 
+Driver microphone- 
+4 
+RD 
+84 
+0.5 
+Driver microphone+"
+E1AC Atmosphere Lamp-Auxiliary Console,PP0426901,226,"E1AC Atmosphere Lamp-Auxiliary Console 
+ 
+ 
+Connector Component Information 
+PP0426901 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+132 
+0.35 
+Power 
+2 
+YE 
+1328 
+0.5 
+LIN 
+3 
+BK 
+1450 
+0.35 
+Ground 
+E1G1 Atmosphere Lamp-Left Side Of The Instrument Panel"
+E1G1 Atmosphere Lamp-Left Side Of The Instrument Panel,PP0426901,226,"E1G1 Atmosphere Lamp-Left Side Of The Instrument Panel 
+ 
+ 
+Connector Component Information 
+PP0426901 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/GN 
+68 
+0.35 
+Power 
+2 
+GN/BK 
+1328 
+0.35 
+LIN 
+3 
+BK 
+9950 
+0.35 
+Ground"
+E1G2 Atmosphere Lamp-Left Side Of The Instrument Panel,936119-1,227,"E1G2 Atmosphere Lamp-Left Side Of The Instrument Panel 
+ 
+ 
+Connector Component Information 
+936119-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/GN 
+68 
+0.35 
+Power 
+2 
+BU 
+1369 
+0.35 
+LIN- 
+3 
+BK 
+2250 
+0.35 
+Ground 
+4 
+GN/BK 
+1328 
+0.35 
+LIN+ 
+E1H Atmosphere Lamp-Right Side Of The Instrument Panel"
+E1H Atmosphere Lamp-Right Side Of The Instrument Panel,936119-1,227,"E1H Atmosphere Lamp-Right Side Of The Instrument Panel 
+ 
+ 
+Connector Component Information 
+936119-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+VT/RD 
+68 
+0.35 
+Power 
+2 
+GN/BK 
+1328 
+0.35 
+LIN+ 
+3 
+BK 
+9950 
+0.5 
+Ground 
+4 
+GN 
+1326 
+0.35 
+LIN-"
+E1T Atmosphere Lamp-Left Side Of Auxiliary Console,PP0426901,228,"E1T Atmosphere Lamp-Left Side Of Auxiliary Console 
+ 
+ 
+Connector Component Information 
+PP0426901 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+132 
+0.35 
+Power 
+2 
+GN 
+1326 
+0.35 
+LIN 
+3 
+BK 
+1450 
+0.35 
+Ground 
+E1U Atmosphere Lamp-The Right Side Of Auxiliary Console"
+E1U Atmosphere Lamp-The Right Side Of Auxiliary Console,PP0426901,228,"E1U Atmosphere Lamp-The Right Side Of Auxiliary Console 
+ 
+ 
+Connector Component Information 
+PP0426901 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+132 
+0.35 
+Power 
+2 
+GN 
+1326 
+0.35 
+LIN 
+3 
+BK 
+1450 
+0.35 
+Ground"
+E4 Front Sign Light,PP0413902,229,"E4 Front Sign Light 
+ 
+Connector Component Information 
+PP0413902 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+8750 
+- 
+Ground 
+2 
+GN/RD 
+6834 
+- 
+Power 
+E4F Front Through Light (TUI)"
+E4F Front Through Light (TUI),PP0413904,229,"E4F Front Through Light (TUI) 
+ 
+ 
+Connector Component Information 
+PP0413904 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+8750 
+0.5 
+Ground 
+2 
+RD 
+2121 
+0.5 
+Front Through Light 
+Signal"
+E4R Rear Through Light,PP1571902,230,"E4R Rear Through Light 
+ 
+ 
+Connector Component Information 
+PP1571902 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1–2 
+- 
+- 
+- 
+Reserve 
+3 
+BU 
+2122 
+0.5 
+Rear Through Light Signal 
+4 
+BK 
+4350 
+0.5 
+Ground 
+E5A Reversing The Car Light"
+E5A Reversing The Car Light,PP0447604,230,"E5A Reversing The Car Light 
+ 
+Connector Component Information 
+PP0447604 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK  
+4350 
+0.5 
+Ground 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+RD/VT 
+548 
+0.5 
+Rear fog lamp Power 
+4 
+GY 灰色 
+120 
+0.5 
+Reverse lamp Power"
+E5E Taillight-Left Side,PP1530301,231,"E5E Taillight-Left Side 
+ 
+ 
+Connector Component Information 
+PP1530301 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+VT 
+2373 
+0.5 
+Brake lamp signal 
+2 
+BU/WH 
+6834 
+0.5 
+Position lamp signal 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+BK 
+4350 
+0.5 
+Ground 
+5–6 
+- 
+- 
+- 
+Reserve 
+7 
+GN 
+568 
+0.5 
+Feedback signal of turn 
+signal lamp 
+8 
+YE/WH 
+5457 
+0.5 
+Signal of turn signal lamp 
+E5F Taillight-Right Side"
+E5F Taillight-Right Side,PP1530301,231,"E5F Taillight-Right Side 
+ 
+ 
+Connector Component Information 
+PP1530301 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+VT 
+2373 
+0.5 
+Brake lamp signal 
+2 
+BU/WH 
+6834 
+0.5 
+Position lamp signal 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+BK 
+1650 
+0.5 
+Grounding signal 
+5–6 
+- 
+- 
+- 
+Reserve 
+7 
+GN 
+568 
+0.5 
+Feedback signal of turn 
+signal lamp 
+8 
+BU/RD 
+5496 
+0.5 
+Signal of turn signal lamp"
+E6 Middle-Set High-Level Parking Light,PP0413902,232,"E6 Middle-Set High-Level Parking Light 
+ 
+ 
+Connector Component Information 
+PP0413902 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+4350 
+0.5 
+Negative pole of power 
+supply 
+2 
+VT 
+2373 
+0.5 
+Brake lamp power supply 
+E7L License Plate Lighting-Left"
+E7L License Plate Lighting-Left,PP0413902,232,"E7L License Plate Lighting-Left 
+ 
+ 
+Connector Component Information 
+PP0413902 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+4350 
+0.5 
+Negative pole of power 
+supply 
+2 
+GN/RD 
+132 
+0.35 
+Clearance lamp power 
+supply"
+E7R License Plate Lighting-Right,PP0413902,233,"E7R License Plate Lighting-Right 
+ 
+ 
+Connector Component Information 
+PP0413902 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+450 
+0.5 
+Negative pole of power 
+supply 
+2 
+GN/RD 
+132 
+0.35 
+Clearance lamp power 
+supply 
+E8S Luggage Compartment Door Light"
+E8S Luggage Compartment Door Light,PP0602301,233,"E8S Luggage Compartment Door Light 
+ 
+ 
+Connector Component Information 
+PP0602301 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+Function Signal 
+1 
+VT/BU 
+5339 
+0.35 
+Trunk lamp control signal 
+2 
+BK 
+4350 
+0.35 
+Ground"
+E8XAM Medium Tone Speaker Trim Cover Ambiance Lamp-Left Front,PP0426901,234,"E8XAM Medium Tone Speaker Trim Cover Ambiance Lamp-Left Front 
+Connector Component Information 
+PP0426901 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+132 
+0.35 
+Power 
+2 
+YE/RD 
+1326 
+0.35 
+LIN 
+3 
+BK 
+1250 
+0.35 
+Ground 
+E8XBM Medium Tone Speaker Trim Cover Ambiance Lamp-Right Front"
+E8XBM Medium Tone Speaker Trim Cover Ambiance Lamp-Right Front,PP0426901,234,"E8XBM Medium Tone Speaker Trim Cover Ambiance Lamp-Right Front 
+Connector Component Information 
+PP0426901 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+132 
+0.35 
+Power 
+2 
+GN/BK 
+1328 
+0.35 
+LIN 
+3 
+BK 
+850 
+0.35 
+Ground"
+E13L Headlamp-Left Side,PP0447804,235,"E13L Headlamp-Left Side 
+ 
+ 
+Connector Component Information 
+PP0447804 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+8750 
+0.5 
+Ground 
+2 
+GN/BK 
+1323 
+0.75 
+Position lamp power 
+supply 
+3 
+YE 
+545 
+0.75 
+Turn signal lamp power 
+supply 
+4 
+GN 
+2112 
+1.5 
+Daytime running lamp 
+power supply 
+5 
+RD 
+6352 
+0.5 
+Fault open-circuit 
+feedback 
+6–8 
+- 
+- 
+- 
+Reserve 
+E13R Headlamps-Right"
+E13R Headlamps-Right,PP0447804,235,"E13R Headlamps-Right 
+ 
+ 
+Connector Component Information 
+PP0447804 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+1050 
+0.75 
+Ground 
+2 
+GN/YE 
+1322 
+0.5 
+Position lamp power 
+supply 
+3 
+BU 
+549 
+0.5 
+Turn signal lamp power 
+supply 
+4 
+YE 
+2115 
+0.5 
+Daytime running lamp 
+5 
+RD 
+6352 
+0.5 
+Fault open-circuit 
+feedback signal 
+6–8 
+- 
+- 
+- 
+Reserve"
+E18 Rear Defogging Grid X1,PP0306603,236,"E18 Rear Defogging Grid X1 
+ 
+ 
+Connector Component Information 
+PP0306603 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE 
+382 
+2.0 
+Rear defroster power 
+supply 
+E18 Rear Defogging Grid X2"
+E18 Rear Defogging Grid X2,PPO306603,236,"E18 Rear Defogging Grid X2 
+ 
+ 
+Connector Component Information 
+PPO306603 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+1650 
+2.0 
+Rear defroster GND"
+E31L Sunvisor Mirror Front Lamp-Left,1-1718333-1,237,"E31L Sunvisor Mirror Front Lamp-Left 
+ 
+ 
+Connector Component Information 
+1-1718333-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+1450 
+0.5 
+Ground 
+2 
+RD/GN 
+500 
+0.5 
+Power 
+E31R Sunvisor Mirror Front Lamp-Right"
+E31R Sunvisor Mirror Front Lamp-Right,1-1718333-1,237,"E31R Sunvisor Mirror Front Lamp-Right 
+ 
+ 
+Connector Component Information 
+1-1718333-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+1450 
+0.5 
+Ground 
+2 
+RD/GN 
+501 
+0.5 
+Power"
+E37F Front Overhead Light / Reading Light,3A08FW,238,"E37F Front Overhead Light / Reading Light 
+ 
+ 
+Connector Component Information 
+3A08FW 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1-4 
+- 
+- 
+- 
+Reserve 
+5 
+YE 
+69 
+0.35 
+Door lamp signal 
+6 
+- 
+- 
+- 
+Reserve 
+7 
+RD/GN 
+68 
+0.35 
+Power supply 
+8 
+BK 
+1450 
+0.35 
+Ground 
+E37LR Headlight / Reading Light-Left"
+E37LR Headlight / Reading Light-Left,936119-1,238,"E37LR Headlight / Reading Light-Left 
+ 
+ 
+Connector Component Information 
+936119-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+BK 
+1450 
+0.5 
+Ground 
+3 
+RD/GN 
+68 
+0.5 
+Power supply 
+4 
+- 
+- 
+- 
+Reserve"
+E37RR Headlight / Reading Light-Rear Right,936119-1,239,"E37RR Headlight / Reading Light-Rear Right 
+ 
+ 
+Connector Component Information 
+936119-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter  
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+BK 
+1450 
+0.5 
+Ground 
+3 
+RD/GN 
+68 
+0.5 
+Power supply 
+4 
+- 
+- 
+- 
+Reserve 
+E40 PTC Wind Heater"
+E40 PTC Wind Heater,6189-1083,239,"E40 PTC Wind Heater 
+ 
+Connector Component Information 
+6189-1083 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+6346 
+0.35 
+B+ Power 
+2 
+RD/YE 
+6974 
+0.5 
+LIN 
+3 
+BK 
+5955 
+0.35 
+Ground 
+4-6 
+- 
+- 
+- 
+Reserve"
+E40 X2 High-Voltage Interlock,PP0481203,240,"E40 X2 High-Voltage Interlock 
+Connector Component Information 
+PP0481203 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+OG 
+207 
+0.5 
+HV LOCK INPUT 
+2 
+YE 
+208 
+0.5 
+HV LOCK OUTPUT 
+E41 PTC Water Heater"
+E41 PTC Water Heater,6189-1083,240,"E41 PTC Water Heater 
+ 
+Connector Component Information 
+6189-1083 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+6346 
+0.35 
+B+ Power 
+2 
+RD/YE 
+6973 
+0.35 
+LIN 
+3 
+BK 
+5955 
+0.35 
+Ground  
+4 
+YE 
+207 
+0.5 
+HV LOCK INPUT 
+5 
+GN 
+209 
+0.5 
+HV LOCK OUTPUT 
+6 
+- 
+- 
+- 
+Reserve"
+E55D Atmosphere Light-Driver Door,DJ7032-2-21,241,"E55D Atmosphere Light-Driver Door 
+ 
+ 
+Connector Component Information 
+DJ7032-2-21 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+132 
+0.35 
+Power 
+2 
+GN /BK 
+1328 
+0.35 
+LIN 
+3 
+BK 
+850 
+0.35 
+Ground 
+E55P Atmosphere Light-Passenger Door"
+E55P Atmosphere Light-Passenger Door,DJ7032-2-21,241,"E55P Atmosphere Light-Passenger Door 
+ 
+ 
+Connector Component Information 
+DJ7032-2-21 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+132 
+0.35 
+Power 
+2 
+YE/RD 
+1326 
+0.35 
+LIN 
+3 
+BK 
+1250 
+0.35 
+Ground"
+E1002 Compressor Control Module,6189-7608,242,"E1002 Compressor Control Module 
+ 
+Connector Component Information 
+6189-7608 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+BK  
+8750 
+0.5 
+Ground 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+YE/BU 
+6438 
+0.5 
+Power 
+5 
+RD/VT 
+63 
+0.5 
+HV LOCK OUTPUT 
+6 
+YE/BU 
+6378 
+0.35 
+HV LOCK INPUT 
+7 
+YE 
+1363 
+0.5 
+CAN-H 
+8 
+WH 
+1362 
+0.5 
+CAN-L 
+F101 Passenger Side Instrument Panel Airbag"
+F101 Passenger Side Instrument Panel Airbag,PAB-EQ100R-1240,242,"F101 Passenger Side Instrument Panel Airbag 
+ 
+ 
+Connector Component Information 
+PAB-EQ100R-1240 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+532 
+0.5 
+Ground 
+2 
+RD 
+630 
+0.5 
+Control signal"
+F105LF Left-Side Curtain Airbag,AK2 CODE 1,243,"F105LF Left-Side Curtain Airbag 
+ 
+ 
+Connector Component Information 
+AK2 CODE 1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE 
+647 
+0.5 
+Left side curtain  
+airbag + 
+2 
+BU 
+648 
+0.5 
+Left side curtain  
+airbag - 
+F105RF Right-Side Curtain Airbag"
+F105RF Right-Side Curtain Airbag,AK2 CODE 1,243,"F105RF Right-Side Curtain Airbag 
+ 
+ 
+Connector Component Information 
+AK2 CODE 1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN 
+645 
+0.5 
+Right side curtain  
+airbag + 
+2 
+WH 
+646 
+0.5 
+Right side curtain  
+airbag -"
+F106D Driver's Seat Side Airbag,SABRB-02-1A-Y,244,"F106D Driver's Seat Side Airbag 
+ 
+ 
+Connector Component Information 
+SABRB-02-1A-Y 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU/WH 
+642 
+0.5 
+Driver seat airbag control 
+signal 
+2 
+GN/BK 
+641 
+0.5 
+Driver seat airbag - 
+F106P Passenger Seat Side Airbag"
+F106P Passenger Seat Side Airbag,SABRB-02-1A-Y,244,"F106P Passenger Seat Side Airbag 
+ 
+ 
+Connector Component Information 
+SABRB-02-1A-Y 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BN/WH 
+644 
+0.5 
+Passenger seat airbag - 
+2 
+WH/GN 
+643 
+0.5 
+Passenger seat airbag 
+control signal"
+G10 Cooling Fan Motor,13873952,245,"G10 Cooling Fan Motor 
+ 
+ 
+Connector Component Information 
+13873952 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+108 
+6.0 
+Ground 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+RD 
+1044 
+6.0 
+Power supply 
+4 
+BU/WH 
+8164 
+0.5 
+Cooling fan PWM control 
+signal 
+G17WL5 Drive The Motor Coolant Water Pump"
+G17WL5 Drive The Motor Coolant Water Pump,1488991-2,245,"G17WL5 Drive The Motor Coolant Water Pump 
+ 
+ 
+Connector Component Information 
+1488991-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter  
+(mm²) 
+Function Signal 
+1 
+BK 
+1033 
+0.75 
+Ground 
+2 
+GY/BN 
+215 
+0.5 
+Motor coolant pump 
+signal 
+3 
+BU/WH 
+6348 
+0.75 
+B+ power supply"
+G24 Windscreen Washer Pump,MG640605,246,"G24 Windscreen Washer Pump 
+ 
+ 
+Connector Component Information 
+MG640605 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+Function Signal 
+1 
+BK 
+1033 
+0.5 
+Negative pole of power 
+supply 
+2 
+YE/BU 
+552 
+0.5 
+Washer pump power 
+supply 
+K9 Integrated Body Control Module - BCM X1"
+K9 Integrated Body Control Module - BCM X1,2327104-4,246,"K9 Integrated Body Control Module - BCM X1 
+ 
+ 
+Connector Component Information 
+2327104-4 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+2122 
+0.5 
+Rear through lamp (UGE) 
+2 
+GN/WH 
+67 
+0.5 
+Ignition 2 (IG1) relay 
+feedback signal 
+3 
+BU/RD 
+85 
+0.5 
+Brake signal 
+4–7 
+- 
+- 
+- 
+Reserve 
+8 
+YE/BK 
+489 
+0.35 
+Liftgate unlocking switch 
+9 
+- 
+- 
+- 
+Reserve 
+10 
+GN/RD 
+1916 
+0.35 
+Rear right door handle 
+feedback signal 
+11 
+YE  
+1646 
+0.35 
+High beam switch signal 
+12–13 
+- 
+- 
+- 
+- 
+14 
+YE/BK 
+600 
+0.35 
+Central control signal"
+K9 Integrated Body Control Module - BCM X1 (continued),2327104-4,247,"K9 Integrated Body Control Module - BCM X1 (continued) 
+ 
+ 
+Connector Component Information 
+2327104-4 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+15 
+- 
+- 
+- 
+Reserve 
+16 
+GN 
+568 
+0.5 
+Rear turn signal feedback 
+signal 
+17 
+- 
+- 
+- 
+Reserve 
+18 
+RD/WH 
+576 
+0.5 
+Wiper reset signal 
+19–20 
+- 
+- 
+- 
+Reserve 
+21 
+RD/YE 
+3650 
+0.5 
+Hazard warning lamp 
+switch signal 
+22 
+OG/WH 
+70 
+0.5 
+ACC power supply 
+23 
+- 
+- 
+- 
+Reserve 
+24 
+BK/BU 
+361 
+0.5 
+Window relay control 
+signal 
+25 
+BU/BN 
+385 
+0.5 
+Mirror adjustment 
+common terminal - 
+K9 Integrated Body Control Module - BCM X1 (continued)"
+K9 Integrated Body Control Module - BCM X1 (continued),2327104-4,247,"K9 Integrated Body Control Module - BCM X1 (continued) 
+ 
+ 
+Connector Component Information 
+2327104-4 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+26 
+WH 
+573 
+0.35 
+One-button drop window 
+signal 
+27 
+BN 
+3868 
+0.35 
+Rearview mirror folding 
+ON 
+28 
+VT/BK 
+220 
+0.35 
+Low-speed wiper control 
+signal 
+29 
+RD 
+225 
+0.35 
+High-speed wiper control 
+signal 
+30 
+RD 
+789 
+0.5 
+Mirror adjustment rear 
+right  up and down - 
+31 
+GN 
+1327 
+0.5 
+LIN line 
+32 
+- 
+- 
+- 
+Reserve 
+33 
+YE 
+1617 
+0.5 
+Mirror adjustment left rear 
+left and right - 
+34 
+VT/WH 
+341 
+0.35 
+Horn relay control signal 
+35 
+RD/WH 
+1330 
+- 
+Window power"
+K9 Integrated Body Control Module - BCM X1 (continued),2327104-4,248,"K9 Integrated Body Control Module - BCM X1 (continued) 
+ 
+ 
+Connector Component Information 
+2327104-4 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+36 
+VT 
+3864 
+0.35 
+Rearview mirror folding 
+OFF 
+37 
+- 
+- 
+- 
+Reserve 
+38 
+GY 
+786 
+0.5 
+Mirror adjustment rear left 
+up and down - 
+39 
+GN 
+1784 
+0.5 
+Mirror adjustment rear 
+right  left/right - 
+40 
+- 
+- 
+- 
+- 
+41 
+BU 
+22 
+1 
+Liftgate unlocking signal 
+(-QT8) 
+42 
+WH 
+570 
+0.75 
+Door lock unlocking 
+signal 
+43 
+RD 
+1471 
+2 
+Door lock power supply 
+44 
+BU/YE 
+570 
+1.5 
+Door lock unlocking 
+signal 
+45 
+BK 
+2250 
+2 
+Ground 
+K9 Integrated Body Control Module - BCM X1 (continued)"
+K9 Integrated Body Control Module - BCM X1 (continued),2327104-4,248,"K9 Integrated Body Control Module - BCM X1 (continued) 
+ 
+ 
+Connector Component Information 
+2327104-4 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+46 
+YE 
+591 
+0.5 
+Right low beam power 
+supply 
+47 
+BU/WH 
+572 
+1.5 
+Door lock locking signal 
+48 
+- 
+- 
+- 
+Reserve 
+49 
+GY/BN 
+159 
+1 
+Ignition 1 (IG2) relay 
+feedback signal 
+50 
+- 
+- 
+- 
+Reserve 
+51 
+YE/BU 
+552 
+0.5 
+Washer control signal + 
+52 
+OG 
+539 
+2 
+External lamp power 
+supply"
+K9 Integrated Body Control Module - BCM X2,1718488-1,249,"K9 Integrated Body Control Module - BCM X2 
+ 
+Connector Component Information 
+1718488-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BN/YE 
+712 
+0.5 
+Left low beam power 
+supply 
+2 
+GN 
+2112 
+0.5 
+Left daytime running lamp 
+power supply (-LV0) 
+3 
+RD/GN 
+68 
+0.5 
+Energy-saving output 
+4 
+YE 
+2115 
+0.5 
+Right daytime running 
+lamp power supply (-LV0) 
+5 
+RD 
+2121 
+0.5 
+Front position lamp (-
+LV0) 
+6 
+BU 
+1829 
+0.5 
+Left lamp enabling 
+7 
+VT 
+2373 
+0.5 
+Brake lamp power supply 
+8 
+BN 
+1828 
+0.5 
+Right corner lamp 
+enabling 
+9 
+YE/RD 
+711 
+0.75 
+Left high beam power 
+supply 
+10 
+YE 
+69 
+0.35 
+Interior lamp output 
+K9 Integrated Body Control Module - BCM X2 (continued)"
+K9 Integrated Body Control Module - BCM X2 (continued),1-1718484-1,249,"K9 Integrated Body Control Module - BCM X2 (continued) 
+ 
+Connector Component Information 
+1-1718484-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+11 
+- 
+- 
+- 
+Reserve 
+12 
+GN/YE 
+1322 
+0.5 
+Front right position lamp 
+power supply 
+13 
+RD/VT 
+548 
+0.5 
+Fog lamp power supply 
+14 
+RD 
+789 
+0.5 
+Exterior rearview mirror 
+adjustment rear right  
+up/down + 
+15 
+- 
+- 
+- 
+Reserve 
+16 
+GN/BK 
+1323 
+0.5 
+Front left position lamp 
+power supply 
+17 
+GN/RD 
+6834 
+0.5 
+Rear position lamp power 
+supply 
+18 
+YE 
+1617 
+- 
+Exterior rearview mirror 
+left rear left/right+ 
+19 
+BK 
+2250 
+2.0 
+Ground 
+20 
+GN/RD 
+713 
+0.75 
+Right high beam power 
+supply"
+K9 Integrated Body Control Module - BCM X2 (continued),1-1718484-1,250,"K9 Integrated Body Control Module - BCM X2 (continued) 
+ 
+Connector Component Information 
+1-1718484-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+21 
+GN 
+1379 
+2.0 
+Front turn signal lamp, 
+front fog lamp, front left 
+position lamp, rear 
+position lamp, reversing 
+lamp and brake lamp 
+power supply 
+22 
+YE/RD 
+66 
+2.0 
+Rear turn signal lamp, left 
+headlamp and backlight 
+power supply 
+23 
+RD/WH 
+1472 
+ 
+2.0 
+Front right position light, 
+interior light, rear fog light 
+and right daytime running 
+light power supply 
+24-25 
+- 
+- 
+- 
+Reserve 
+K9 Integrated Body Control Module - BCMX3 (BK） 
+ 
+` 
+ 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+GN/RD 
+1120 
+0.5 
+WPC suppression output 
+3 
+VT/RD 
+895 
+0.5 
+Emergency power-off 
+switch power supply 
+4-6 
+- 
+- 
+- 
+Reserve 
+7 
+BU/BN 
+385 
+0.5 
+Exterior rearview mirror 
+surface adjustment 
+common terminal + 
+8–10 
+- 
+- 
+- 
+Reserve 
+11 
+GN 
+1784 
+0.5 
+Exterior rearview mirror 
+rear right left/right + 
+12 
+BU 
+549 
+0.5 
+Front right turn signal 
+lamp output 
+13 
+YE 
+545 
+0.5 
+Left turn signal lamp 
+output 
+14 
+- 
+- 
+- 
+Reserve"
+K9 Integrated Body Control Module - BCM X3(BK）,2209477–1,251,"K9 Integrated Body Control Module - BCM X3(BK） 
+ 
+Connector Component Information 
+2209477–1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+15 
+VT/BU 
+5399 
+0.35 
+Trunk lamp control signal 
+16 
+BU/RD 
+5496 
+0.5 
+Right turn signal lamp 
+output 
+17 
+YE/WH 
+5457 
+0.5 
+Left turn signal lamp 
+output 
+18 
+GN/RD 
+132 
+0.75 
+Clearance lamp power 
+supply 
+19 
+- 
+- 
+- 
+Reserve 
+20 
+GY/YE 
+1022 
+0.5 
+IGN power 
+21 
+- 
+- 
+- 
+Reserve 
+22 
+BN/BU 
+172 
+0.5 
+Collision signal (SL2) 
+23 
+WH 
+1936 
+0.5 
+Door handle folding relay 
+control 
+24 
+YE/GN 
+5113 
+0.35 
+Ignition 1 (IG2) relay 
+control signal 
+K9 Integrated Body Control Module - BCM X3(BK） (continued)"
+K9 Integrated Body Control Module - BCM X3(BK） (continued),2209477–1,251,"K9 Integrated Body Control Module - BCM X3(BK） (continued) 
+ 
+Connector Component Information 
+2209477–1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+25 
+- 
+- 
+- 
+Reserve 
+26 
+GY 
+786 
+0.5 
+Exterior rearview mirror 
+rear left, up/down + 
+27 
+RD 
+6352 
+0.5 
+Feedback signal of front 
+turn signal lamp 
+28 
+- 
+- 
+- 
+Reserve 
+29 
+OG/WH 
+2244 
+0.5 
+LIN signal 
+30–32 
+- 
+- 
+- 
+Reserve 
+33 
+RD/YE 
+522 
+0.35 
+Right turn switch signal 
+34 
+GN/RD 
+5112 
+0.35 
+Ignition 2 (IG1) relay 
+control signal 
+35 
+GN/YE 
+592 
+0.5 
+Headlamp adjustment 
+motor 
+36 
+RD/BN 
+1935 
+0.35 
+Door handle unfolding 
+relay control"
+K9 Integrated Body Control Module - BCM X3 (BK） (continued),2209477–1,252,"K9 Integrated Body Control Module - BCM X3 (BK） (continued) 
+ 
+Connector Component Information 
+2209477–1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+37 
+RD/WH 
+ 
+5111 
+0.35 
+Ignition 0 (ACC) relay 
+control signal 
+38 
+GY 
+120 
+0.35 
+Reverse lamp power 
+supply 
+39 
+BN 
+505 
+0.35 
+Four-door lock status 
+indicator 
+40 
+YE/RD 
+528 
+0.35 
+Overtaking lamp switch 
+signal 
+41 
+YE/VT 
+2366 
+0.5 
+ 
+BCAN_L 
+42 
+WH/VT 
+2367 
+0.5 
+ 
+BCAN_H 
+43 
+BN 
+779 
+0.35 
+Light/rain sensor LIN wire 
+44–46 
+- 
+- 
+- 
+Reserve 
+47 
+BK/WH 
+925 
+0.35 
+Left turn switch signal 
+48–52 
+- 
+- 
+- 
+Reserve 
+K9 Integrated Body Control Module - BCM X4 (BL)"
+K9 Integrated Body Control Module - BCM X4 (BL),2209477-2,252,"K9 Integrated Body Control Module - BCM X4 (BL) 
+ 
+Connector Component Information 
+2209477-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH/RD 
+95 
+0.35 
+Steering wheel left  
+switch - 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+YE/BK 
+507 
+0.35 
+Central door unlocking 
+switch signal 
+4-5 
+- 
+- 
+- 
+Reserve 
+6 
+YE/WH 
+5255 
+0.35 
+Liftgate door stopper 
+signal 
+7-9 
+- 
+- 
+- 
+Reserve 
+10 
+BU 
+1369 
+0.35 
+Atmosphere lamp LIN 
+wire 
+11 
+GN/RD 
+4880 
+0.5 
+Console rear antenna 
+ground 
+12 
+GN/WH 
+1827 
+0.5 
+Rear bumper antenna 
+ground 
+13 
+OG 
+1824 
+0.5 
+Trunk antenna signal"
+K9 Integrated Body Control Module - BCM X4 (BL) (continued),2209477-2,253,"K9 Integrated Body Control Module - BCM X4 (BL) (continued) 
+ 
+Connector Component Information 
+2209477-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+14-17 
+- 
+- 
+- 
+Reserve 
+18 
+BK/GN 
+1915 
+0.35 
+Rear left door handle 
+feedback signal 
+19 
+BU/YE 
+574 
+0.35 
+Rear right door stopper 
+switch signal 
+20 
+YE/BK 
+502 
+0.5 
+Status signal of other three 
+door locks except the front 
+left door 
+21 
+- 
+- 
+- 
+Reserve 
+22 
+PK  
+511 
+0.35 
+Rear left door stopper 
+switch signal 
+23 
+- 
+- 
+- 
+Reserve 
+24 
+RD/WH 
+4879 
+0.5 
+Console rear antenna 
+signal 
+25 
+RD/GN 
+1921 
+0.5 
+Rear bumper antenna 
+signal 
+26 
+BK/WH 
+1911 
+0.5 
+Trunk antenna ground 
+27–28 
+- 
+- 
+- 
+Reserve 
+K9 Integrated Body Control Module - BCM X4 (BL) (continued)"
+K9 Integrated Body Control Module - BCM X4 (BL) (continued),2209477-2,253,"K9 Integrated Body Control Module - BCM X4 (BL) (continued) 
+ 
+Connector Component Information 
+2209477-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+29 
+RD/BU 
+508 
+0.35 
+Central door lock switch 
+signal 
+30 
+- 
+- 
+- 
+Reserve 
+31 
+BK/YE 
+996 
+0.35 
+Analog switch ground 
+32–34 
+- 
+- 
+- 
+Reserve 
+35 
+GN/BU 
+746 
+0.35 
+Front right door stopper 
+switch 
+36 
+- 
+- 
+- 
+Reserve 
+37 
+RD  
+4871 
+0.5 
+Front left door handle 
+antenna signal 
+38 
+GN/OG 
+4873 
+ 
+0.5 
+Front right door handle 
+antenna signal 
+39 
+OG  
+4877 
+0.5 
+Console antenna signal 
+40 
+- 
+- 
+- 
+Reserve 
+41 
+RD/YE 
+927 
+0.5 
+Front wiper speed 
+adjustment switch"
+K9 Integrated Body Control Module - BCM X4(BL) (continued),2209477-2,254,"K9 Integrated Body Control Module - BCM X4(BL) (continued) 
+ 
+Connector Component Information 
+2209477-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+42 
+WH/GN 
+930 
+0.35 
+Front washer switch signal 
+43 
+- 
+- 
+- 
+- 
+44 
+BU/YE 
+1917 
+0.35 
+Left door handle feedback 
+signal 
+45 
+BN  
+1924 
+0.35 
+Front right door handle 
+antenna signal 
+46 
+- 
+- 
+- 
+- 
+47 
+RD/BK 
+745 
+0.35 
+Front left door stopper 
+switch 
+48–49 
+- 
+- 
+- 
+Reserve 
+50 
+WH/YE 
+4872 
+0.5 
+Front left door handle 
+antenna ground 
+51 
+YE/RD 
+4874 
+0.5 
+Front right door handle 
+antenna ground 
+52 
+BN/WH 
+4878 
+0.5 
+Console antenna ground 
+K33 Air-Conditioning Controller"
+K33 Air-Conditioning Controller,MG610376,254,"K33 Air-Conditioning Controller 
+ 
+Connector Component Information 
+MG610376 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1-2 
+- 
+- 
+- 
+Reserve 
+3 
+OG 
+815 
+0.5 
+IG1 Power 
+4 
+- 
+- 
+- 
+Reserve 
+5 
+GN/RD 
+132 
+0.5 
+Backlight power supply 
+6 
+BK 
+9550 
+0.5 
+Ground 
+7 
+BK 
+9550 
+0.35 
+Ground 
+8-9 
+- 
+- 
+- 
+Reserve 
+10 
+RD/YE 
+6974 
+0.5 
+LIN 
+11 
+BK 
+9550 
+0.35 
+Ground 
+12 
+RD/YE 
+3650 
+0.5 
+Hazard warning lamp 
+signal"
+K33A AC Control Module-Auxiliary X1,2325415-1,255,"K33A AC Control Module-Auxiliary X1 
+ 
+ 
+Connector Component Information 
+2325415-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+GN  
+180 
+0.5 
+Passenger compartment 
+cooling solenoid valve 
+control signal (C61) 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+WH  
+2113 
+0.5 
+Feet-blowing air 
+temperature collection 
+signal 
+5 
+- 
+- 
+- 
+Reserve 
+6 
+VT/YE 
+36 
+0.5 
+Refrigerant high pressure 
+acquisition signal 
+7 
+GN/RD 
+685 
+0.5 
+Sunlight temperature 
+sensor signal 
+8 
+YE 
+1421 
+0.5 
+Interior temperature 
+sensor signal 
+9 
+- 
+- 
+- 
+Reserve 
+10 
+GN  
+1429 
+0.5 
+Internal temperature fan + 
+K33A AC Control Module-Auxiliary X1 (continued)"
+K33A AC Control Module-Auxiliary X1 (continued),2325415-1,255,"K33A AC Control Module-Auxiliary X1 (continued) 
+ 
+ 
+Connector Component Information 
+2325415-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+11–12 
+- 
+- 
+- 
+Reserve 
+13 
+BK/YE 
+7538 
+0.35 
+Blower control signal 
+14 
+YE 
+1363 
+0.5 
+CAN-H 
+15 
+WH 
+1362 
+0.5 
+CAN-L 
+16 
+GN/RD 
+383 
+0.5 
+B+ Power 
+17 
+GN/RD 
+2125 
+0..35 
+Ambient temperature 
+sensor power supply 
+18 
+BU/RD 
+1389 
+0.5 
+Evaporator temperature 
+sensor signal 
+19 
+- 
+- 
+- 
+Reserve 
+20 
+BN 
+2667 
+0.35 
+Rear defroster signal 
+21–23 
+- 
+- 
+- 
+Reserve"
+K33A AC Control Module-Auxiliary X1 (continued),2325415-1,256,"K33A AC Control Module-Auxiliary X1 (continued) 
+ 
+ 
+Connector Component Information 
+2325415-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+24 
+GN 
+31 
+0.5 
+External circulation signal 
+25 
+BN 
+406 
+0.5 
+Circulation motor 
+feedback signal 
+26 
+VT 
+32 
+0.5 
+Internal circulation signal 
+27 
+GN/YE 
+403 
+0.5 
+Defrosting mode signal 
+28 
+VT/BK 
+401 
+0.5 
+Blowing mode motor 
+feedback signal 
+29 
+BK/RD 
+405 
+0.5 
+Face blowing mode signal 
+30 
+VT/BK 
+178 
+0.5 
+Heating mode signal 
+31 
+GN 
+2118 
+0.5 
+Blowing surface air 
+temperature acquisition 
+signal 
+32 
+GN/YE 
+177 
+0.5 
+Temperature mode motor 
+feedback signal 
+33 
+RD/WH 
+402 
+0.5 
+5V power supply 
+K33A AC Control Module-Auxiliary X1 (continued)"
+K33A AC Control Module-Auxiliary X1 (continued),2325415-1,256,"K33A AC Control Module-Auxiliary X1 (continued) 
+ 
+ 
+Connector Component Information 
+2325415-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+34 
+BK/RD 
+179 
+0.5 
+Refrigeration mode signal 
+35 
+WH/YE 
+441 
+0.5 
+Blower control signal 
+36 
+OG 
+440 
+0.5 
+Blower feedback signal 
+37 
+BU 
+33 
+0.5 
+Blower motor power 
+supply 
+38 
+RD/YE 
+6974 
+0.5 
+LIN 
+39 
+OG 
+815 
+0.5 
+IGN power supply 
+40 
+BK 
+9950 
+0.5 
+Ground"
+K33A AC Control Module-Auxiliary X2,1318917-1,257,"K33A AC Control Module-Auxiliary X2 
+ 
+ 
+Connector Component Information 
+1318917-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1–4 
+- 
+- 
+- 
+Reserve 
+5 
+YE/GN 
+1168 
+0.5 
+Battery refrigerant 
+temperature acquisition 
+6 
+- 
+- 
+- 
+Reserve 
+7 
+GN/RD 
+383 
+0.5 
+B+ power supply 
+8 
+YE/WH 
+701 
+0.5 
+Battery refrigerant low 
+pressure acquisition signal 
+9–11 
+- 
+- 
+- 
+Reserve 
+12 
+BK 
+9950 
+0.5 
+Ground 
+13–14 
+- 
+- 
+- 
+Reserve 
+15 
+GN/RD 
+1165 
+0.5 
+5V Power 
+16 
+- 
+- 
+- 
+Reserve 
+K33A AC Control Module-Auxiliary X2 (continued)"
+K33A AC Control Module-Auxiliary X2 (continued),1318917-1,257,"K33A AC Control Module-Auxiliary X2 (continued) 
+ 
+ 
+Connector Component Information 
+1318917-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+17 
+RD 
+60 
+0.5 
+EXV excitation drive A 
+18 
+YE 
+61 
+0.5 
+EXV excitation drive B 
+19 
+GN 
+63 
+0.5 
+EXV excitation drive A- 
+20 
+WH 
+64 
+0.5 
+EXV excitation drive B- 
+21–24 
+- 
+- 
+- 
+Reserve"
+K36 Airbag Control Module,2-1823393-4(BN),258,"K36 Airbag Control Module  
+ 
+ 
+Connector Component Information 
+2-1823393-4(BN) 
+0-1823396-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/BK 
+641 
+0.5 
+Driver seat airbag control 
+signal 
+2 
+BU/WH 
+642 
+0.5 
+Driver seat airbag low 
+level 
+3 
+BN/WH 
+644 
+0.5 
+Passenger seat airbag low 
+4 
+YE/BK 
+643 
+0.5 
+Passenger seat airbag 
+control signal 
+5 
+BN/RD 
+350 
+0.5 
+IGN power supply 
+6 
+BK 
+515 
+0.5 
+Ground 
+7 
+GN/BU 
+266 
+0.5 
+Driver seat belt signal 
+8–9 
+- 
+- 
+- 
+Reserved 
+10 
+BU/YE 
+627 
+0.5 
+Steering wheel airbag 
+control signal 
+11 
+PK 
+629 
+0.5 
+Steering wheel airbag 
+ground 
+K36 Airbag Control Module (continued)"
+K36 Airbag Control Module (continued),2-1823393-4(BN),258,"K36 Airbag Control Module (continued) 
+ 
+ 
+Connector Component Information 
+2-1823393-4(BN) 
+0-1823396-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+12 
+- 
+- 
+- 
+Reserved 
+13 
+BK  
+532 
+0.5 
+Passenger side airbag 
+control signal 
+14 
+RD  
+630 
+0.5 
+Passenger side airbag 
+GND 
+15 
+WH 
+127 
+0.5 
+Driver seat belt signal 
+16–21 
+- 
+- 
+- 
+Reserved 
+22 
+YE 
+647 
+0.5 
+Driver side curtain airbag 
++  
+23 
+BU 
+648 
+0.5 
+Driver side curtain airbag- 
+24 
+WH 
+646 
+0.5 
+Front passenger side 
+curtain airbag- 
+25 
+GN 
+645 
+0.5 
+Front passenger side 
+curtain airbag +  
+26 
+BN 
+665 
+0.5 
+Left side collision sensor 
+signal"
+K36 Airbag Control Module (continued),2-1823393-4(BN),259,"K36 Airbag Control Module (continued) 
+ 
+ 
+Connector Component Information 
+2-1823393-4(BN) 
+0-1823396-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+27 
+BU/BK 
+664 
+0.5 
+Left side impact sensor 
+ground 
+28 
+RD/BU 
+666 
+0.5 
+Right side sensor signal 
+29 
+GN 
+667 
+0.5 
+Right side sensor ground 
+30–32 
+- 
+- 
+- 
+Reserved 
+33 
+PK 
+1370 
+0.5 
+CCAN 
+34 
+BK/BU 
+1371 
+0.5 
+CCAN 
+35 
+OG 
+672 
+ 0.35 
+Rear right seat latch 
+switch  
+36 
+BN 
+668 
+0.35 
+Rear left seat latch switch 
+37-39 
+- 
+- 
+- 
+Reserved 
+40 
+WH/GN 
+1666 
+0.35 
+Driver's seat sensing 
+signal 
+K36 Airbag Control Module (continued)"
+K36 Airbag Control Module (continued),2-1823393-4(BN),259,"K36 Airbag Control Module (continued) 
+ 
+ 
+Connector Component Information 
+2-1823393-4(BN) 
+0-1823396-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+41–45 
+- 
+- 
+- 
+Reserved 
+46 
+BN/BU 
+172 
+0.5 
+Collision signal 
+47 
+GN 
+670 
+0.35 
+Rear middle seat latch 
+switch 
+48–50 
+- 
+- 
+- 
+Reserved"
+K43 Power Steering Control Module - EPS X1,AIT2PB-10-1AK,260,"K43 Power Steering Control Module - EPS X1 
+ 
+ 
+Connector Component Information 
+AIT2PB-10-1AK 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GY 
+481 
+0.5 
+IGN power supply 
+2–7 
+- 
+- 
+- 
+Reserve 
+8 
+PK 
+1370 
+0.5 
+CCAN-L 
+9 
+BK/BU 
+1371 
+0.5 
+CCAN-H 
+10 
+- 
+- 
+- 
+Reserve 
+K43 Power Steering Control Module - EPS X2"
+K43 Power Steering Control Module - EPS X2,7123-4123-30,260,"K43 Power Steering Control Module - EPS X2 
+ 
+ 
+Connector Component Information 
+7123-4123-30 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD 
+6638 
+8.0 
+B+ power supply 
+2 
+BK 
+6639 
+8.0 
+Ground"
+K56 Serial Data Gateway Module,175967-2,261,"K56 Serial Data Gateway Module 
+ 
+ 
+Connector Component Information 
+175967-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1–4 
+- 
+- 
+- 
+Reserve 
+5 
+GN/RD 
+5198 
+0.5 
+TCAN-H 
+6 
+BK/BU 
+2371 
+0.5 
+CCAN-H 
+7 
+- 
+- 
+- 
+Reserve 
+8 
+YE/BU 
+1461 
+0.5 
+ECAN-H 
+9 
+YE 
+1363 
+0.5 
+ICAN-H 
+10 
+WH/VT 
+1367 
+0.5 
+BCAN-H 
+11 
+BK 
+2250 
+0.5 
+Ground 
+12 
+RD/WH 
+438 
+0.5 
+B+  power supply 
+K56 Serial Data Gateway Module (continued)"
+K56 Serial Data Gateway Module (continued),175967-2,261,"K56 Serial Data Gateway Module (continued) 
+ 
+ 
+Connector Component Information 
+175967-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+13 
+GN/WH 
+67 
+0.5 
+IGN power supply 
+14 
+- 
+- 
+- 
+Reserve 
+15 
+BU/YE 
+5197 
+0.5 
+TCAN-L 
+16 
+PK 
+2370 
+0.5 
+CCAN-L 
+17 
+- 
+- 
+- 
+Reserve 
+18 
+WH/BU 
+1460 
+0.5 
+ECAN-L 
+19 
+WH 
+1362 
+0.5 
+ICAN-L 
+20 
+YE/VT 
+1366 
+0.5 
+BCAN-L"
+K60 Electronic Steering Column Lock Module - ESCL,MG651044,262,"K60 Electronic Steering Column Lock Module - ESCL 
+ 
+ 
+Connector Component Information 
+MG651044 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+RD/BU 
+678 
+0.5 
+B+ Power 
+3 
+BK 
+2250 
+0.5 
+Ground 
+4 
+WH/VT 
+1367 
+0.5 
+CAN-H 
+5 
+YE/VT 
+1366 
+0.5 
+CAN-L 
+6 
+- 
+- 
+- 
+Reserve 
+K102 Vehicle Stability Control Module - ESC"
+K102 Vehicle Stability Control Module - ESC,9-2209520-9/1-2209521-1,262,"K102 Vehicle Stability Control Module - ESC 
+ 
+ 
+Connector Component Information 
+9-2209520-9/1-2209521-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+173 
+4.0 
+B+ power supply 
+2-4 
+- 
+- 
+- 
+Reserve 
+5 
+BK/BU 
+1371 
+0.5 
+CAN-H 
+6 
+- 
+- 
+- 
+Reserve 
+7 
+GN 
+74 
+0.5 
+Front left wheel speed 
+signal 
+8-10 
+- 
+- 
+- 
+Reserve 
+11 
+YE/BU 
+1461 
+0.35 
+E-CANH 
+12 
+BK 
+145 
+2.5 
+EPB left brake motor 
+signal - 
+13 
+RD 
+146 
+2.5 
+EPB left brake motor 
+signal + 
+14 
+BK 
+163 
+4.0 
+Ground"
+K102 Vehicle Stability Control Module - ESC (continued),9-2209520-9/1-2209521-1,263,"K102 Vehicle Stability Control Module - ESC (continued) 
+ 
+ 
+Connector Component Information 
+9-2209520-9/1-2209521-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+15 
+WH/BU 
+3506 
+0.5 
+EPB release signal input 
+16 
+VT/YE 
+3508 
+0.35 
+EPB release signal output 
+17 
+- 
+- 
+- 
+- 
+18 
+GY/BU 
+3509 
+0.35 
+EPB backlight control 
+signal 
+19 
+PK 
+1370 
+0.5 
+CAN_L 
+20 
+- 
+- 
+- 
+Reserve 
+21 
+GN/YE 
+75 
+0.5 
+Front right wheel speed 
+sensor power supply 
+22 
+GY 
+3792 
+0.5 
+Rear right wheel speed 
+sensor power supply 
+23 
+YE 
+3789 
+0.5 
+Rear left steering wheel 
+signal 
+24 
+VT 
+73 
+0.5 
+Front left wheel speed 
+sensor power supply 
+K102 Vehicle Stability Control Module - ESC (continued)"
+K102 Vehicle Stability Control Module - ESC (continued),9-2209520-9/1-2209521-1,263,"K102 Vehicle Stability Control Module - ESC (continued) 
+ 
+ 
+Connector Component Information 
+9-2209520-9/1-2209521-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+25 
+WH/BU 
+1460 
+0.5 
+E-CANL 
+26 
+RD 
+76 
+0.5 
+Front right wheel speed 
+signal 
+27-29 
+- 
+- 
+- 
+Reserve 
+30 
+RD/BU 
+162 
+4.0 
+B+ power supply 
+31 
+BU/RD 
+3505 
+0.35 
+EPB pull-up signal input 
+32 
+YE/BK 
+3507 
+0.35 
+EPB pull-up signal output 
+33-35 
+- 
+- 
+- 
+Reserve 
+36 
+OG 
+480 
+0.5 
+IGN power supply 
+37 
+VT 
+3791 
+0.5 
+Rear right  steering wheel 
+signal 
+38 
+BU/RD 
+85 
+0.35 
+Brake signal"
+K102 Vehicle Stability Control Module - ESC (continued),9-2209520-9/1-2209521-1,264,"K102 Vehicle Stability Control Module - ESC (continued) 
+ 
+ 
+Connector Component Information 
+9-2209520-9/1-2209521-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+39 
+GN 
+3790 
+0.5 
+Rear left wheel speed 
+sensor power supply 
+40-45 
+- 
+- 
+- 
+Reserve 
+46 
+BK 
+164 
+4 
+Ground 
+K107 Drive Motor Control Module"
+K107 Drive Motor Control Module,74040-3FCO14ANOOWA1W,264,"K107 Drive Motor Control Module 
+ 
+ 
+Connector Component Information 
+74040-3FCO14ANOOWA1W 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH/RD 
+7034 
+0.5 
+B+ 
+2–3 
+- 
+- 
+- 
+Reserve 
+4 
+BU/RD 
+409 
+0.5 
+IGN power supply 
+5 
+- 
+- 
+- 
+Reserve 
+6 
+RD/WH 
+ 
+705 
+0.5 
+CAN-L 
+7 
+GN 
+707 
+0.5 
+CAN-H 
+8–9 
+- 
+- 
+- 
+Reserve 
+10 
+BK 
+8751 
+0.5 
+Ground 
+11–12 
+- 
+- 
+- 
+Reserve 
+13 
+WH/BU 
+1460 
+0.5 
+ECAN-L 
+14 
+YE/BU 
+1461 
+0.5 
+ECAN-H"
+K114D Vehicle Control Module - VCU X1,1-2299987-1,265,"K114D Vehicle Control Module - VCU X1 
+ 
+ 
+Connector Component Information 
+1-2299987-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU/RD 
+7035 
+0.5 
+B+ power supply 
+2 
+BU/RD 
+7035 
+0.5 
+B+ power supply 
+3–8 
+- 
+- 
+- 
+Reserve 
+9 
+GN 
+707 
+0.5 
+CAN-H 
+10 
+RD/WH 
+705 
+0.5 
+CAN-L 
+11 
+- 
+- 
+- 
+Reserve 
+12 
+BK 
+8550 
+0.75 
+Ground 
+13 
+BK 
+8550 
+0.75 
+Ground 
+14 
+BK 
+8550 
+0.75 
+Ground 
+15-16 
+- 
+- 
+- 
+Reserve 
+17 
+YE/BU 
+1461 
+0.5 
+CAN-H 
+K114D Vehicle Control Module - VCU X1 (continued)"
+K114D Vehicle Control Module - VCU X1 (continued),1-2299987-1,265,"K114D Vehicle Control Module - VCU X1 (continued) 
+ 
+ 
+Connector Component Information 
+1-2299987-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+18 
+WH/BU 
+1460 
+0.5 
+CAN-L 
+19-26 
+- 
+- 
+- 
+Reserve 
+27 
+VT 
+6221 
+0.5 
+Output power supply of 
+main relay 
+28-39 
+- 
+- 
+- 
+Reserve 
+40 
+VT 
+6221 
+0.5 
+Output power supply of 
+main relay 
+41 
+- 
+- 
+- 
+Reserve 
+42 
+BN/WH 
+2526 
+0.5 
+IGN power supply 
+43 
+BU/YE 
+491 
+0.5 
+IGN power supply 
+44-47 
+- 
+- 
+- 
+Reserve 
+48 
+YE/WH 
+1507 
+0.5 
+Battery outlet water 
+temperature sensor GND 
+49 
+VT 
+700 
+0.5 
+Radiator inlet temperature 
+sensor GND 
+50-52 
+- 
+- 
+- 
+Reserve"
+K114D Vehicle Control Module - VCU X1 (continued),1-2299987-1,266,"K114D Vehicle Control Module - VCU X1 (continued) 
+ 
+ 
+Connector Component Information 
+1-2299987-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+53-54 
+- 
+- 
+- 
+Reserve 
+55 
+VT 
+6221 
+0.5 
+Output power supply of 
+main relay 
+56-59 
+- 
+- 
+- 
+Reserve 
+60 
+YE 
+208 
+0.5 
+High voltage interlock - 
+61-63 
+- 
+- 
+- 
+Reserve 
+64 
+BK 
+8550 
+0.75 
+Ground 
+65 
+- 
+- 
+- 
+Reserve 
+K114D Vehicle Control Module - VCU X2"
+K114D Vehicle Control Module - VCU X2,0-2299987-4/0-2299988-2,266,"K114D Vehicle Control Module - VCU X2 
+ 
+ 
+Connector Component Information 
+0-2299987-4/0-2299988-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1-3 
+- 
+- 
+- 
+Reserve 
+4 
+GN/BU 
+1428 
+0.5 
+Radiator inlet temperature 
+sensor signal 
+5 
+- 
+- 
+- 
+Reserve 
+6 
+GN 
+1272 
+0.5 
+Accelerator pedal position 
+sensor 2 GND 
+7 
+GY 
+1281 
+0.5 
+Accelerator pedal position 
+sensor 1 GND 
+8–9 
+- 
+- 
+- 
+Reserve 
+10 
+GN/RD 
+695 
+0.5 
+Main relay control 
+terminal 
+11 
+GY/BN 
+1077 
+0.5 
+Battery coolant pump 
+control signal 
+12–16 
+- 
+- 
+- 
+Reserve 
+17 
+GN/RD 
+1433 
+0.5 
+Motor outlet water 
+temperature sensor signal"
+K114D Vehicle Control Module - VCU X2 (continued),0-2299987-4/0-2299988-2,267,"K114D Vehicle Control Module - VCU X2 (continued) 
+ 
+ 
+Connector Component Information 
+0-2299987-4/0-2299988-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+18 
+RD/YE 
+6973 
+0.35 
+LIN 
+19 
+- 
+- 
+- 
+Reserve 
+20 
+WH 
+1161 
+0.35 
+Accelerator pedal position 
+sensor signal 1 
+21 
+BU/YE 
+1162 
+0.35 
+Accelerator pedal position 
+sensor signal 2 
+22–33 
+- 
+- 
+- 
+Reserve 
+34 
+GN/BU 
+1274 
+0.35 
+Accelerator pedal position 
+sensor 2 power supply 
+35 
+RD/BU 
+1164 
+0.35 
+Accelerator pedal position 
+sensor 1 power supply 
+36 
+- 
+- 
+- 
+Reserve 
+37 
+BU/WH 
+8164 
+0.5 
+Cooling fan PWM control 
+signal 
+K114D Vehicle Control Module - VCU X2 (continued)"
+K114D Vehicle Control Module - VCU X2 (continued),0-2299987-4/0-2299988-2,267,"K114D Vehicle Control Module - VCU X2 (continued) 
+ 
+ 
+Connector Component Information 
+0-2299987-4/0-2299988-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+38-46 
+- 
+- 
+- 
+Reserve 
+47 
+BU/RD 
+85 
+0.5 
+Brake signal 
+48–60 
+- 
+— 
+- 
+Reserve 
+61 
+GY/BN 
+215 
+0.5 
+Drive motor coolant pump 
+control signal 
+62 
+YE 
+6378 
+0.5 
+High voltage interlocking 
+63–65 
+- 
+- 
+- 
+Reserve"
+M6 Temperature Mode Motor,1355082-1,268,"M6 Temperature Mode Motor 
+Connector Component Information 
+1355082-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+VT/BK 
+178 
+0.5 
+Warm air mode signal  
+ 
+2 
+BK/RD 
+179 
+0.5 
+Cold air mode signal  
+ 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+RD/WH 
+402 
+0.5 
+5VPower 
+5 
+GN/YE 
+177 
+0.5 
+Temperature mode signal 
+6 
+BK 
+1250 
+0.5 
+Ground 
+M8 Blast Air Motor"
+M8 Blast Air Motor,PP0302909,268,"M8 Blast Air Motor 
+ 
+ 
+Connector Component Information 
+PP0302909 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+33 
+2.5 
+Motor power supply 
+2 
+OG 
+440 
+2.5 
+Blower feedback signal"
+M14D Door Lock Actuator-Driver Side,6189-0855,269,"M14D Door Lock Actuator-Driver Side 
+ 
+ 
+Connector Component Information 
+6189-0855 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+570 
+0.75 
+Unlocking signal 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+BU/WH 
+572 
+0.75 
+Locking signal 
+4 
+- 
+- 
+- 
+Reserve 
+5 
+BK 
+850 
+0.5 
+Ground 
+6 
+YE/BK 
+600 
+0.35 
+Central control signal 
+7 
+VT/BU 
+746 
+0.35 
+Front right door stopper 
+signal 
+M14LR, Door Lock Actuator-Left"
+"M14LR, Door Lock Actuator-Left",6189-0855,269,"M14LR, Door Lock Actuator-Left 
+ 
+ 
+Connector Component Information 
+6189-0855 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+PK 
+511 
+0.35 
+Rear left door stopper 
+switch signal 
+2 
+BU  
+504 
+0.35 
+Central control signal 
+3 
+BK  
+1150 
+0.5 
+Ground 
+4 
+- 
+- 
+- 
+Reserve 
+5 
+BU/WH 
+572 
+0.75 
+Door lock locking signal 
+6 
+- 
+- 
+- 
+Reserve 
+7 
+WH  
+570 
+0.75 
+Door lock unlocking 
+signal"
+M14P Door Lock Actuator-Passenger Side,6189-0855,270,"M14P Door Lock Actuator-Passenger Side 
+ 
+ 
+Connector Component Information 
+6189-0855 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/BK 
+745 
+0.35 
+Door stopper signal 
+2 
+OG 
+502 
+0.35 
+Central control signal 
+3 
+BK 
+1151 
+0.35 
+Ground 
+4 
+- 
+- 
+- 
+Reserve 
+5 
+BU/WH 
+572 
+0.75 
+Locking signal 
+6 
+- 
+- 
+- 
+Reserve 
+7 
+BU/YE 
+570 
+0.75 
+Unlocking signal 
+M14RR Door Lock Actuator-Rear Right"
+M14RR Door Lock Actuator-Rear Right,6189-0855,270,"M14RR Door Lock Actuator-Rear Right 
+ 
+ 
+Connector Component Information 
+6189-0855 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+570 
+0.75 
+Door lock unlocking 
+signal 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+BU/WH 
+572 
+0.75 
+Door lock locking signal 
+4 
+- 
+- 
+- 
+- 
+5 
+BK 
+1650 
+0.5 
+Ground 
+6 
+BU 
+503 
+0.35 
+Central control signal 
+7 
+YE 
+574 
+0.35 
+Rear right door stopper 
+switch signal"
+M35D Window Motor Module-Driver Side,902970-00,271,"M35D Window Motor Module-Driver Side 
+ 
+ 
+Connector Component Information 
+902970-00 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+GN 
+1327 
+0.5 
+LIN 
+3 
+BK 
+850 
+2.0 
+Ground 
+4 
+RD/BU 
+8201 
+2.0 
+Power window switch 
+power supply 
+5-6 
+- 
+- 
+- 
+Reserve 
+M35LR Window Motor Module-Left(WLD)"
+M35LR Window Motor Module-Left(WLD),902970-00,271,"M35LR Window Motor Module-Left(WLD) 
+ 
+ 
+Connector Component Information 
+902970-00 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+766 
+0.5 
+Window down 
+2 
+YE/GN 
+1327 
+0.5 
+Window regulator data 
+LIN bus 
+3 
+BK 
+1150 
+2 
+Ground 
+4 
+RD/BU 
+8200 
+2 
+B+ power 
+5 
+OG 
+764 
+0.5 
+One-touch lifting signal 
+feedback 
+6 
+VT 
+765 
+0.5 
+Window up"
+M35P Window Motor Module-Passenger Side,902970-00,272,"M35P Window Motor Module-Passenger Side 
+ 
+ 
+Connector Component Information 
+902970-00 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+763 
+0.5 
+Window down 
+2 
+GN 
+1327 
+0.5 
+Window regulator data 
+LIN bus 
+3 
+BK 
+1150 
+2 
+Ground 
+4 
+RD/BU 
+8200 
+2 
+B+ power 
+5 
+OG 
+761 
+0.5 
+One-touch lifting signal 
+feedback 
+6 
+VT 
+762 
+0.5 
+Window up 
+M35RR Window Motor Module-Rear Right Side"
+M35RR Window Motor Module-Rear Right Side,902970-00,272,"M35RR Window Motor Module-Rear Right Side 
+ 
+Connector Component Information 
+902970-00 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+769 
+0.5 
+Window down 
+2 
+YE/GN 
+1327 
+0.5 
+Window regulator data 
+LIN bus 
+3 
+BK 
+1650 
+2 
+Ground 
+4 
+RD/BU 
+8201 
+2 
+B+ power 
+5 
+OG 
+767 
+0.5 
+One-touch lifting signal 
+feedback 
+6 
+VT 
+760 
+0.5 
+Window up"
+M37 Blow-Dryer Mode Motor,1355082-1,273,"M37 Blow-Dryer Mode Motor 
+ 
+ 
+Connector Component Information 
+1355082-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/YE 
+403 
+0.5 
+Defrosting mode signal 
+2 
+BK/RD 
+405 
+0.5 
+Face blowing mode signal 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+RD/WH 
+402 
+0.5 
+5V power supply 
+5 
+VT/BK 
+401 
+0.5 
+Blowing mode motor 
+feedback signal 
+6 
+BK 
+1250 
+0.5 
+Ground 
+M46 Internal And External Circulation Mode Motor"
+M46 Internal And External Circulation Mode Motor,1355082-1,273,"M46 Internal And External Circulation Mode Motor 
+ 
+ 
+Connector Component Information 
+1355082-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter  
+(mm²) 
+Function Signal 
+1 
+VT 
+32 
+0.5 
+Internal circulation 
+2 
+GN 
+31 
+0.5 
+External circulation 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+RD/WH 
+402 
+0.5 
+5V power supply 
+5 
+BN 
+406 
+0.5 
+Internal/external 
+circulation signal 
+6 
+BK 
+1250 
+0.5 
+Ground"
+M74LF Window Motor-Left Front(non-anti-pinch),211PC022S8149,274,"M74LF Window Motor-Left Front(non-anti-pinch) 
+ 
+Connector Component Information 
+211PC022S8149 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+636 
+2.0 
+Window down 
+2 
+VT 
+5 
+2.0 
+Window up 
+M74LR Window Motor-Rear Left(non-anti-pinch)"
+M74LR Window Motor-Rear Left(non-anti-pinch),211PC022S8149,274,"M74LR Window Motor-Rear Left(non-anti-pinch) 
+ 
+Connector Component Information 
+211PC022S8149 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+638 
+2.0 
+Window down 
+2 
+VT 
+637 
+2.0 
+Window up"
+M74RR Window Motor-Right Rear(non-anti-pinch),211PC022S8149,275,"M74RR Window Motor-Right Rear(non-anti-pinch) 
+ 
+Connector Component Information 
+211PC022S8149 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+640 
+2.0 
+Window down 
+2 
+VT 
+639 
+2.0 
+Window up 
+M75 Windshield Glass Wiper Motor"
+M75 Windshield Glass Wiper Motor,PP0445205,275,"M75 Windshield Glass Wiper Motor 
+ 
+ 
+Connector Component Information 
+PP0445205 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU/WH 
+1714 
+1.5 
+Low speed signal 
+2 
+RD/WH 
+576 
+0.5 
+Return signal 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+OG 
+860 
+1.5 
+High speed signal 
+5 
+BK 
+1033 
+1.5 
+Negative pole of power 
+supply"
+M81 Roof Sun Shade Motor,7283-6455-40,276,"M81 Roof Sun Shade Motor 
+ 
+ 
+Connector Component Information 
+7283-6455-40 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1-2 
+- 
+- 
+- 
+Reserve 
+3 
+BN 
+779 
+0.35 
+LIN 
+4-7 
+- 
+- 
+- 
+Reserve 
+8 
+BK 
+1250 
+1.5 
+Ground 
+9 
+- 
+- 
+- 
+Reserve 
+10 
+BU 
+742 
+1.5 
+Power 
+M104L Electronic Hand Brake Execution Motor-Left Side"
+M104L Electronic Hand Brake Execution Motor-Left Side,2-1355200-2,276,"M104L Electronic Hand Brake Execution Motor-Left Side 
+ 
+ 
+Connector Component Information 
+2-1355200-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD 
+146 
+2.5 
+EPB left brake motor 
+signal 1 
+2 
+BK 
+145 
+2.5 
+EPB left brake motor 
+signal 2"
+M104R Electronic Hand Brake Execution Motor-Right Side,2-1355200-2,277,"M104R Electronic Hand Brake Execution Motor-Right Side 
+ 
+ 
+Connector Component Information 
+2-1355200-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BN 
+148 
+2.5 
+EPB right brake motor 
+signal 1 
+2 
+YE 
+147 
+2.5 
+EPB right brake motor 
+signal 2 
+P7 Display Screen X1"
+P7 Display Screen X1,LVDS-ZBZB-1290,277,"P7 Display Screen X1 
+ 
+ 
+Connector Component Information 
+LVDS-ZBZB-1290 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BN 
+101 
+0.35 
+Differential signal  1+ 
+2 
+BU 
+98 
+0.35 
+Differential signal  2- 
+3 
+GN 
+100 
+0.35 
+Differential signal  2+ 
+4 
+BN 
+99 
+0.35 
+Differential signal  1-"
+P7 Display Screen X2,34729-0122,278,"P7 Display Screen X2 
+ 
+Connector Component Information 
+34729-0122 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+2250 
+0.32 
+Ground 
+2 
+RD/WH 
+438 
+0.35 
+B+ power supply 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+WH 
+50 
+0.35 
+Enable 
+5-12 
+- 
+- 
+- 
+Reserve 
+P12A Horn-High Tone"
+P12A Horn-High Tone,MG641156-4,278,"P12A Horn-High Tone 
+ 
+ 
+Connector Component Information 
+MG641156-4 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+13 
+1 
+Power supply 
+2 
+BK 
+108 
+1 
+Ground"
+P12B Horn-The Bass,MG641156-4,279,"P12B Horn-The Bass 
+ 
+ 
+Connector Component Information 
+MG641156-4 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+13 
+1 
+Power supply 
+2 
+BK 
+108 
+1 
+Ground 
+P16 Combination Instrument（U2E）"
+P16 Combination Instrument（U2E）,2322347-1,279,"P16 Combination Instrument（U2E） 
+ 
+ 
+Connector Component Information 
+2322347-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+2250 
+0.5 
+Ground 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+GN/WH 
+67 
+0.5 
+IGN power supply 
+4 
+RD/WH 
+438 
+0.5 
+B+ power 
+5 
+WH 
+2362 
+0.5 
+CAN-L 
+6 
+YE 
+2363 
+0.5 
+CAN-H 
+7–11 
+- 
+- 
+- 
+Reserve 
+12 
+PK 
+867 
+0.35 
+Brake fluid level switch 
+signal"
+P16 Combination Instrument（U2D）,2050723-1/1719059-1,280,"P16 Combination Instrument（U2D） 
+ 
+Connector Component Information 
+2050723-1/1719059-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+PK 
+867 
+0.35 
+Brake fluid level switch 
+signal 
+3-16 
+- 
+- 
+- 
+Reserve 
+17 
+RD/WH 
+438 
+0.5 
+B+ Power supply 
+18 
+GN/WH 
+67 
+0.5 
+IGN Power 
+19-20 
+- 
+- 
+- 
+Reserve 
+21 
+BK 
+2250 
+0.5 
+Ground 
+22-23 
+- 
+- 
+- 
+Reserve 
+24 
+BK 
+2250 
+0.5 
+Ground 
+25-29 
+- 
+- 
+- 
+Reserve 
+30 
+BK 
+2250 
+0.5 
+Ground 
+31 
+YE 
+2363 
+0.5 
+ICAN-H 
+32 
+WH 
+2362 
+0.5 
+ICAN-L 
+P19AC Subwoofer Speakers"
+P19AC Subwoofer Speakers,936227-1,280,"P19AC Subwoofer Speakers 
+ 
+Connector Component Information 
+936227-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+251 
+1.5 
+Subwoofer 1- 
+2 
+WH/RD 
+250 
+1.5 
+Subwoofer 1-+ 
+3 
+GN/RD 
+253 
+1.5 
+Subwoofer 1- 
+4 
+RD 
+252 
+1.5 
+Subwoofer 1+"
+P19AL Speaker-Rear Left Car Door,174921-1,281,"P19AL Speaker-Rear Left Car Door 
+ 
+ 
+Connector Component Information 
+174921-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GY 
+199 
+0.75 
+Rear left loudspeaker - 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+BN 
+166 
+0.75 
+Rear left loudspeaker + 
+P19AM Speaker-Rear Right Car Door"
+P19AM Speaker-Rear Right Car Door,174921-1,281,"P19AM Speaker-Rear Right Car Door 
+ 
+ 
+Connector Component Information 
+174921-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE 
+114 
+0.75 
+Rear right loudspeaker - 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+VT/BK 
+113 
+0.75 
+Rear right loudspeaker +"
+P19AN Right Rear Door Speaker (U99),1534113-1,282,"P19AN Right Rear Door Speaker (U99) 
+ 
+Connector Component Information 
+1534113-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+VT/BK 
+113 
+0.75 
+Rear right tweeter- 
+2 
+YE 
+114 
+0.75 
+Rear right tweeter+ 
+P19DD Speaker-Left Front Door Woofer"
+P19DD Speaker-Left Front Door Woofer,174921-1,282,"P19DD Speaker-Left Front Door Woofer 
+ 
+ 
+Connector Component Information 
+174921-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+201 
+0.75 
+Left front woofer - 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+WH 
+118 
+0.75 
+Left front woofer +"
+P19H Left Front Treble Speaker（UW5）,DJ7021-6.3-21,283,"P19H Left Front Treble Speaker（UW5） 
+ 
+ 
+Connector Component Information 
+DJ7021-6.3-21 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+201 
+0.75 
+Left front tweeter - 
+2 
+WH 
+118 
+0.75 
+Left front tweeter + 
+P19H Left Front Treble Speaker（U99）"
+P19H Left Front Treble Speaker（U99）,1534113-1,283,"P19H Left Front Treble Speaker（U99） 
+ 
+Connector Component Information 
+1534113-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+118 
+0.75 
+Left front tweeter - 
+2 
+BU 
+201 
+0.75 
+Left front tweeter +"
+P19PD Speaker-Right Front Door Subwoofer,174921-1,284,"P19PD Speaker-Right Front Door Subwoofer 
+ 
+ 
+Connector Component Information 
+174921-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/WH 
+117 
+0.75 
+Right front woofer- 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+OG/RD 
+34 
+0.75 
+Right front woofer+ 
+P19M Left Rear Door Speaker （U99）"
+P19M Left Rear Door Speaker （U99）,1534113-1,284,"P19M Left Rear Door Speaker （U99） 
+ 
+Connector Component Information 
+1534113-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BN 
+166 
+0.75 
+Left rear tweeter - 
+2 
+GY 
+199 
+0.75 
+Left rear tweeter +"
+P19V Right Front Tweeter Speaker （UW5）,PP0300409,285,"P19V Right Front Tweeter Speaker （UW5） 
+ 
+ 
+Connector Component Information 
+PP0300409 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/WH 
+117 
+0.75 
+Right front tweeter - 
+2 
+OG/RD 
+34 
+0.75 
+Right front tweeter + 
+P19V Right Front Tweeter Speaker （U99）"
+P19V Right Front Tweeter Speaker （U99）,1534113-1,285,"P19V Right Front Tweeter Speaker （U99） 
+ 
+Connector Component Information 
+1534113-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+OG/RD 
+34 
+0.75 
+Right front tweeter + 
+2 
+GN/WH 
+117 
+0.75 
+Right front tweeter -"
+QWL09 Multimedia Module X1,1600140012,286,"QWL09 Multimedia Module X1 
+ 
+Connector Component Information 
+1600140012 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/WH 
+117 
+0.75 
+Front right speaker-(UW5) 
+WH 
+1171 
+0.75 
+Right front speaker input-
+(U99)  
+2 
+OG/RD 
+34 
+0.75 
+Front right speaker + 
+(UW5)  
+OG 
+341 
+0.75 
+Right front speaker input 
++ (U99) 
+3 
+WH 
+118 
+0.75 
+Left rear speaker + (UW5) 
+WH/RD 
+1181 
+0.75 
+Left rear speaker input + 
+(U99) 
+4 
+BU 
+201 
+0.75 
+Left front speaker-(UW5) 
+GN 
+2011 
+0.75 
+Left front speaker input-
+(U99) 
+5-6 
+- 
+- 
+- 
+Reserve 
+QWL09 Multimedia Module X1 (continued)"
+QWL09 Multimedia Module X1 (continued),1600140012,286,"QWL09 Multimedia Module X1 (continued) 
+ 
+Connector Component Information 
+1600140012 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+7 
+BK 
+51 
+1 
+Ground (TICE) 
+8 
+BK 
+51 
+1 
+Ground (TICE) 
+9-13 
+- 
+- 
+- 
+Reserve 
+14 
+BK/WH 
+412 
+0.35 
+Volume-(TICE)  
+15 
+YE 
+411 
+0.35 
+Volume + (TICE)  
+16-18 
+- 
+- 
+- 
+Reserve  
+19 
+BK 
+83 
+0.5 
+Co-pilot microphone MIC 
++ (TICE)  
+20 
+RD/WH 
+181 
+0.5 
+Co-pilot Microphone 
+MIC-(TICE)  
+21 
+BK 
+86 
+0.5 
+Driving Microphone MIC-
+(TICE)"
+QWL09 Multimedia Module X1 (continued),1600140012,287,"QWL09 Multimedia Module X1 (continued) 
+ 
+Connector Component Information 
+1600140012 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+21 
+BK 
+1185 
+0.5 
+Driving Microphone MIC- 
+22 
+RD 
+85 
+0.5 
+Driving Microphone 
+MIC+ 
+RD 
+84 
+0.5 
+Driving Microphone 
+MIC+(TICE) 
+23 
+RD/WH 
+736 
+0.5 
+TBOX audio input+ 
+24 
+OG/WH 
+735 
+0.5 
+TBOX audio input- 
+25-29 
+- 
+- 
+- 
+Reserve 
+QWL09 Multimedia Module X2（Connectivity）"
+QWL09 Multimedia Module X2（Connectivity）,1600140013,287,"QWL09 Multimedia Module X2（Connectivity） 
+ 
+Connector Component Information 
+1600140013 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GY 
+119 
+0.75 
+Rear left speaker - 
+（U99） 
+GY 
+199 
+0.75 
+Rear left speaker - 
+（UW5） 
+2 
+BN 
+118 
+0.75 
+Rear left speaker + 
+（U99） 
+BN 
+166 
+0.75 
+Rear left speaker + 
+（UW5） 
+3 
+YE/BU 
+116 
+0.75 
+Rear right speaker - 
+(U99) 
+YE 
+114 
+0.75 
+Rear right speaker -  
+(UW5) 
+4 
+VT/BK 
+115 
+0.75 
+Rear right speaker + 
+(U99) 
+VT/BK 
+113 
+0.75 
+Rear right speaker +  
+(UW5) 
+5-6 
+- 
+- 
+- 
+Reserve"
+QWL09 Multimedia Module X2（Connectivity） (continued),1600140013,288,"QWL09 Multimedia Module X2（Connectivity） (continued) 
+ 
+Connector Component Information 
+1600140013 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+7 
+RD/WH 
+376 
+1 
+B+ Power supply 
+8 
+RD/WH 
+376 
+1 
+B+ Power supply 
+9 
+YE 
+1363 
+0.5 
+ICAN-H 
+10 
+WH 
+1362 
+0.5 
+ICAN-H 
+11 
+RD 
+254 
+0.5 
+AMP_MUTE 
+12 
+- 
+- 
+- 
+Reserve 
+13 
+WH 
+50 
+0.35 
+FCD_EN 
+14 
+- 
+- 
+- 
+Reserve 
+15 
+- 
+- 
+- 
+Reserve 
+QWL09 Multimedia Module X2（Connectivity） (continued)"
+QWL09 Multimedia Module X2（Connectivity） (continued),1600140013,288,"QWL09 Multimedia Module X2（Connectivity） (continued) 
+ 
+Connector Component Information 
+1600140013 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+16-27 
+- 
+- 
+- 
+Reserve 
+28 
+YE/BU 
+255 
+ 0.5 
+AMP ACC 
+29 
+- 
+- 
+- 
+Reserve"
+QWL09 Multimedia Module X3(Connectivity）,2320663-2,289,"QWL09 Multimedia Module X3(Connectivity）  
+ 
+Connector Component Information 
+2320663-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+98 
+- 
+Differential signal 2- 
+2 
+BN 
+101 
+- 
+Differential signal 1+ 
+3 
+VT 
+99 
+- 
+Differential signal 1- 
+4 
+GN 
+100 
+- 
+Differential signal 2+ 
+QWL09 Multimedia Module X4(Connectivity）"
+QWL09 Multimedia Module X4(Connectivity）,USB-EQ100RYD-1860,289,"QWL09 Multimedia Module X4(Connectivity） 
+ 
+Connector Component Information 
+USB-EQ100RYD-1860 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+346 
+0.5 
+Ground 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+BN 
+343 
+0.5 
+USB Data+ 
+4 
+WH 
+342 
+- 
+USB Data- 
+5 
+BU 
+345 
+0.5 
+Power supply"
+QWL09 Multimedia Module X5(Connectivity）,2298721-1,290,"QWL09 Multimedia Module X5(Connectivity） 
+ 
+Connector Component Information 
+2298721-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+372 
+- 
+Rear view camera + 
+2 
+- 
+370 
+- 
+Rear view camera- 
+3 
+- 
+1132 
+- 
+Front-view camera + 
+4 
+- 
+1133 
+- 
+Front view camera- 
+5 
+- 
+9012 
+- 
+Left Camera + 
+6 
+- 
+9013 
+- 
+Left Camera- 
+7 
+- 
+1332 
+- 
+Right View Camera + 
+8 
+- 
+1333 
+- 
+Right view camera- 
+QWL09 Multimedia Module X6(Connectivity）"
+QWL09 Multimedia Module X6(Connectivity）,2320663-1,290,"QWL09 Multimedia Module X6(Connectivity） 
+ 
+Connector Component Information 
+2320663-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+54 
+- 
+USB DATA 
+2 
+BN 
+81 
+- 
+USB_5V 
+3 
+OG 
+79 
+- 
+USB_GND 
+4 
+GN 
+78 
+- 
+USB DATA+"
+QWL09 Multimedia Module X9 USB Instrument Upgrade,2310049-1,291,"QWL09 Multimedia Module X9 USB Instrument Upgrade 
+ 
+Connector Component Information 
+2310049-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+76 
+0.35 
+Ground 
+2 
+RD 
+75 
+0.35 
+Power 
+3 
+WH 
+71 
+0.35 
+DATA+ 
+4 
+GN 
+68 
+0.35 
+DATA- 
+QWL48 Left Front Headlight"
+QWL48 Left Front Headlight,PB625-10027/PB875-10880,291,"QWL48 Left Front Headlight 
+ 
+ 
+Connector Component Information 
+PB625-10027/PB875-10880 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+8750 
+0.75 
+Low beam, position lamp 
+and dimming motor 
+ground 
+2 
+BN/YE 
+712 
+0.75 
+Low beam power supply 
+3 
+YE/RD 
+711 
+0.75 
+High beam power supply 
+4 
+GN/BK 
+1323 
+0.5 
+Front left parking lamp 
+power supply 
+5 
+YE  
+545 
+0.5 
+Turn signal lamp power 
+supply 
+6 
+- 
+- 
+- 
+Reserve 
+7 
+RD  
+6352 
+0.5 
+Feedback signal of turn 
+signal lamp 
+8 
+GN  
+592 
+0.5 
+Headlamp adjustment 
+signal 
+9 
+BU  
+1829 
+0.5 
+Corner Lamps 
+10 
+BK  
+8750 
+0.75 
+High beam, turn signal 
+lamp, daytime running 
+lamp and ground"
+QWL49 Right Front Headlight,PB625-10027/PB875-10880,292,"QWL49 Right Front Headlight 
+ 
+ 
+Connector Component Information 
+PB625-10027/PB875-10880 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+1050 
+0.75 
+Low beam, position lamp 
+and dimming motor 
+ground 
+2 
+YE 
+591 
+0.75 
+Low beam power supply 
+3 
+GN/RD 
+713 
+0.75 
+High beam power supply 
+4 
+GN/YE 
+1322 
+0.5 
+Front right parking lamp 
+power supply 
+5 
+BU 
+549 
+0.5 
+Turn signal lamp power 
+supply 
+6 
+- 
+- 
+- 
+Reserve 
+7 
+RD 
+6352 
+0.5 
+Feedback signal of turn 
+signal lamp 
+8 
+GN 
+592 
+0.5 
+Headlamp adjustment 
+signal 
+9 
+BN 
+1828 
+0.5 
+Corner Lamps 
+10 
+BK 
+1050 
+0.75 
+High beam, turn signal 
+lamp, daytime running 
+lamp and ground 
+QWL61L Makeup Mirror Lamp Switch-Left Side"
+QWL61L Makeup Mirror Lamp Switch-Left Side,DJY7021-2-21,292,"QWL61L Makeup Mirror Lamp Switch-Left Side 
+ 
+ 
+Connector Component Information 
+DJY7021-2-21 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/GN 
+68 
+0.5 
+Power supply input 
+2 
+RD/GN 
+500 
+0.5 
+Power supply output"
+QWL61R Makeup Mirror Lamp Switch-Right Side,DJY7021-2-21,293,"QWL61R Makeup Mirror Lamp Switch-Right Side 
+ 
+ 
+Connector Component Information 
+DJY7021-2-21 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/GN 
+68 
+0.5 
+Power supply input 
+2 
+RD/GN 
+501 
+0.5 
+Power supply output 
+QWL62 Front-View Camera Module"
+QWL62 Front-View Camera Module,GT25-16DS-HU/R,293,"QWL62 Front-View Camera Module 
+ 
+Connector Component Information 
+GT25-16DS-HU/R 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE 
+492 
+0.5 
+IGN Power supply 
+2 
+BK/BU 
+2371 
+0.5 
+CCAN-H 
+3 
+PK 
+2370 
+0.5 
+CCAN-L 
+4 
+- 
+- 
+- 
+Reserve 
+5 
+BK 
+1450 
+0.5 
+Ground 
+6 
+RD 
+12 
+0.5 
+Power 
+7-16 
+- 
+- 
+- 
+Reserve"
+QWL64 Tail Door Door Lock,6098-5516,294,"QWL64 Tail Door Door Lock 
+ 
+ 
+Connector Component Information 
+6098-5516 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+BU 
+22 
+1.0 
+Liftgate unlocking signal
+（-QT8) 
+3 
+YE/WH 
+5255 
+0.35 
+Liftgate stopper signal (-
+QT8) 
+4 
+BK 
+450 
+0.5 
+Ground (-QT8) 
+QWL91 Left Pole"
+QWL91 Left Pole,1563125-1,294,"QWL91 Left Pole 
+ 
+ 
+Connector Component Information 
+1563125-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN 
+1833 
+0.5 
+Hall sensor high level 
+2–3 
+- 
+- 
+- 
+Reserve 
+4 
+WH/YE 
+1836 
+0.5 
+Hall sensor low level 
+5 
+WH/GN 
+1827 
+1.5 
+Left electric pole opening 
+6 
+BN/YE 
+1828 
+1.5 
+Left electric pole closing 
+7 
+WH/YE 
+1821 
+0.5 
+Left electric pole position 
+signal 2 
+8-9 
+- 
+- 
+- 
+Reserve 
+10 
+YE 
+1822 
+0.5 
+Left electric pole position 
+signal 1"
+QWL92 Right Pole,1563125-1,295,"QWL92 Right Pole 
+ 
+ 
+Connector Component Information 
+1563125-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN 
+1833 
+0.5 
+Hall sensor high level 
+2–3 
+- 
+- 
+- 
+Reserve 
+4 
+PK 
+1836 
+0.5 
+Hall sensor low level 
+5 
+BN/GN 
+1830 
+1.5 
+Right electric pole 
+opening 
+6 
+GN/WH 
+1831 
+1.5 
+Right electric pole closing 
+7 
+YE 
+1834 
+0.5 
+Right electric pole 
+position signal 2 
+8–9 
+- 
+- 
+- 
+Reserve 
+10 
+BU 
+1835 
+0.5 
+Right electric pole 
+position signal 1 
+QWL93 Electric Tail Gate Module X1"
+QWL93 Electric Tail Gate Module X1,7283-9076-30,295,"QWL93 Electric Tail Gate Module X1 
+ 
+ 
+Connector Component Information 
+7283-9076-30 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+YE/VT 
+1366 
+0.5 
+BCAN-L 
+3 
+BU/YE 
+1862 
+0.35 
+Half locking switch signal 
+4 
+GN/BU 
+1861 
+0.35 
+Full locking switch signal 
+5 
+RD/WH 
+1860 
+0.35 
+Automatic actuation lock 
+reset switch status 
+6 
+GN 
+1867 
+0.5 
+Power liftgate closing 
+switch signal (QT8) 
+7–8 
+- 
+- 
+- 
+Reserve 
+9 
+RD/YE 
+1863 
+0.35 
+Anti-pinch strip and power 
+liftgate closing switch low 
+level 
+10 
+WH/VT 
+1367 
+0.5 
+BCAN-H 
+11 
+- 
+- 
+- 
+Reserve"
+QWL93 Electric Tail Gate Module X1 (continued),7283-9076-30,296,"QWL93 Electric Tail Gate Module X1 (continued) 
+ 
+ 
+Connector Component Information 
+7283-9076-30 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+12 
+OG 
+815 
+0.5 
+IGN power (QT8) 
+13-16 
+- 
+- 
+- 
+Reserve 
+QWL93 Electric Tail Gate Module X2"
+QWL93 Electric Tail Gate Module X2,6099-0037,296,"QWL93 Electric Tail Gate Module X2 
+ 
+Connector Component Information 
+6099-0037 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/VT 
+1801 
+3 
+B+ power 
+2 
+WH 
+1841 
+1.5 
+Pick-up motor suction 
+signal 
+3 
+WH/RD 
+1840 
+1.5 
+Pick-up motor reset signal 
+4 
+BK 
+1650 
+3 
+Ground 
+5 
+- 
+- 
+- 
+Reserve 
+6 
+RD/BU 
+678 
+0.5 
+B+ power"
+QWL93 Electric Tail Gate Module X3,7283-8398-40,297,"QWL93 Electric Tail Gate Module X3 
+Connector Component Information 
+7283-8398-40 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BN/GN 
+ 
+1830 
+ 
+1.5 
+Right electric pole closing 
+2 
+BN/GN 
+1831 
+1.5 
+Right electric pole 
+opening 
+3 
+WH/GN 
+1827 
+1.5 
+Left electric pole closing 
+4 
+BN/YE 
+1828 
+1.5 
+Left electric pole opening 
+5-6 
+- 
+- 
+- 
+Reserve 
+7 
+YE 
+1834 
+0.5 
+Right electric pole 
+position signal 2 
+8 
+GN 
+1833 
+0.5 
+Hall sensor low level 
+9 
+WH/YE 
+1821 
+0.5 
+Left electric pole position 
+signal 2 
+10 
+YE 
+1822 
+0.5 
+Left electric pole position 
+signal 1 
+QWL93 Electric Tail Gate Module X3  (continued)"
+QWL93 Electric Tail Gate Module X3  (continued),7283-8398-40,297,"QWL93 Electric Tail Gate Module X3  (continued) 
+Connector Component Information 
+7283-8398-40 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+11 
+PK 
+1836 
+0.5 
+Hall sensor high level 
+12 
+BU 
+1835 
+0.5 
+Right electric pole 
+position signal 1 
+13-14 
+- 
+- 
+- 
+Reserve"
+QWL102 T-BOX（UV1）X1,1318389-1,298,"QWL102 T-BOX（UV1）X1 
+ 
+Connector Component Information 
+1318389-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/WH 
+67 
+0.35 
+IGN 
+2-4 
+- 
+- 
+- 
+Reserve 
+5 
+BK 
+86 
+0.5 
+MIC_OUT_GND 
+6 
+RD 
+84 
+0.5 
+MIC_IN+ 
+7 
+- 
+- 
+- 
+Reserve 
+8 
+RD/WH 
+735 
+0.5 
+Audio output + 
+9-17 
+- 
+- 
+- 
+Reserve 
+18 
+WH/BU 
+1460 
+0.5 
+ECAN-L 
+19 
+GN/RD 
+5198 
+0.5 
+TCAN-H 
+20 
+RD/WH 
+438 
+0.35 
+B+Power supply 
+QWL102 T-BOX（UV1）X1 (continued)"
+QWL102 T-BOX（UV1）X1 (continued),1318389-1,298,"QWL102 T-BOX（UV1）X1 (continued) 
+ 
+Connector Component Information 
+1318389-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+21-24 
+- 
+- 
+- 
+Reserve 
+25 
+RD 
+85 
+0.5 
+MIC_OUT+ 
+26 
+BK 
+1185 
+0.5 
+MIC_IN_GND 
+27 
+- 
+- 
+- 
+Reserve 
+28 
+OG/WH 
+736 
+0.5 
+Audio output- 
+29-37 
+- 
+- 
+- 
+Reserve 
+38 
+YE/BU 
+1461 
+0.5 
+ECAN-H 
+39 
+GN/RD 
+5197 
+0.5 
+TCAN-L 
+40 
+BK 
+2250 
+0.35 
+Ground"
+QWL102 T-BOX（UV1）X2,2320663-4,299,"QWL102 T-BOX（UV1）X2 
+ 
+Connector Component Information 
+2320663-4 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BN 
+81 
+- 
+USB_5V 
+2 
+GN 
+78 
+- 
+USB_DATA+ 
+3 
+BU 
+54 
+- 
+USB_DATA- 
+4 
+OG 
+79 
+- 
+USB_GND 
+QWL103 Left Rear Door Trim Panel Atmosphere Lamp"
+QWL103 Left Rear Door Trim Panel Atmosphere Lamp,DJ7032-2-21,299,"QWL103 Left Rear Door Trim Panel Atmosphere Lamp 
+ 
+ 
+Connector Component Information 
+DJ7032-2-21 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+132 
+0.35 
+Power supply 
+2 
+GN 
+1326 
+0.35 
+LIN 
+3 
+BK 
+1650 
+0.35 
+Ground"
+QWL103M Medium Tone Speaker Trim Cover Atmosphere Lamp-Left Rear,DJ7062-2.3-10.1,300,"QWL103M Medium Tone Speaker Trim Cover Atmosphere Lamp-Left Rear 
+ 
+ 
+Connector Component Information 
+DJ7062-2.3-10.1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+132 
+0.35 
+Power supply 
+2 
+YE 
+1328 
+0.35 
+LIN 
+3 
+BK 
+1650 
+0.35 
+Ground 
+QWL104 Right Rear Door Trim Panel Atmosphere Lamp"
+QWL104 Right Rear Door Trim Panel Atmosphere Lamp,DJ7032-2-21,300,"QWL104 Right Rear Door Trim Panel Atmosphere Lamp 
+ 
+ 
+Connector Component Information 
+DJ7032-2-21 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+132 
+0.35 
+Power supply 
+2 
+GN 
+1326 
+0.35 
+LIN 
+3 
+BK 
+1650 
+0.35 
+Ground"
+Right Rear,DJ7062-2.3-10.1,301,"Right Rear 
+ 
+ 
+Connector Component Information 
+DJ7062-2.3-10.1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+132 
+0.35 
+Power spply 
+2 
+GN 
+1326 
+0.35 
+LIN 
+3 
+BK 
+1650 
+0.35 
+Ground 
+QWL105 Electric Tail Door Closing Switch"
+QWL105 Electric Tail Door Closing Switch,1534149-2,301,"QWL105 Electric Tail Door Closing Switch 
+ 
+ 
+Connector Component Information 
+1534149-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/YE 
+1868 
+0.35 
+Power liftgate closing 
+switch signal 
+(Q8T) 
+2 
+BK 
+450 
+0.35 
+Ground (Q8T) 
+3 
+GN/RD 
+132 
+0.35 
+Power liftgate closing 
+switch signal 
+Lamp control signal (Q8T)
+4 
+GN 
+1867 
+0.35 
+Power liftgate closing 
+switch signal 
+Flat (Q8T)"
+R3 Blast Motor Resistor,THB:(PP0304803),302,"R3 Blast Motor Resistor 
+ 
+Connector Component Information 
+THB:(PP0304803) 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter  
+(mm²) 
+Function Signal 
+1 
+WH/YE 
+441 
+0.5 
+Blower control signal 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+OG 
+440 
+2.5 
+Blower feedback signal 
+4-5 
+- 
+- 
+- 
+Reserve 
+6 
+BK 
+1250 
+2.5 
+Ground 
+S3 Gear Shift Switch"
+S3 Gear Shift Switch,PP1533001,302,"S3 Gear Shift Switch 
+ 
+ 
+Connector Component Information 
+PP1533001 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter  
+(mm²) 
+Function Signal 
+1 
+BK 
+2250 
+0.5 
+Ground 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+YE/BU 
+1461 
+0.5 
+ 
+ECAN-H 
+4 
+WH/BU 
+1460 
+0.5 
+ 
+ECAN-L 
+5 
+- 
+- 
+- 
+Reserve 
+6 
+RD/BU 
+678 
+0.5 
+ 
+B+ 
+7 
+- 
+- 
+- 
+Reserve 
+8 
+BU/RD 
+490 
+0.5 
+IGN power"
+S13D Door Switch-Driver's Side,PP0427401,303,"S13D Door Switch-Driver's Side 
+ 
+ 
+Connector Component Information 
+PP0427401 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BN 
+1924 
+0.35 
+Front right door lock state 
+feedback signal 
+2 
+BK 
+850 
+0.35 
+Ground 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+- 
+- 
+- 
+Reserve 
+S13LB Hidden Door Handle Micro-Switch-The Left Rear Door"
+S13LB Hidden Door Handle Micro-Switch-The Left Rear Door,PP0427401,303,"S13LB Hidden Door Handle Micro-Switch-The Left Rear Door 
+ 
+ 
+Connector Component Information 
+PP0427401 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+1915 
+0.35 
+Rear left door lock state 
+feedback signal 
+2 
+BK 
+1150 
+0.35 
+Ground 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+- 
+- 
+- 
+Reserve"
+S13P Door Lock Stop Switch-Passenger Side,PP0427401,304,"S13P Door Lock Stop Switch-Passenger Side 
+ 
+ 
+Connector Component Information 
+PP0427401 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU/YE 
+1917 
+0.35 
+Front left door lock state 
+feedback signal 
+2 
+BK 
+1151 
+0.35 
+Ground 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+- 
+- 
+- 
+Reserve 
+S13RB Hidden Door Handle Micro-Switch - The Right Rear Door"
+S13RB Hidden Door Handle Micro-Switch - The Right Rear Door,PP0427401,304,"S13RB Hidden Door Handle Micro-Switch - The Right Rear Door 
+ 
+ 
+Connector Component Information 
+PP0427401 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN 
+1916 
+0.35 
+Rear right  door lock state 
+feedback signal 
+2 
+BK 
+1650 
+0.35 
+Ground 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+- 
+- 
+- 
+Reserve"
+S46B Lift Door Release Switch,1-1670916-1,305,"S46B Lift Door Release Switch 
+ 
+ 
+Connector Component Information 
+1-1670916-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+4350 
+0.35 
+Ground 
+2 
+YE/BK 
+489 
+0.35 
+Liftgate unlocking switch 
+signal 
+S78 Steering Signal / Multifunctional Switch"
+S78 Steering Signal / Multifunctional Switch,PP1526101,305,"S78 Steering Signal / Multifunctional Switch 
+ 
+ 
+Connector Component Information 
+PP1526101 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE 
+1646 
+0.35 
+High and low beam 
+switching 
+2 
+YE/RD 
+528 
+0.35 
+Overtaking lamp switch 
+3 
+BK/WH 
+925 
+0.35 
+Left turn switch 
+4 
+RD/YE 
+522 
+0.35 
+Right turn switch 
+5 
+WH/GN 
+930 
+0.35 
+Front wiper and washer 
+signal 
+6 
+RD/YE 
+927 
+0.5 
+Front wiper speed 
+adjustment switch signal 
+7 
+- 
+- 
+- 
+Reserve 
+8 
+BK 
+2250 
+0.35 
+Ground 
+9 
+BK/YE 
+996 
+0.35 
+IBC analog ground 
+10–16 
+- 
+- 
+- 
+Reserve"
+S79D Window Switch-Driver Side,MG651110,306,"S79D Window Switch-Driver Side 
+ 
+ 
+Connector Component Information 
+MG651110 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/WH 
+1330 
+0.5 
+Power Window Switch 
+Power Supply 
+2 
+WH/RD 
+573 
+0.35 
+Left front window down 
+signal 
+3 
+BK 
+850 
+2.0 
+Ground 
+4 
+RD 
+609 
+2.0 
+Power supply 
+5–6 
+- 
+- 
+- 
+Reserve 
+7 
+GN 
+1327 
+0.5 
+LIN 
+8 
+- 
+- 
+- 
+Reserve 
+9 
+GN/RD 
+132 
+0.35 
+Backlight power supply 
+10 
+- 
+- 
+- 
+Reserve 
+S79D Window Switch-Driver Side (continued)"
+S79D Window Switch-Driver Side (continued),MG651110,306,"S79D Window Switch-Driver Side (continued) 
+ 
+ 
+Connector Component Information 
+MG651110 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+11 
+BN 
+505 
+0.35 
+Window lock indicator 
+12 
+- 
+- 
+- 
+Reserve 
+13 
+RD/BU 
+508 
+0.35 
+Three-door window 
+locking 
+14 
+YE/BK 
+507 
+0.35 
+Three-door window 
+unlocking"
+S79LR Window Switch-Left Rear(Non-Anti-pinch Function),PP0404201,307,"S79LR Window Switch-Left Rear(Non-Anti-pinch Function) 
+ 
+ 
+Connector Component Information 
+PP0404201 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE/GN 
+1327 
+0.5 
+Window regulator data 
+LIN bus 
+2 
+BK 
+1150 
+0.5 
+Ground 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+RD 
+609 
+2.0 
+Window switch power 
+supply 
+5 
+WH 
+638 
+2.0 
+Window down 
+6 
+VT 
+637 
+2.0 
+Window up 
+7 
+- 
+- 
+- 
+Reserve 
+8 
+BK 
+1150 
+2.0 
+Ground 
+S79LR Window Switch-Left Rear (With Anti-pinch Function)"
+S79LR Window Switch-Left Rear (With Anti-pinch Function),PP0404201,307,"S79LR Window Switch-Left Rear (With Anti-pinch Function) 
+ 
+ 
+Connector Component Information 
+PP0404201 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter  
+(mm²) 
+Function Signal 
+1–3 
+- 
+- 
+- 
+Reserve 
+4 
+GN 
+132 
+0.5 
+Backlight power supply 
+5 
+WH 
+766 
+0.5 
+Window down 
+6 
+VT 
+765 
+0.5 
+Window up 
+7 
+OG 
+764 
+0.5 
+One-touch lifting signal 
+feedback 
+8 
+BK 
+1150 
+0.5 
+Ground"
+S79P Window Switch-Passenger Side (With Anti-pinch Function),PP0404201,308,"S79P Window Switch-Passenger Side (With Anti-pinch Function) 
+ 
+ 
+Connector Component Information 
+PP0404201 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+GN/RD 
+132 
+0.5 
+Backlight power supply 
+5 
+WH 
+763 
+0.5 
+Front right window 
+lowering signal 
+6 
+VT 
+762 
+0.5 
+Front right window lifting 
+signal 
+7 
+OG 
+761 
+0.5 
+Automatic window 
+regulator signal 
+8 
+BK 
+1150 
+2 
+Ground 
+S79P Window Switch-Passenger Side(Non-Anti-pinch Function)"
+S79P Window Switch-Passenger Side(Non-Anti-pinch Function),PP0404201,308,"S79P Window Switch-Passenger Side(Non-Anti-pinch Function) 
+ 
+ 
+Connector Component Information 
+PP0404201 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE/GN 
+1327 
+- 
+LIN 
+2 
+BK 
+1150 
+- 
+Ground 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+RD 
+609 
+0.5 
+Power supply 
+5 
+WH 
+636 
+0.5 
+Window down 
+6 
+VT 
+635 
+0.5 
+Window up 
+7 
+- 
+- 
+- 
+Reserve 
+8 
+BK 
+1150 
+2 
+Ground"
+S79RR Window Switch-Right Rear(Non-Anti-pinch Function),PP0404201,309,"S79RR Window Switch-Right Rear(Non-Anti-pinch Function) 
+ 
+ 
+Connector Component Information 
+PP0404201 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE/GN 
+1327 
+0.5 
+LIN 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+BK 
+1650 
+0.5 
+Ground 
+4 
+RD 
+609 
+2.0 
+Window Switch Power 
+5 
+WH 
+640 
+2.0 
+Window down 
+6 
+VT 
+639 
+2.0 
+Window up 
+7 
+- 
+- 
+- 
+Reserve 
+8 
+BK 
+1650 
+2.0 
+Ground 
+S79RR Window Switch-Right Rear (With Anti-pinch Function)"
+S79RR Window Switch-Right Rear (With Anti-pinch Function),PP0404201,309,"S79RR Window Switch-Right Rear (With Anti-pinch Function) 
+ 
+ 
+Connector Component Information 
+PP0404201 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1–3 
+- 
+- 
+- 
+Reserve 
+4 
+GN 
+132 
+0.5 
+Backlight power supply 
+5 
+WH 
+769 
+0.5 
+Window down 
+6 
+VT 
+760 
+0.5 
+Window up 
+7 
+OG 
+767 
+0.5 
+One-touch lifting signal 
+feedback 
+8 
+BK 
+1650 
+0.5 
+Ground"
+S91 Electronic Hand Brake EPB Switch,1-1534170-1/1534125-1,310,"S91 Electronic Hand Brake EPB Switch 
+ 
+ 
+Connector Component Information 
+1-1534170-1/1534125-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+VT/YE 
+3508 
+0.35 
+EPB release signal output 
+2 
+BU/RD 
+3505 
+0.35 
+EPB pull-up signal input 
+3 
+WH/BU 
+3506 
+0.35 
+EPB release signal input 
+4 
+YE/BK 
+3507 
+0.35 
+EPB pull-up signal output 
+5 
+GY/BU 
+3509 
+0.35 
+EPB backlight control 
+signal 
+6 
+GN/RD 
+132 
+0.35 
+Backlight power supply 
+7 
+RD/BU 
+678 
+0.5 
+B+ power 
+8 
+- 
+- 
+- 
+Reserve 
+9 
+BK 
+2250 
+0.5 
+Ground 
+10 
+- 
+- 
+- 
+Reserve 
+T10EB Keyless Entry Antenna-Auxiliary Console"
+T10EB Keyless Entry Antenna-Auxiliary Console,1-967644-1,310,"T10EB Keyless Entry Antenna-Auxiliary Console 
+ 
+ 
+Connector Component Information 
+1-967644-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BN 
+4878 
+0.5 
+Interior console low-
+frequency antenna ground 
+2 
+OG 
+4877 
+0.5 
+Interior console low-
+frequency antenna signal"
+T10EC Keyless Entry Antenna-Middle Row Floor,1-967644-1,311,"T10EC Keyless Entry Antenna-Middle Row Floor 
+ 
+ 
+Connector Component Information 
+1-967644-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE 
+4880 
+0.5 
+Console rear antenna 
+ground 
+2 
+RD/WH 
+4879 
+0.5 
+Console rear antenna 
+signal 
+T10ED Tailgate External Antenna"
+T10ED Tailgate External Antenna,1-967644-1,311,"T10ED Tailgate External Antenna 
+ 
+ 
+Connector Component Information 
+1-967644-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/WH 
+1827 
+0.5 
+Liftgate exterior antenna 
+ground 
+2 
+RD/WH 
+1912 
+0.5 
+Liftgate exterior antenna 
+signal"
+T10EE Tailgate Internal Antenna,1-967644-1,312,"T10EE Tailgate Internal Antenna 
+ 
+ 
+Connector Component Information 
+1-967644-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BN 
+1911 
+0.5 
+Liftgate interior antenna 
+ground 
+2 
+OG 
+1824 
+0.5 
+Liftgate interior antenna 
+signal 
+T10M Keyless Entry Antenna-Driver Door Handle"
+T10M Keyless Entry Antenna-Driver Door Handle,1-967644-1,312,"T10M Keyless Entry Antenna-Driver Door Handle 
+ 
+ 
+Connector Component Information 
+1-967644-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE 
+4874 
+0.5 
+Front right door handle 
+antenna signal 
+2 
+GN/OG 
+4873 
+0.5 
+Front right door low-
+frequency antenna cathode"
+T10N Keyless Entry Antenna-Passenger Door Handle,1-967644-1,313,"T10N Keyless Entry Antenna-Passenger Door Handle 
+ 
+ 
+Connector Component Information 
+1-967644-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH/YE 
+4872 
+0.5 
+Front left door low-
+frequency antenna signal 
+2 
+RD  
+4871 
+0.5 
+Front left door low-
+frequency antenna cathode 
+T18W2 Charging And Power Distribution Module Assembly"
+T18W2 Charging And Power Distribution Module Assembly,64319-1211,313,"T18W2 Charging And Power Distribution Module Assembly 
+ 
+ 
+Connector Component Information 
+64319-1211 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE/BU 
+1461 
+0.5 
+ECAN-H 
+2 
+WH/BU 
+1460 
+0.5 
+ECAN-L 
+3 
+RD/VT 
+63 
+0.5 
+HV interlocking signal+ 
+4 
+OG 
+207 
+0.5 
+HV interlocking signal- 
+5 
+WH/BU 
+1235 
+0.5 
+Electronic lock feedback 
+line - 
+6 
+BU/OG 
+1236 
+0.5 
+Electronic lock feedback 
+line + 
+7 
+BK 
+8750 
+0.5 
+Ground 
+8 
+WH/RD 
+1237 
+0.5 
+Electronic lock power 
+supply - 
+9 
+YE/GN 
+1271 
+0.5 
+Charging connection 
+confirmation signal 
+10 
+GN 
+1240 
+0.5 
+Charging control 
+confirmation signal"
+T18W2 Charging And Power Distribution Module Assembly (continued),64319-1211,314,"T18W2 Charging And Power Distribution Module Assembly (continued) 
+ 
+ 
+Connector Component Information 
+64319-1211 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+11–15 
+- 
+- 
+- 
+Reserve 
+16 
+YE/BU 
+1238 
+0.5 
+Electronic lock power 
+supply + 
+17 
+- 
+- 
+- 
+Reserve 
+18 
+VT/GN 
+1231 
+0.5 
+Thermistor 1-1 
+19 
+BU/RD 
+490 
+0.5 
+IGN power 
+20 
+GN/BU 
+1232 
+0.5 
+Thermistor 1-2 
+21 
+VT 
+1233 
+0.5 
+Thermistor 2-1 
+22 
+RD/GN 
+1241 
+0.5 
+Thermistor 2-2 
+23–31 
+- 
+- 
+- 
+Reserve 
+32 
+WH/RD 
+7034 
+0.5 
+B+ power 
+T18W8 Charging Communication Control Module"
+T18W8 Charging Communication Control Module,33472-2006,314,"T18W8 Charging Communication Control Module 
+ 
+ 
+Connector Component Information 
+33472-2006 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN 
+1240 
+0.5 
+Charge Control 
+Confirmation signal 
+2-3 
+- 
+- 
+- 
+Reserve 
+4 
+RD 
+1135 
+0.5 
+Auxiliary Power +  
+4-7 
+- 
+- 
+- 
+Reserve 
+8 
+GN/RD 
+2326 
+0.5 
+CAN0-L (charging 
+communication line) 
+9 
+WH/BU 
+1460 
+0.5 
+ECAN-L 
+10 
+GN/RD 
+383 
+0.5 
+IGNPower 
+11 
+BK 
+9950 
+0.5 
+Ground 
+12-15 
+- 
+- 
+- 
+Reserve"
+T18W8 Charging Communication Control Module (continued),33472-2006,315,"T18W8 Charging Communication Control Module (continued) 
+ 
+ 
+Connector Component Information 
+33472-2006 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+16 
+BN 
+1345 
+0.5 
+BMS Connection 
+confirmation 
+17 
+- 
+- 
+- 
+Reserve 
+18 
+PK 
+2325 
+0.5 
+CAN0-H (charging 
+communication line) 
+19 
+YE/BU 
+1461 
+0.5 
+ECAN-H 
+20 
+BK 
+9950 
+0.5 
+Ground 
+T22 Wireless Charger Module For Mobile Devices"
+T22 Wireless Charger Module For Mobile Devices,1318774-1,315,"T22 Wireless Charger Module For Mobile Devices 
+ 
+ 
+Connector Component Information 
+1318774-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1-5 
+- 
+- 
+- 
+Reserve 
+6 
+BK 
+1450 
+0.5 
+Ground 
+7 
+WH 
+1362 
+0.35 
+ICAN-L 
+8 
+YE 
+1363 
+0.35 
+ICAN-H 
+9 
+- 
+- 
+- 
+Reserve 
+10 
+GN 
+1120 
+0.5 
+Wireless charging PEPS 
+signal, valid at low 
+potential 
+11 
+YE 
+492 
+0.5 
+IGN power 
+12 
+GN/RD 
+383 
+0.5 
+B+ power"
+WL001 Door Handle Fold In & Out Motor-Left Front Door,1-967640-1,316,"WL001 Door Handle Fold In & Out Motor-Left Front Door 
+ 
+ 
+ 
+Connector Component Information 
+1-967640-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+1912 
+0.5 
+Door handle unfolding 
+power supply 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+GN 
+1911 
+0.5 
+Door handle folding 
+power supply 
+4 
+- 
+- 
+- 
+Reserve 
+WL001B Door Handle Fold In & Out Motor-Left Rear Door"
+WL001B Door Handle Fold In & Out Motor-Left Rear Door,1-967640-1,316,"WL001B Door Handle Fold In & Out Motor-Left Rear Door 
+ 
+ 
+ 
+Connector Component Information 
+1-967640-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+1912 
+0.5 
+Door handle unfolding 
+power supply 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+GN 
+1911 
+0.5 
+Door handle folding 
+power supply 
+4 
+- 
+- 
+- 
+Reserve"
+WL002 Door Handle Fold In & Out Motor-Right Front Door,1-967640-1,317,"WL002 Door Handle Fold In & Out Motor-Right Front Door 
+ 
+ 
+ 
+Connector Component Information 
+1-967640-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU/YE 
+1912 
+0.5 
+Door handle unfolding 
+power supply 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+RD/WH 
+1911 
+0.5 
+Door handle folding 
+power supply 
+4 
+- 
+- 
+- 
+Reserve 
+WL002B Door Handle Fold In & Out Motor-Right Rear Door"
+WL002B Door Handle Fold In & Out Motor-Right Rear Door,1-967640-1,317,"WL002B Door Handle Fold In & Out Motor-Right Rear Door 
+ 
+ 
+ 
+Connector Component Information 
+1-967640-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+1912 
+0.5 
+Door handle unfolding 
+power supply 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+GN 
+1911 
+0.5 
+Door handle folding 
+power supply 
+4 
+- 
+- 
+- 
+Reserve"
+WL005 Electronic-Hydraulic Power Control Module EBS (LV2),9-2209520-9/1-2209521-1,318,"WL005 Electronic-Hydraulic Power Control Module EBS (LV2) 
+ 
+ 
+Connector Component Information 
+9-2209520-9/1-2209521-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+38 
+4.0 
+Ground 
+2 
+BN 
+148 
+2.5 
+Electronic parking right 
+brake motor signal1 
+3 
+YE 
+147 
+2.5 
+Electronic parking right 
+brake motor signal2 
+4 
+WH/BU 
+1460 
+0.35 
+CAN-L 
+5 
+YE/BU 
+1461 
+0.35 
+CAN-H 
+6 
+- 
+- 
+- 
+Reserve 
+7 
+PK 
+1370 
+0.35 
+CCAN-H 
+8 
+BK/BU 
+1371 
+0.35 
+CCAN-L 
+WL005 Electronic-Hydraulic Power Control Module EBS (LV2) (continued)"
+WL005 Electronic-Hydraulic Power Control Module EBS (LV2) (continued),9-2209520-9/1-2209521-1,318,"WL005 Electronic-Hydraulic Power Control Module EBS (LV2) (continued) 
+ 
+ 
+Connector Component Information 
+9-2209520-9/1-2209521-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+9 
+- 
+- 
+- 
+Reserve 
+10 
+GY 
+481 
+0.5 
+IGN Power 
+11-13 
+- 
+- 
+- 
+Reserve 
+14 
+RD/BU 
+4 
+4.0 
+B+ Power supply 
+15-29 
+- 
+- 
+- 
+Reserve 
+30 
+BK 
+39 
+4 
+Ground 
+31-45 
+- 
+- 
+- 
+Reserve 
+46 
+RD/WH 
+5 
+4 
+Power"
+WL008 Intelligent Driving Controller CECU,FKH20076,319,"WL008 Intelligent Driving Controller CECU 
+ 
+ 
+Connector Component Information 
+FKH20076 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+1332 
+- 
+Right Camera + 
+2 
+- 
+1333 
+- 
+Right Camera- 
+3 
+- 
+1132 
+- 
+Front-view camera + 
+4 
+- 
+1133 
+- 
+Front view camera- 
+5 
+- 
+372 
+- 
+Rear view camera + 
+6 
+- 
+370 
+- 
+Rear view camera- 
+7 
+ 
+9012 
+- 
+Left Camera + 
+8 
+- 
+9013 
+- 
+Left Camera- 
+WL02 Star Top Reserved Interface"
+WL02 Star Top Reserved Interface,PP0458203,319,"WL02 Star Top Reserved Interface 
+ 
+ 
+Connector Component Information 
+PP0458203 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/GN 
+68 
+0.5 
+B+ Power supply 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+GN/RD 
+132 
+0.35 
+Power 
+4-5 
+- 
+- 
+- 
+Reserve 
+6 
+BK 
+1450 
+0.35 
+Ground"
+WL023 Battery Water Pump,1488991-2,320,"WL023 Battery Water Pump 
+ 
+ 
+Connector Component Information 
+1488991-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU/WH 
+6348 
+0.75 
+Power supply 
+2 
+GY/BN 
+1077 
+0.5 
+Battery coolant pump 
+signal 
+3 
+BK 
+1033 
+0.75 
+Ground 
+WL024 Battery Water Outlet Temperature Sensor"
+WL024 Battery Water Outlet Temperature Sensor,1-2203769-1,320,"WL024 Battery Water Outlet Temperature Sensor 
+ 
+ 
+Connector Component Information 
+1-2203769-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE/WH 
+1507 
+0.5 
+Battery coolant 
+temperature sensor 
+2 
+GN/RD 
+1433 
+0.5 
+Battery water outlet 
+temperature sensor"
+WL025 The Refrigerant High Pressure Pressure Acquisition Sensor,13532244,321,"WL025 The Refrigerant High Pressure Pressure Acquisition Sensor 
+ 
+ 
+Connector Component Information 
+13532244 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+65 
+0.5 
+5V power 
+2 
+BK 
+5955 
+0.5 
+Ground 
+ 
+VT/YE 
+36 
+0.5 
+Refrigerant high pressure 
+acquisition signal 
+WL026 Battery Refrigerant Pressure & Temperature Acquisition Sensor"
+WL026 Battery Refrigerant Pressure & Temperature Acquisition Sensor,1-967640-1,321,"WL026 Battery Refrigerant Pressure & Temperature Acquisition Sensor 
+ 
+Connector Component Information 
+1-967640-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+5955 
+0.5 
+Ground 
+2 
+YE/WH 
+701 
+0.5 
+Battery refrigerant low 
+pressure acquisition signal 
+3 
+YE/GN 
+68 
+0.5 
+Power supply 
+4 
+GN/RD 
+65 
+0.5 
+5V power"
+WL028 Battery Electronic Expansion Valve,1-1718645-1,322,"WL028 Battery Electronic Expansion Valve 
+ 
+ 
+Connector Component Information 
+1-1718645-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+263 
+0.5 
+EXV excitation drive A- 
+2 
+GN 
+64 
+0.5 
+EXV excitation drive B- 
+3 
+RD 
+60 
+0.5 
+EXV excitation drive A 
+4 
+YE 
+61 
+0.5 
+EXV excitation drive B 
+WL029 Crecrew Battery Cooling Solenoid"
+WL029 Crecrew Battery Cooling Solenoid,1-967644-1,322,"WL029 Crecrew Battery Cooling Solenoid 
+ 
+ 
+Connector Component Information 
+1-967644-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN 
+180 
+0.5 
+Passenger compartment 
+cooling solenoid valve 
+2 
+YE 
+706 
+0.5 
+Power supply"
+WL030 Emergency Power Switch,1-1534121-3,323,"WL030 Emergency Power Switch 
+ 
+ 
+ 
+Connector Component Information 
+1-1534121-3 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+VT/RD 
+895 
+0.5 
+Power supply 
+2 
+GN/RD 
+132 
+0.5 
+Backlighting lamp power 
+supply 
+3 
+BK 
+2250 
+0.35 
+Power supply GND 
+4 
+BK 
+2250 
+0.35 
+Backlight ground 
+5-6 
+- 
+- 
+- 
+Reserve 
+X80 Auxiliary Power Supply Outlet"
+X80 Auxiliary Power Supply Outlet,PP0350201,323,"X80 Auxiliary Power Supply Outlet 
+ 
+ 
+Connector Component Information 
+PP0350201 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+1450 
+1.0 
+Ground 
+2 
+RD/WH 
+245 
+1.0 
+IGN Power"
+X84 Vehicle Diagnostic Interface,PP0440501,324,"X84 Vehicle Diagnostic Interface 
+ 
+ 
+Connector Component Information 
+PP0440501 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1-2 
+- 
+- 
+- 
+Reserve 
+3 
+GN/RD 
+5198 
+0.5 
+CAN-H 
+4 
+BK 
+2250 
+0.5 
+Ground 
+5 
+BK 
+2250 
+0.5 
+Ground 
+6 
+WH/GN 
+1376 
+0.5 
+CAN-H 
+7-10 
+- 
+- 
+- 
+Reserve 
+11 
+GN/RD 
+5197 
+0.5 
+CAN-L 
+14 
+YE/GN 
+1375 
+0.5 
+CAN-L 
+X84 Vehicle Diagnostic Interface (continued)"
+X84 Vehicle Diagnostic Interface (continued),PP0440501,324,"X84 Vehicle Diagnostic Interface (continued) 
+ 
+ 
+Connector Component Information 
+PP0440501 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter  
+(mm²) 
+Function Signal 
+15 
+- 
+- 
+- 
+Reserve 
+16 
+RD 
+384 
+0.5 
+B+ Power"
+X84 Vehicle Diagnostic Interface-Calibration,PP0440501,325,"X84 Vehicle Diagnostic Interface-Calibration 
+ 
+ 
+Connector Component Information 
+PP0440501 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/WH 
+705 
+0.5 
+VCU/MCU CAN_H 
+2 
+WH/VT 
+1367 
+0.5 
+BCAN 
+3 
+GN/RD 
+5198 
+0.5 
+CAN-H(Non UV4） 
+4 
+BK 
+9950 
+0.5 
+Ground 
+5 
+BK  
+9950 
+0.5 
+Ground 
+6 
+YE  
+1363 
+0.5 
+ICAN-H 
+7 
+BK/BU 
+2371 
+0.5 
+CCAN 
+8 
+- 
+- 
+- 
+Reserve 
+X84 Vehicle Diagnostic Interface-Calibration (continued)"
+X84 Vehicle Diagnostic Interface-Calibration (continued),PP0440501,325,"X84 Vehicle Diagnostic Interface-Calibration (continued) 
+ 
+ 
+Connector Component Information 
+PP0440501 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+9 
+GN 
+707 
+0.5 
+VCU/MCU CAN_L 
+10 
+YE/VT 
+1366 
+0.5 
+BCAN 
+11 
+BU/YE 
+5197 
+0.5 
+TCAN 
+12 
+YE/BU 
+1461 
+0.5 
+ECAN-H 
+13 
+WH/BU 
+1460 
+0.5 
+ECAN-L 
+14 
+WH 
+1362 
+0.5 
+ICAN 
+15 
+PK 
+2370 
+0.5 
+CCAN 
+16 
+RD 
+384 
+0.5 
+B+ Power supply"
+X85 Hour Clock Spring,6098-4339,326,"X85 Hour Clock Spring 
+ 
+ 
+Connector Component Information 
+6098-4339 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK/YE 
+996 
+0.35 
+Steering wheel button 
+logic switch ground 
+2 
+WH/RD 
+95 
+0.35 
+Steering wheel output 
+control signal 
+3-4 
+- 
+- 
+- 
+Reserve 
+5 
+WH 
+412 
+0.35 
+Volume - 
+6 
+BK/WH 
+411 
+0.35 
+Volume + 
+7–8 
+- 
+- 
+- 
+Reserve 
+9 
+BU/YE 
+627 
+0.5 
+Driver airbag+ 
+10 
+PK 
+629 
+0.5 
+Driver airbag- 
+X85 Hour Clock Spring (continued)"
+X85 Hour Clock Spring (continued),6098-4339,326,"X85 Hour Clock Spring (continued) 
+ 
+ 
+Connector Component Information 
+6098-4339 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+11 
+BK 
+2250 
+0.35 
+Horn ground 
+12 
+VT/WH 
+341 
+0.35 
+Horn positive pole 
+13–14 
+- 
+- 
+- 
+Reserve 
+15 
+BK 
+2250 
+0.35 
+Ground 
+16 
+GN/RD 
+132 
+0.35 
+Backlight power supply"
+X90 ABS / ESC Diagnostic Interface,DJ7042B-2.3-11,327,"X90 ABS / ESC Diagnostic Interface 
+ 
+ 
+Connector Component Information 
+DJ7042B-2.3-11 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK/BU 
+1371 
+0.5 
+CAN_H 
+2 
+OG 
+480 
+0.5 
+IGN Power 
+3 
+BK  
+1050 
+0.5 
+Ground 
+4 
+PK  
+1370 
+0.5 
+CAN_L 
+X92WL1 Center Console: USB"
+X92WL1 Center Console: USB,1743164-2,327,"X92WL1 Center Console: USB 
+ 
+ 
+Connector Component Information 
+1743164-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/VT 
+3752 
+0.5 
+IGN Power 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+BK 
+1450 
+0.5 
+Ground"
+X92WL3 USB Socket-Rear Of The Auxiliary Console,1743164-2,328,"X92WL3 USB Socket-Rear Of The Auxiliary Console 
+ 
+ 
+Connector Component Information 
+1743164-2 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/VT 
+3752 
+0.5 
+IGN Power 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+BK 
+1450 
+0.5 
+Ground 
+X92WL4 USB Socket-Data Transfer"
+X92WL4 USB Socket-Data Transfer,2310049-1,328,"X92WL4 USB Socket-Data Transfer 
+ 
+ 
+Connector Component Information 
+2310049-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH 
+342 
+0.5 
+DATA- 
+2 
+BN 
+343 
+0.5 
+DATA+ 
+3 
+BU 
+345 
+0.5 
+Power supply 
+4 
+BK 
+346 
+0.5 
+Ground"
+X92WL6 USB Socket-Combined Instrument Upgrade,2294273-1,329,"X92WL6 USB Socket-Combined Instrument Upgrade 
+ 
+Connector Component Information 
+2294273-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD 
+75 
+0.35 
+Power 
+2 
+BU 
+76 
+0.35 
+Ground 
+3 
+GN 
+68 
+0.35 
+USB communication 
+signal - 
+4 
+WH 
+71 
+0.35 
+USB communication 
+signal + 
+X98 Hybrid / Electric Vehicle (EV) Battery Charger Socket"
+X98 Hybrid / Electric Vehicle (EV) Battery Charger Socket,6188-5911/6185-5493,329,"X98 Hybrid / Electric Vehicle (EV) Battery Charger Socket 
+ 
+Connector Component Information 
+6188-5911/6185-5493 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN 
+1240 
+0.5 
+Charging control 
+confirmation 
+2 
+YE/GN 
+1271 
+0.5 
+Charging connection 
+confirmation 
+3 
+YE/BU 
+1238 
+0.5 
+Electronic lock power 
+supply + 
+4 
+WH/RD 
+1237 
+0.5 
+Electronic lock power 
+supply - 
+5 
+BU/OG 
+1236 
+0.5 
+Electronic lock feedback 
+line + 
+6 
+WH/BU 
+1235 
+0.5 
+Electronic lock feedback 
+line - 
+7 
+YE 
+1341 
+0.5 
+Thermistor 1-1 
+8 
+WH 
+1342 
+0.5 
+Thermistor 1-2"
+X98 Hybrid / Electric Vehicle (EV) Battery Charger Socket (continued),6188-5911/6185-5493,330,"X98 Hybrid / Electric Vehicle (EV) Battery Charger Socket (continued) 
+ 
+Connector Component Information 
+6188-5911/6185-5493 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+9 
+BU/YE 
+1343 
+0.5 
+Thermistor 2-1 
+10 
+OG 
+1344 
+0.5 
+Thermistor 2-2 
+11 
+VT/GN 
+1231 
+0.5 
+Thermistor 1-1 
+12 
+GN/BU 
+1232 
+0.5 
+Thermistor 1-2 
+13 
+VT 
+1233 
+0.5 
+Thermistor 2-1 
+14 
+RD/GN 
+1241 
+0.5 
+Thermistor 2-2 
+15-18 
+- 
+- 
+- 
+Reserve 
+ 
+ 
+5.0V
+2.9V
+2.9V"
+X101 Front Harness To Front Bumper Harness,6189-7599/6185-5274,331,"X101 Front Harness To Front Bumper Harness 
+Connector Component Information 
+6189-7599/6185-5274 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+2125 
+0.5 
+Ambient temperature 
+sensor signal 
+2 
+BK 
+8750 
+0.5 
+Ambient temperature 
+sensor ground 
+3 
+GN/RD 
+6834 
+0.5 
+Front marker lamp Power 
+4 
+BK 
+8750 
+0.5 
+Ground 
+ 
+ 
+X102 Front Harness To Front Bumper Harness (BN)(Non-LV0)"
+X102 Front Harness To Front Bumper Harness (BN)(Non-LV0),2402264-1,331,"X102 Front Harness To Front Bumper Harness (BN)(Non-LV0) 
+ 
+ 
+ 
+Connector Component Information 
+2402264-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+1132 
+- 
+Video cable 
+2 
+BARE 
+1133 
+- 
+Shield wire"
+X103 Front Harness To Front Harness,6188-5911,332,"X103 Front Harness To Front Harness 
+ 
+ 
+Connector Component Information 
+6188-5911 
+6185-5493 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GY/BN 
+215 
+0.5 
+Drive motor coolant pump 
+control signal 
+2 
+VT 
+700 
+0.5 
+Motor water outlet 
+temperature sensor ground 
+3 
+GN/BU 
+1428 
+0.5 
+Radiator inlet temperature 
+sensor power supply 
+4 
+BU/RD 
+490 
+0.5 
+IGN power supply 
+5 
+BK 
+1033 
+0.75 
+Drive motor coolant pump 
+ground 
+6 
+YE/BU 
+1461 
+0.5 
+ECAN-H 
+7 
+WH/BU 
+1460 
+0.5 
+ECAN-L 
+8 
+YE 
+1363 
+0.5 
+CAN-H 
+9 
+WH 
+1362 
+0.5 
+CAN-L 
+X103 Front Harness To Front Harness (continued)"
+X103 Front Harness To Front Harness (continued),6188-5911,332,"X103 Front Harness To Front Harness (continued) 
+ 
+ 
+Connector Component Information 
+6188-5911 
+6185-5493 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+10 
+BU/WH 
+6348 
+0.75 
+Drive motor coolant pump 
+power supply 
+11 
+WH/RD 
+7034 
+0.5 
+B+ power supply 
+12 
+BK 
+8750 
+0.75 
+Ground 
+13 
+WH/RD 
+41 
+0.5 
+Grounding signal 
+14 
+BK 
+8750 
+0.5 
+Ground 
+15 
+YE/BU 
+6378 
+0.5 
+HV interlocking signal 
+input 
+16 
+GN 
+707 
+0.5 
+CAN-H 
+17 
+RD/WH 
+705 
+0.5 
+CAN-L 
+18 
+RD/VT 
+63 
+0.5 
+HV interlocking signal 
+output"
+X203 Front Harness To Instrument Harness Left,2005281-3,333,"X203 Front Harness To Instrument Harness Left 
+ 
+Connector Component Information 
+2005281-3 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+OG 
+207 
+0.5 
+High voltage interlock - 
+2 
+VT/BK 
+220 
+0.35 
+Low-speed wiper control 
+signal 
+3 
+RD 
+225 
+0.35 
+High-speed wiper control 
+signal 
+4 
+RD/WH 
+576 
+0.5 
+Wiper reset signal 
+5 
+YE/BU 
+552 
+0.5 
+Washer control signal + 
+6 
+PK 
+867 
+0.35 
+Low brake fluid level 
+signal 
+7 
+GN 
+592 
+0.5 
+Headlamp adjustment 
+motor power supply 
+8 
+- 
+- 
+- 
+Reserve 
+9 
+YE 
+545 
+0.5 
+Signal of turn signal lamp 
+10 
+GN/BK 
+1323 
+0.5 
+Position lamp signal 
+X203 Front Harness To Instrument Harness Left (continued)"
+X203 Front Harness To Instrument Harness Left (continued),2005281-3,333,"X203 Front Harness To Instrument Harness Left (continued) 
+ 
+Connector Component Information 
+2005281-3 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+11 
+GN 
+2112 
+0.5 
+Front left daytime running 
+lamp 
+12 
+- 
+- 
+- 
+Reserve 
+13 
+BU 
+1829 
+0.5 
+Right corner lamp 
+enabling 
+14 
+BK/BU 
+1371 
+0.5 
+CAN-H 
+15 
+PK 
+1370 
+0.5 
+CAN-L 
+16 
+- 
+- 
+- 
+Reserve 
+17 
+WH 
+1362 
+0.5 
+CAN-L 
+18 
+YE 
+1363 
+0.5 
+CAN-H 
+19 
+RD/WH 
+1164 
+0.35 
+Accelerator pedal sensor 1 
+power supply 
+20 
+WH 
+1162 
+0.35 
+Accelerator pedal sensor 
+signal 2"
+X203 Front Harness To Instrument Harness Left (continued),2005281-3,334,"X203 Front Harness To Instrument Harness Left (continued) 
+ 
+Connector Component Information 
+2005281-3 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+21 
+- 
+- 
+- 
+Reserve 
+22 
+- 
+- 
+- 
+Reserve 
+23 
+YE/BU 
+6378 
+0.5 
+HV interlocking signal 
+input 
+24 
+RD 
+2121 
+0.5 
+Daytime running lamp 
+signal 
+25 
+YE 
+591 
+0.75 
+Right low beam power 
+supply 
+26 
+- 
+- 
+- 
+Reserve 
+27 
+GN/RD 
+713 
+0.75 
+Right high beam power 
+supply 
+28 
+YE/RD 
+711 
+0.75 
+Left high beam power 
+supply 
+29 
+BN/YE 
+712 
+0.75 
+Left low beam power 
+supply 
+X203 Front Harness To Instrument Harness Left (continued)"
+X203 Front Harness To Instrument Harness Left (continued),2005281-3,334,"X203 Front Harness To Instrument Harness Left (continued) 
+ 
+Connector Component Information 
+2005281-3 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+30 
+BU  
+549 
+0.5 
+Front right turn signal 
+lamp output 
+31 
+- 
+- 
+- 
+Reserve 
+32 
+BU/YE 
+1161 
+0.35 
+Accelerator pedal sensor 1 
+signal 
+33 
+GN/YE 
+1322 
+0.5 
+Position lamp power 
+supply 
+34 
+OG 
+189 
+2.0 
+Power supply after 
+ignition 2 relay is closed 
+35 
+BK/BU 
+1371 
+0.5 
+CAN-H 
+36 
+PK 
+1370 
+0.5 
+CAN-L 
+37 
+VT  
+6221 
+0.75 
+Output power supply of 
+main relay 
+38 
+- 
+- 
+- 
+Reserve"
+X203 Front Harness To Instrument Harness Left (continued),2005281-3,335,"X203 Front Harness To Instrument Harness Left (continued) 
+ 
+Connector Component Information 
+2005281-3 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+39 
+BN 
+1828 
+0.5 
+Right corner lamp 
+enabling signal 
+40 
+VT/WH 
+341 
+0.35 
+Horn relay control signal 
+41 
+- 
+- 
+- 
+Reserve 
+42 
+YE/BU 
+1460 
+0.5 
+ECAN-H 
+43-45 
+- 
+- 
+- 
+Reserve 
+46 
+WH/BU 
+1461 
+0.5 
+ECAN-L 
+47 
+GN 
+707 
+0.5 
+CAN-H 
+48 
+WH/RD 
+41 
+0.5 
+Compressor control 
+module power supply 
+49 
+RD 
+6352 
+0.5 
+Feedback signal of front 
+turn signal lamp 
+X203 Front Harness To Instrument Harness Left (continued)"
+X203 Front Harness To Instrument Harness Left (continued),2005281-3,335,"X203 Front Harness To Instrument Harness Left (continued) 
+ 
+Connector Component Information 
+2005281-3 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+50 
+- 
+- 
+- 
+Reserve 
+51 
+GN/BU 
+1274 
+0.35 
+Accelerator pedal sensor 2 
+power supply 
+52 
+GY 
+1281 
+0.35 
+Accelerator pedal sensor 2 
+power supply 
+53 
+WH 
+1362 
+0.5 
+ICAN-L 
+54 
+YE 
+1363 
+0.5 
+ICAN-H 
+55 
+GN 
+1272 
+0.35 
+Accelerator pedal sensor 2 
+ground 
+56 
+BU/R 
+85 
+0.5 
+Brake switch signal 
+(normally closed) 
+57-58 
+- 
+- 
+- 
+Reserve"
+X204 Front Harness To Instrument Harness (BN) (UVH),2326914-6(棕色),336,"X204 Front Harness To Instrument Harness (BN) (UVH) 
+ 
+ 
+Connector Component Information 
+2326914-6(棕色) 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+1132 
+- 
+Video cable 
+2 
+- 
+1133 
+- 
+Shield wire 
+X205 Front Harness To Instrument Harness Right"
+X205 Front Harness To Instrument Harness Right,6098-7277,336,"X205 Front Harness To Instrument Harness Right 
+Connector Component Information 
+6098-7277 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+695 
+0.5 
+Main relay control 
+terminal 
+2 
+BU/WH 
+8164 
+0.5 
+Cooling fan PWM control 
+signal 
+3 
+BU 
+6346 
+0.35 
+B+ Power 
+4 
+GN/BU 
+1428 
+0.5 
+Radiator inlet temperature 
+sensor signal 
+5 
+GN/RD 
+6834 
+0.5 
+Position lamp signal 
+6 
+YE 
+2115 
+0.5 
+Right daytime running 
+lamp power supply 
+7 
+GY/BN 
+215 
+0.5 
+Drive motor coolant pump 
+control signal 
+8 
+GN 
+64 
+0.5 
+EXV excitation drive B- 
+9 
+YE 
+61 
+0.5 
+EXV excitation drive B"
+X205 Front Harness To Instrument Harness Right (continued),6098-7277,337,"X205 Front Harness To Instrument Harness Right (continued) 
+Connector Component Information 
+6098-7277 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+10 
+- 
+- 
+- 
+Reserve 
+11 
+GN/RD 
+1433 
+0.5 
+Battery coolant 
+temperature sensor power 
+supply 
+12 
+- 
+- 
+- 
+Reserve 
+13 
+- 
+- 
+- 
+Reserve 
+14 
+GN/RD 
+2125 
+0.5 
+Ambient temperature 
+sensor signal 
+15 
+VT/YE 
+36 
+0.5 
+Refrigerant high pressure 
+acquisition signal 
+16 
+YE/WH 
+701 
+0.5 
+Battery refrigerant low 
+pressure acquisition signal 
+17 
+GN/RD 
+65 
+0.5 
+5v Power 
+18 
+GN 
+180 
+0.5 
+Passenger compartment 
+cooling solenoid valve 
+signal 
+X205 Front Harness To Instrument Harness Right (continued)"
+X205 Front Harness To Instrument Harness Right (continued),6098-7277,337,"X205 Front Harness To Instrument Harness Right (continued) 
+Connector Component Information 
+6098-7277 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+19 
+WH 
+263 
+0.5 
+EXV excitation drive A- 
+20 
+RD 
+60 
+0.5 
+EXV excitation drive A 
+21 
+BU/RD 
+490 
+0.75 
+IGN power supply 
+22 
+- 
+- 
+- 
+Reserve 
+23 
+YE/GN 
+68 
+0.5 
+Battery Refrigerant 
+Temperature Acquisition 
+24 
+GN 
+1240 
+0.5 
+Charging control 
+confirmation 
+25 
+RD 
+1135 
+0.5 
+Auxiliary Power+ 
+26 
+GY/BN 
+1077 
+0.5 
+Battery coolant pump 
+control signal 
+27 
+- 
+- 
+- 
+Reserve"
+X205 Front Harness To Instrument Harness Right (continued),6098-7277,338,"X205 Front Harness To Instrument Harness Right (continued) 
+Connector Component Information 
+6098-7277 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+28 
+PK 
+2325 
+0.5 
+CAN0-H（Charging 
+communication line） 
+29 
+GN/RD 
+2326 
+0.5 
+CAN0-L（Charging 
+communication line） 
+30 
+YE/WH 
+1507 
+0.5 
+Battery outlet water 
+temperature sensor GND 
+31 
+RD/YE 
+6973 
+0.35 
+Water Heated PTC LIN 
+32 
+BN 
+1345 
+0.5 
+BMS Connection 
+Acknowledgement 
+33 
+VT 
+700 
+0.5 
+Radiator Inlet 
+Temperature Sensor 
+Ground 
+34 
+BU/RD 
+3505 
+0.35 
+EPB pull-up signal input 
+35 
+WH/BU 
+3506 
+0.5 
+EPB release signal input 
+36 
+YE/BK 
+3507 
+0.35 
+EPB pull-up signal output 
+X205 Front Harness To Instrument Harness Right (continued)"
+X205 Front Harness To Instrument Harness Right (continued),6098-7277,338,"X205 Front Harness To Instrument Harness Right (continued) 
+Connector Component Information 
+6098-7277 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+37 
+VT/YE 
+3508 
+0.35 
+EPB release signal output 
+38 
+GY/BU 
+3509 
+0.35 
+EPB backlight control 
+signal 
+39-40 
+- 
+- 
+- 
+Reserve"
+X206 Instrument Harness To Auxiliary Console Harness,6098-7910/6098-7906,339,"X206 Instrument Harness To Auxiliary Console Harness 
+ 
+ 
+Connector Component Information 
+6098-7910/6098-7906 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD/VT 
+3752 
+0.5 
+IGN power supply 
+2 
+BK 
+1450 
+0.5 
+Ground 
+3 
+RD/WH 
+4879 
+0.5 
+Console rear antenna 
+signal 
+4 
+GN/RD 
+4880 
+0.5 
+Console rear antenna 
+ground 
+5 
+RD/WH 
+245 
+1.0 
+Anode of on-board power 
+supply 
+6 
+YE/RD 
+1326 
+0.35 
+Right binocular camera 
+cathode 
+7 
+RD/GN 
+68 
+0.35 
+Power supply 
+8 
+GN/RD 
+1120 
+0.5 
+WPC suppression output 
+9 
+YE 
+492 
+0.5 
+IGN power supply 
+10 
+GN/RD 
+383 
+0.5 
+IGN power supply 
+X206 Instrument Harness To Auxiliary Console Harness (continued)"
+X206 Instrument Harness To Auxiliary Console Harness (continued),6098-7910/6098-7906,339,"X206 Instrument Harness To Auxiliary Console Harness (continued) 
+ 
+ 
+Connector Component Information 
+6098-7910/6098-7906 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+11 
+YE  
+1363 
+0.5 
+ICAN-H 
+12 
+WH  
+1362 
+0.5 
+ICAN-L 
+13–16 
+- 
+- 
+- 
+Reserve 
+17 
+GN/BK 
+1328 
+0.35 
+Atmosphere lamp LIN 
+signal 
+18 
+- 
+- 
+- 
+Reserve 
+19 
+BK  
+1450 
+1.0 
+Ground 
+20–23 
+- 
+- 
+- 
+Reserve 
+24 
+BN/WH 
+4878 
+0.5 
+Console antenna ground 
+25 
+- 
+- 
+- 
+Reserve 
+26 
+OG  
+4877 
+0.5 
+Console antenna signal"
+X207 Instrument Harness To Diagnostic Interface Transition Harness,PP0457805,340,"X207 Instrument Harness To Diagnostic Interface Transition Harness 
+Connector Component Information 
+PP0457805 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+VT/RD 
+895 
+0.5 
+Emergency power-off 
+switch power supply 
+3 
+YE/BU 
+1461 
+ 
+0.5 
+ECAN-H 
+4 
+BK 
+2250 
+0.5 
+Ground 
+5 
+BK 
+2250 
+0.5 
+Ground 
+6 
+GN/RD 
+5198 
+0.5 
+TCAN 
+7 
+BU/YE 
+5197 
+0.5 
+TCAN 
+8-9 
+- 
+- 
+- 
+Reserve 
+10 
+GN/RD 
+132 
+0.5 
+Backlight power supply 
+11 
+WH/BU 
+1460 
+0.5 
+ECAN-L 
+X207 Instrument Harness To Diagnostic Interface Transition Harness 
+(continued)"
+(continued),PP0457805,340,"(continued) 
+Connector Component Information 
+PP0457805 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+Function Signal 
+12-13 
+- 
+- 
+- 
+Reserve 
+14 
+BK 
+2250 
+0.5 
+Ground 
+15 
+- 
+- 
+- 
+Reserve 
+16 
+RD 
+384 
+0.5 
+B+ power supply"
+X208 Air-Conditioning Panel Transition Harness,1318774-1,341,"X208 Air-Conditioning Panel Transition Harness 
+ 
+Connector Component Information 
+1318774-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+OG 
+815 
+0.5 
+IGN Power supply 
+2 
+GN/RD 
+132 
+0.35 
+Power 
+3 
+BK 
+9950 
+0.5 
+Ground 
+4 
+RD/YE 
+6974 
+0.5 
+LIN signal 
+5 
+RD/YE 
+3650 
+0.5 
+Hazard warning lamp 
+signal 
+6-12 
+- 
+- 
+- 
+Reserve 
+X209 Chassis Harness To Instrument Harness (Vehicle Machine HD 
+Camera) (Wine Red)"
+Camera) (Wine Red),2326910-4,341,"Camera) (Wine Red) 
+ 
+ 
+Connector Component Information 
+2326910-4 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+372 
+- 
+Video cable 
+2 
+BARE 
+370 
+- 
+Shield wire"
+X211 Instrument Harness To Right Chassis Harness,6098-7277,342,"X211 Instrument Harness To Right Chassis Harness 
+ 
+Connector Component Information 
+6098-7277 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+1912 
+0.75 
+Door handle unfolding 
+power supply (D7B) 
+2 
+OG 
+815 
+0.5 
+IGN power (QT8) 
+3 
+YE 
+492 
+0.5 
+IGN power 
+4 
+YE/WH 
+5255 
+0.35 
+Liftgate door stopper 
+signal 
+5 
+YE/BK 
+502 
+0.5 
+Status signal of other three 
+door locks except the front 
+left door 
+6 
+BN 
+668 
+0.35 
+Occupant seat sensing 
+sensor 
+7 
+OG 
+1824 
+0.5 
+Liftgate interior antenna + 
+8 
+BK/WH 
+1911 
+0.5 
+Liftgate interior antenna - 
+9 
+YE/BK 
+489 
+0.35 
+Liftgate unlocking switch 
+X211 Instrument Harness To Right Chassis Harness (continued)"
+X211 Instrument Harness To Right Chassis Harness (continued),6098-7277,342,"X211 Instrument Harness To Right Chassis Harness (continued) 
+ 
+Connector Component Information 
+6098-7277 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+10 
+VT/BK 
+113 
+0.75 
+Rear right door 
+loudspeaker + 
+YE 
+297 
+0.75 
+Rear right door 
+loudspeaker + 
+11 
+YE 
+114 
+0.75 
+Rear right door 
+loudspeaker - 
+YE/BU 
+295 
+0.75 
+Rear right door 
+loudspeaker - 
+12 
+GN /RD 
+1916 
+0.35 
+Rear right door handle 
+feedback signal 
+13 
+RD/BU 
+8200 
+2.5 
+Window switch power 
+supply (WLD) 
+RD 
+609 
+2 
+Window switch power 
+supply(Non WLD) 
+14 
+- 
+- 
+- 
+Reserve 
+15 
+- 
+- 
+- 
+Reserve"
+X211 Instrument Harness To Right Chassis Harness (continued),6098-7277,343,"X211 Instrument Harness To Right Chassis Harness (continued) 
+ 
+Connector Component Information 
+6098-7277 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+16 
+GN/BK 
+1328 
+0.35 
+Atmosphere lamp LIN 
+wire 
+17 
+GN 
+1913 
+0.75 
+Door handle folding 
+power supply 
+18 
+VT/RD 
+734 
+0.5 
+B+ power (QT8) 
+19 
+GN 
+670 
+0.35 
+Rear middle seat latch 
+switch 
+20 
+BU/RD 
+5496 
+0.5 
+Right turn signal lamp 
+power supply 
+21 
+WH 
+127 
+0.5 
+Driver seat belt signal 
+22 
+RD 
+5701 
+2.5 
+B+电 
+23 
+RD/GN 
+68 
+0.35 
+Power 
+24 
+OG 
+672 
+0.35 
+Rear right seat latch 
+switch 
+X211 Instrument Harness To Right Chassis Harness (continued)"
+X211 Instrument Harness To Right Chassis Harness (continued),6098-7277,343,"X211 Instrument Harness To Right Chassis Harness (continued) 
+ 
+Connector Component Information 
+6098-7277 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+25 
+WH/VT 
+1367 
+0.5 
+BCAN-H 
+26 
+YE/VT 
+1366 
+0.5 
+BCAN-L 
+27 
+BU 
+2122 
+0.5 
+Rear through lamp (UGE) 
+28 
+BU/YE 
+574 
+0.35 
+Rear right door stopper 
+switch signal 
+29 
+- 
+- 
+- 
+Reserve 
+30 
+GN/BK 
+641 
+0.5 
+Passenger side airbag+ 
+31 
+BN/WH 
+642 
+0.5 
+Passenger seat airbag - 
+32 
+- 
+- 
+- 
+Reserve 
+33 
+- 
+- 
+- 
+Reserve"
+X211 Instrument Harness To Right Chassis Harness (continued),6098-7277,344,"X211 Instrument Harness To Right Chassis Harness (continued) 
+ 
+Connector Component Information 
+6098-7277 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+34 
+BN 
+664 
+0.5 
+Right side sensor signal 
+35 
+BU/BK 
+665 
+0.5 
+Right side sensor ground 
+36 
+RD/VT 
+548 
+0.5 
+Reserve 
+37 
+WH/VT 
+2367 
+0.5 
+BCAN 
+38 
+YE/VT 
+2366 
+0.5 
+BCAN 
+39 
+BN 
+166 
+0.75 
+Rear left loudspeaker + 
+VT/BK 
+277 
+0.75 
+Rear left loudspeaker + 
+40 
+GY 
+199 
+0.75 
+Rear left loudspeaker - 
+BN/YE 
+278 
+0.75 
+Rear left loudspeaker - 
+X213 Instrument Harness To Roof Harness"
+X213 Instrument Harness To Roof Harness,6098-7360/6098-7364,344,"X213 Instrument Harness To Roof Harness 
+ 
+ 
+Connector Component Information 
+6098-7360/6098-7364 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE 
+69 
+0.5 
+Interior lamp output 
+2 
+PK 
+3370 
+0.5 
+CCAN 
+3 
+RD 
+12 
+0.5 
+Power supply 
+4 
+BK 
+1450 
+0.75 
+Ground 
+5 
+RD 
+84 
+0.5 
+Driver MIC+ 
+GN 
+84 
+0.5 
+Driver MIC+（BHM） 
+6 
+GY/YE 
+1022 
+0.35 
+Light/rain sensor power 
+supply 
+7 
+BN 
+779 
+0.35 
+Light/rain LIN line 
+8 
+BK/BU 
+3371 
+0.5 
+CCAN 
+9 
+- 
+- 
+- 
+Reserve 
+10 
+GN/RD 
+132 
+0.35 
+Backlight power supply"
+X213 Instrument Harness To Roof Harness (continued),6098-7360/6098-7364,345,"X213 Instrument Harness To Roof Harness (continued) 
+ 
+ 
+Connector Component Information 
+6098-7360/6098-7364 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+11 
+RD/VT 
+3752 
+0.5 
+Vehicle traveling data 
+recorder power supply 
+12 
+RD/GN 
+68 
+0.5 
+Energy-saving output 
+13 
+BK 
+1185 
+0.5 
+Passenger MIC- 
+WH 
+1185 
+0.5 
+Passenger MIC-（BHM) 
+14 
+BK/BU 
+1371 
+0.5 
+CCAN-H 
+15 
+- 
+- 
+- 
+Reserve 
+16 
+PK 
+1370 
+0.5 
+CCAN-L 
+17 
+- 
+- 
+- 
+Reserve 
+18 
+YE 
+492 
+0.5 
+IGN电 
+19 
+RD/WH 
+181 
+0.5 
+Driver MIC+ 
+20 
+BK 
+83 
+0.5 
+Driver MIC- 
+X214 Instrument Harness To Roof Harness (Curtain Airbag & Sunroof)"
+X214 Instrument Harness To Roof Harness (Curtain Airbag & Sunroof),6098-7346/6098-7353,345,"X214 Instrument Harness To Roof Harness (Curtain Airbag & Sunroof) 
+ 
+ 
+Connector Component Information 
+6098-7346/6098-7353 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE 
+647 
+0.5 
+Driver side curtain airbag 
++ (SL2) 
+2 
+BU 
+648 
+0.5 
+Driver side curtain airbag-
+(SL2) 
+3 
+GN 
+645 
+ 
+0.5 
+Front passenger side 
+curtain airbag + (SL2) 
+4 
+WH 
+646 
+0.5 
+Front passenger side 
+curtain airbag-(SL2) 
+5 
+BU 
+742 
+1.5 
+B+ Power supply 
+6 
+BK 
+1250 
+1.5 
+Ground 
+7-10 
+- 
+- 
+- 
+Reserve"
+X215 Chassis Harness To Instrument Harness Left,6098-7277,346,"X215 Chassis Harness To Instrument Harness Left 
+ 
+ 
+Connector Component Information 
+6098-7277 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+WH/GN 
+1666 
+0.35 
+Passenger seat sensing 
+signal 
+2 
+GN 
+568 
+0.5 
+Rear turn signal lamp 
+feedback signal (UGE) 
+3 
+YE/WH 
+5457 
+0.5 
+Left turn signal lamp 
+power supply 
+4 
+GN/BU 
+266 
+0.5 
+Driver seat belt signal 
+5 
+BU/WH 
+572 
+1.5 
+Door lock locking signal 
+6 
+GY 
+120 
+0.35 
+Power 
+7 
+RD/GN 
+1921 
+0.5 
+Rear bumper antenna 
+signal 
+8 
+GN/WH 
+1827 
+0.5 
+Liftgate exterior antenna - 
+X215 Chassis Harness To Instrument Harness Left (continued)"
+X215 Chassis Harness To Instrument Harness Left (continued),6098-7277,346,"X215 Chassis Harness To Instrument Harness Left (continued) 
+ 
+ 
+Connector Component Information 
+6098-7277 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+9 
+VT/BU 
+5399 
+0.35 
+Trunk lamp control signal 
+10 
+OG/WH 
+2244 
+0.5 
+Sensor LIN line (UD7) 
+11 
+BU 
+22 
+1.0 
+Liftgate unlocking signal 
+ 
+12 
+RD/VT 
+1801 
+3 
+B+ power 
+13 
+GN  
+1327 
+0.5 
+Window regulator data 
+LIN 
+14 
+GN 
+667 
+0.5 
+Left side collision sensor 
+signal 
+15 
+RD/BU 
+666 
+0.5 
+Left side impact sensor 
+ground 
+16 
+BK/GN 
+1915 
+0.35 
+Rear left door handle 
+feedback signal 
+17 
+VT 
+2373 
+0.5 
+Brake lamp power supply 
+18 
+GN/RD 
+132 
+0.5 
+Backlight power supply"
+X215 Chassis Harness To Instrument Harness Left (continued),6098-7277,347,"X215 Chassis Harness To Instrument Harness Left (continued) 
+ 
+ 
+Connector Component Information 
+6098-7277 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+19 
+YE 
+382 
+2.0 
+Rear defroster power 
+supply 
+20 
+BU/YE 
+570 
+1.5 
+Front right door lock 
+unlocking signal 
+21 
+GN/RD 
+6834 
+0.5 
+Rear position lamp power 
+supply 
+22 
+PK 
+511 
+0.35 
+Rear left door stopper 
+switch signal 
+23 
+YE/BK 
+643 
+0.5 
+Passenger seat airbag + 
+24 
+BN/WH 
+644 
+0.5 
+Passenger seat airbag - 
+25 
+YE/RD 
+1326 
+0.35 
+Right binocular camera 
+cathode 
+26 
+RD /BU 
+1592 
+2 
+B+ power 
+X218 Front Harness To Chassis Harness Right"
+X218 Front Harness To Chassis Harness Right,6098-7096,347,"X218 Front Harness To Chassis Harness Right 
+ 
+Connector Component Information 
+6098-7096 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1-4 
+- 
+- 
+- 
+Reserve 
+5 
+BK 
+145 
+2.5 
+EPB left brake motor 
+signal 2 
+6-11 
+- 
+- 
+- 
+Reserve 
+12 
+BN 
+148 
+2.5 
+EPB right brake motor 
+signal 1 
+13–17 
+- 
+- 
+- 
+Reserve 
+18 
+YE 
+3789 
+0.5 
+Rear left steering wheel 
+signal 
+19 
+RD 
+146 
+2.0 
+EPB left brake motor 
+signal 1 
+20 
+VT 
+3791 
+0.5 
+Rear right  steering wheel 
+signal 
+21 
+GY 
+3792 
+0.5 
+Rear right wheel speed 
+sensor power supply"
+X218 Front Harness To Chassis Harness Right (continued),6098-7096,348,"X218 Front Harness To Chassis Harness Right (continued) 
+ 
+Connector Component Information 
+6098-7096 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+22 
+- 
+- 
+- 
+Reserve 
+23 
+GN 
+3790 
+0.5 
+Rear left wheel speed 
+sensor power supply 
+24-25 
+- 
+- 
+- 
+Reserve 
+26 
+YE 
+147 
+2.5 
+EPB right brake motor 
+signal 2 
+ 
+X219 Roof Harness To Curtain Airbag Harness (ASF)"
+X219 Roof Harness To Curtain Airbag Harness (ASF),MG610396,348,"X219 Roof Harness To Curtain Airbag Harness (ASF) 
+ 
+Connector Component Information 
+MG610396 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE 
+647 
+0.5 
+Left curtain airbag power 
+supply 
+2 
+BU 
+648 
+0.5 
+Left curtain airbag Ground 
+3 
+GN 
+645 
+0.5 
+Right curtain airbag power 
+supply 
+4 
+WH 
+646 
+0.5 
+Right curtain airbag 
+Ground"
+X302 Chassis Harness To Left Brake Harness,MG641744-5,349,"X302 Chassis Harness To Left Brake Harness 
+ 
+ 
+Connector Component Information 
+MG641744-5 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+145 
+2.5 
+Right EPB actuator motor 
+control signal - 
+2 
+RD 
+146 
+2.5 
+Right EPB actuator motor 
+control signal + 
+3 
+YE 
+3789 
+0.5 
+Rear left steering wheel 
+signal 
+4 
+GN 
+3790 
+0.5 
+Rear left wheel speed 
+power supply 
+X303 Chassis Harness To Right Brake Harness"
+X303 Chassis Harness To Right Brake Harness,MG641744-5,349,"X303 Chassis Harness To Right Brake Harness 
+ 
+ 
+Connector Component Information 
+MG641744-5 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE 
+147 
+2.5 
+Right EPB actuator motor 
+control signal - 
+2 
+BN 
+148 
+2.5 
+Right EPB actuator motor 
+control signal + 
+3 
+VT 
+3791 
+0.5 
+Rear right  steering wheel 
+signal 
+4 
+GY 
+3792 
+0.5 
+Rear right wheel speed 
+power supply"
+X304 Chassis Harness To Driver Seat Harness（AS4）,98821-1061,350,"X304 Chassis Harness To Driver Seat Harness（AS4） 
+ 
+ 
+Connector Component Information 
+98821-1061 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+1150 
+2 
+Ground 
+2-5 
+- 
+- 
+- 
+Reserve 
+6 
+RD 
+5701 
+2 
+B+ Power supply 
+X304 Chassis Harness To Driver Seat Harness（A6L）"
+X304 Chassis Harness To Driver Seat Harness（A6L）,936095-1,350,"X304 Chassis Harness To Driver Seat Harness（A6L） 
+ 
+ 
+ 
+Connector Component Information 
+936095-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD 
+5701 
+2 
+B+ Power supply 
+2 
+GN 
+541 
+0.5 
+Driver cushion fan PWM  
+3 
+WH 
+542 
+0.5 
+Driver backrest fan PWM 
+4-9 
+- 
+- 
+- 
+Reserve 
+10 
+BK 
+850 
+2 
+Ground 
+11 
+OG 
+815 
+0.5 
+IGN Power 
+12-19 
+- 
+- 
+- 
+Reserve 
+20 
+BK 
+543 
+0.5 
+Driver's fan Ground"
+X305 Chassis Harness To Passenger Seat Harness（AHK）,98821-1061,351,"X305 Chassis Harness To Passenger Seat Harness（AHK） 
+ 
+ 
+Connector Component Information 
+98821-1061 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+850 
+2 
+Ground 
+2-5 
+- 
+- 
+- 
+Reserve 
+6 
+RD 
+5701 
+2 
+B+ Power supply 
+X305 Chassis Harness To Passenger Seat Harness（A6L）"
+X305 Chassis Harness To Passenger Seat Harness（A6L）,936095-1,351,"X305 Chassis Harness To Passenger Seat Harness（A6L） 
+ 
+ 
+ 
+Connector Component Information 
+936095-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+RD 
+5701 
+2 
+B+ Power supply 
+2 
+GN 
+541 
+0.5 
+Passenger cushion fan 
+PWM  
+3 
+WH 
+542 
+0.5 
+Passenger backrest fan 
+PWM 
+4 
+BK 
+543 
+0.5 
+Passenger fan Ground 
+5-9 
+- 
+- 
+- 
+Reserve 
+10 
+BK 
+850 
+2 
+Ground 
+11 
+OG 
+815 
+0.5 
+IGN 
+12 
+WH/VT 
+1367 
+0.5 
+BCAN-H 
+13 
+YE/VT 
+1366 
+0.5 
+BCAN-L 
+14-19 
+- 
+- 
+- 
+Reserve 
+20 
+BK 
+850 
+0.5 
+Ground"
+X501 Instrument Harness To Front Left Door Harness,6098-7910,352,"X501 Instrument Harness To Front Left Door Harness 
+ 
+ 
+Connector Component Information 
+6098-7910 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN 
+1913 
+0.5 
+Door handle folding 
+power supply (D7B) 
+2 
+BU 
+1912 
+0.5 
+Door handle unfolding 
+power supply (D7B) 
+3 
+- 
+- 
+- 
+Reserve 
+4 
+RD/GN 
+68 
+0.35 
+Defogging power supply 
+5 
+BK 
+1150 
+2.5 
+Ground 
+6 
+RD/BK 
+745 
+0.35 
+Front left door stopper 
+switch 
+7 
+BU/BN 
+385 
+0.5 
+Common terminal of up 
+and down, left and right 
+motor control signals 
+8 
+BU/YE 
+570 
+0.75 
+Door lock locking signal 
+9 
+BK 
+1150 
+0.5 
+Blind spot warning lamp 
+ground 
+X501 Instrument Harness To Front Left Door Harness (continued)"
+X501 Instrument Harness To Front Left Door Harness (continued),6098-7910,352,"X501 Instrument Harness To Front Left Door Harness (continued) 
+ 
+ 
+Connector Component Information 
+6098-7910 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+10 
+RD 
+4871 
+0.5 
+Front left door antenna 
+signal 
+11 
+WH/YE 
+4872 
+0.5 
+Front left door antenna 
+ground 
+12 
+GN/RD 
+132 
+0.35 
+Backlight power supply 
+13 
+RD/BU 
+8200 
+2.0 
+Window switch power 
+supply (WLD) 
+RD 
+609 
+2.0 
+Window switch power 
+supply (Non WLD) 
+14 
+- 
+- 
+- 
+Reserve 
+15 
+YE/WH 
+5457 
+0.5 
+Left turn signal lamp 
+power supply 
+16 
+YE/BK 
+502 
+0.5 
+Status signal of other three 
+door locks except the front 
+left door 
+17 
+GY 
+786 
+0.5 
+Exterior rearview mirror 
+up/down adjustment signal"
+X501 Instrument Harness To Front Left Door Harness (continued),6098-7910,353,"X501 Instrument Harness To Front Left Door Harness (continued) 
+ 
+ 
+Connector Component Information 
+6098-7910 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+18 
+BU/YE 
+1917 
+0.35 
+Front right door handle 
+switch signal (D7B) 
+19 
+BU/WH 
+572 
+0.75 
+Door lock locking signal 
+20 
+YE 
+1617 
+0.5 
+Right rearview mirror 
+left/right adjustment signal 
+21 
+YE/RD 
+1326 
+0.35 
+One-button window 
+lowering (-WLD) 
+22 
+WH/GN 
+5154 
+0.5 
+Rearview mirror folding 
+power supply 
+23 
+VT/YE 
+5186 
+0.5 
+Rearview mirror unfolding 
+power supply 
+24 
+WH 
+118 
+0.75 
+Front left door woofer + 
+25 
+BU 
+201 
+0.75 
+Front left door woofer- 
+26 
+GN 
+1327 
+0.5 
+LIN signal 
+X503 Instrument Harness To Front Left Door Harness"
+X503 Instrument Harness To Front Left Door Harness,2326914–1,353,"X503 Instrument Harness To Front Left Door Harness 
+ 
+ 
+Connector Component Information 
+2326914–1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+9012 
+- 
+Left camera video+ 
+2 
+- 
+9013 
+- 
+Left camera video-"
+X504 Front Left Door Harness To Front Left Door Transition Harness (TTB),PP0458203,354,"X504 Front Left Door Harness To Front Left Door Transition Harness (TTB) 
+ 
+ 
+Connector Component Information 
+PP0458203 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1–2 
+- 
+- 
+- 
+Reserve 
+3 
+GN/RD 
+734 
+0.35 
+Atmosphere lamp power 
+supply 
+4 
+YE/RD 
+1326 
+0.35 
+Atmosphere lamp LIN 
+wire 
+5 
+BK 
+1151 
+0.35 
+Ground 
+6 
+- 
+- 
+- 
+Reserve 
+X601 Instrument Harness To Front Right Door Harness"
+X601 Instrument Harness To Front Right Door Harness,6098–7096,354,"X601 Instrument Harness To Front Right Door Harness 
+ 
+ 
+Connector Component Information 
+6098–7096 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+VT/BU 
+746 
+0.35 
+Front right door stopper 
+switch 
+2 
+OG/RD 
+34 
+0.75 
+Front right door woofer+ 
+3 
+GN/WH 
+117 
+0.75 
+Front right door woofer- 
+4 
+GN 
+1327 
+0.5 
+Window regulator data 
+LIN bus 
+5 
+GN 
+1784 
+0.5 
+Right rearview mirror 
+left/right adjustment signal 
+6 
+YE/BK 
+600 
+0.35 
+Central control signal 
+7 
+BU/BN 
+385 
+0.5 
+Common terminal of up 
+and down, left and right 
+motor control signals 
+8 
+WH 
+570 
+0.75 
+Door lock unlocking 
+signal 
+9 
+RD 
+789 
+0.5 
+Right rearview mirror 
+up/down adjustment signal 
+10 
+BU/WH 
+572 
+0.75 
+Door lock locking signal"
+X601 Instrument Harness To Front Right Door Harness (continued),6098–7096,355,"X601 Instrument Harness To Front Right Door Harness (continued) 
+ 
+ 
+Connector Component Information 
+6098–7096 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+11 
+BN 
+505 
+0.35 
+Window lock indicator 
+12 
+RD 
+609 
+2.0 
+Window switch power 
+supply (-WLD) 
+13 
+GN/RD 
+132 
+0.5 
+Backlight power supply 
+14 
+BN 
+1924 
+0.35 
+Front right door handle 
+switch signal (D7B) 
+15 
+GN/OG 
+4873 
+0.5 
+Front right door antenna 
+signal 
+16 
+YE /RD 
+4874 
+0.5 
+Front right door antenna 
+ground 
+17 
+YE/BK 
+507 
+0.35 
+Central door unlocking 
+switch signal 
+18 
+BU 
+1912 
+0.5 
+Door handle folding 
+power supply (D7B) 
+19 
+BK 
+850 
+2.5 
+Ground 
+20 
+BU/RD 
+5496 
+0.5 
+Right turn signal lamp 
+power supply 
+X601 Instrument Harness To Front Right Door Harness (continued)"
+X601 Instrument Harness To Front Right Door Harness (continued),6098–7096,355,"X601 Instrument Harness To Front Right Door Harness (continued) 
+ 
+ 
+Connector Component Information 
+6098–7096 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+21 
+GN 
+1913 
+0.5 
+Door handle unfolding 
+power supply (D7B) 
+22 
+BU 
+5154 
+0.5 
+Passenger side exterior 
+rearview mirror folding 
+power supply (DNV) 
+WH/RD 
+573 
+0.35 
+One-button window 
+lowering (Non WLD) 
+23 
+VT/YE 
+5186 
+0.5 
+Passenger side exterior 
+rearview mirror unfolding 
+power supply (DNV) 
+RD/WH 
+1330 
+0.35 
+Window power supply 
+(Non WLD) 
+24 
+RD/BU 
+508 
+0.35 
+Defogging power supply 
+25 
+- 
+- 
+- 
+Reserve 
+26 
+RD/BU 
+8200 
+2.0 
+Window switch power 
+supply (WLD)"
+X602 Instrument Harness To Front Right Door Harness 2,2326910–1,356,"X602 Instrument Harness To Front Right Door Harness 2 
+ 
+ 
+Connector Component Information 
+2326910–1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter  
+(mm²) 
+Function Signal 
+1 
+- 
+1332 
+- 
+Right camera video + 
+2 
+- 
+1333 
+- 
+Right camera video - 
+X603 Instrument Harness To Front Right Door Harness 3"
+X603 Instrument Harness To Front Right Door Harness 3,PP0459602,356,"X603 Instrument Harness To Front Right Door Harness 3 
+ 
+ 
+Connector Component Information 
+PP0459602 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1–3 
+- 
+- 
+- 
+Reserve 
+4 
+VT/RD 
+734 
+0.35 
+Atmosphere lamp power 
+supply (TTB) 
+5 
+GN/BK 
+1328 
+0.35 
+Atmosphere lamp LIN 
+wire (TTB) 
+6 
+- 
+- 
+- 
+Reserve"
+(TTB),PP0458203,357,"(TTB) 
+ 
+ 
+Connector Component Information 
+PP0458203 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1–2 
+- 
+- 
+- 
+Reserve 
+3 
+VT/RD 
+734 
+0.35 
+Atmosphere lamp power 
+supply (TTB) 
+4 
+GN/BK 
+1328 
+0.35 
+Atmosphere lamp LIN 
+wire (TTB) 
+5 
+BK 
+850 
+0.35 
+Ground 
+6 
+- 
+- 
+- 
+Reserve 
+X701 Chassis Harness To Rear Left Door Harness"
+X701 Chassis Harness To Rear Left Door Harness,6098-7327,357,"X701 Chassis Harness To Rear Left Door Harness 
+ 
+ 
+Connector Component Information 
+6098-7327 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+YE/BK 
+579 
+0.35 
+Window central control 
+signal 
+2 
+YE/GN 
+1327 
+0.5 
+Window regulator data 
+LIN 
+3 
+BN 
+166 
+0.75 
+Rear left loudspeaker + 
+4 
+BK 
+1160 
+2.0 
+Rear left window regulator 
+switch ground 
+5 
+RD/BU 
+8201 
+2.0 
+Power supply 
+RD 
+609 
+2.0 
+Power supply 
+6 
+GN/RD 
+132 
+ 
+0.5 
+Backlight power supply 
+7 
+GY 
+199 
+0.75 
+Rear left loudspeaker - 
+8 
+WH 
+570 
+0.75 
+Rear left door lock 
+unlocking signal"
+X701 Chassis Harness To Rear Left Door Harness (continued),6098-7327,358,"X701 Chassis Harness To Rear Left Door Harness (continued) 
+ 
+ 
+Connector Component Information 
+6098-7327 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+9 
+BU/WH 
+572 
+0.75 
+Rear left door lock locking 
+signal 
+10 
+PK 
+511 
+0.75 
+Rear left door stopper 
+switch signal 
+11 
+- 
+- 
+- 
+Reserve 
+12 
+BU 
+1912 
+0.75 
+Door handle folding 
+power supply (D7B) 
+13 
+GN 
+1911 
+0.5 
+Door handle unfolding 
+power supply (D7B) 
+14 
+YE 
+1328 
+0.35 
+Atmosphere lamp LIN 
+wire 
+15 
+WH 
+1915 
+0.35 
+Rear left door handle 
+switch signal (D7B) 
+16 
+VT/RD 
+734 
+0.35 
+Atmosphere lamp power 
+supply (TTB) 
+X702 Rear Left Door Harness To Rear Side Door Transition Line 
+(TTB)"
+(TTB),PP0458203,358,"(TTB) 
+ 
+ 
+Connector Component Information 
+PP0458203 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+734 
+0.35 
+Power supply 
+2 
+GN/BK 
+1328 
+0.35 
+Atmosphere lamp LIN 
+wire 
+3 
+BK 
+1150 
+0.35 
+Ground 
+4 
+BN 
+166 
+0.5 
+Rear left speaker + 
+5 
+GY 
+199 
+0.5 
+Rear left speaker - 
+6 
+- 
+- 
+- 
+Reserve"
+X801 Chassis Harness To Rear Right Door Harness,6098-7327,359,"X801 Chassis Harness To Rear Right Door Harness 
+ 
+ 
+Connector Component Information 
+6098-7327 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+1660 
+2.0 
+Ground 
+2 
+VT/BK 
+113 
+0.75 
+Rear right loudspeaker + 
+3 
+YE 
+114 
+0.75 
+Rear right loudspeaker - 
+4 
+YE/GN 
+1327 
+0.5 
+Window regulator data 
+LIN 
+5 
+RD/BU 
+8201 
+2.0 
+Window switch power 
+supply (WLD) 
+RD 
+609 
+2.0 
+Window switch power 
+supply (Non WLD) 
+6 
+GN/RD 
+132 
+0.35 
+Backlight power supply 
+7 
+YE/BK 
+579 
+0.75 
+Window central control 
+signal 
+8 
+WH 
+570 
+0.75 
+Rear right door lock 
+unlocking signal 
+X801 Chassis Harness To Rear Right Door Harness (continued)"
+X801 Chassis Harness To Rear Right Door Harness (continued),6098-7327,359,"X801 Chassis Harness To Rear Right Door Harness (continued) 
+ 
+ 
+Connector Component Information 
+6098-7327 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+9 
+BU/WH 
+572 
+0.35 
+Rear left door lock locking 
+signal 
+10 
+BU/YE 
+574 
+2.0 
+Rear right door stopper 
+switch signal 
+11 
+- 
+- 
+- 
+Reserve 
+12 
+BU 
+1912 
+0.5 
+Door handle folding 
+power supply 
+13 
+GN 
+1911 
+0.5 
+Door handle unfolding 
+power supply (D7B) 
+14 
+YE/RD 
+1326 
+0.35 
+Atmosphere lamp LIN 
+wire 
+15 
+GN/RD 
+1916 
+0.35 
+Rear right door handle 
+switch signal 
+16 
+VT/RD 
+68 
+0.35 
+Power"
+X802 Rear Right Door Harness To Rear Side Door Transition Harness (TTB),PP0458203,360,"X802 Rear Right Door Harness To Rear Side Door Transition Harness (TTB) 
+ 
+ 
+Connector Component Information 
+PP0458203 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GN/RD 
+734 
+0.35 
+Power supply 
+2 
+YE/RD 
+1326 
+0.35 
+Atmosphere lamp LIN 
+wire 
+3 
+BK 
+1650 
+0.35 
+Ground 
+4 
+VT/BK 
+113 
+0.5 
+Right rear speaker + 
+5 
+YE 
+114 
+0.5 
+Right rear speaker - 
+6 
+- 
+- 
+- 
+Reserve 
+X901 Chassis Harness To Left Lift Gate Harness"
+X901 Chassis Harness To Left Lift Gate Harness,936196-1,360,"X901 Chassis Harness To Left Lift Gate Harness 
+ 
+ 
+Connector Component Information 
+936196-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+- 
+- 
+Reserve 
+2 
+BU 
+22 
+1.0 
+Liftgate unlocking signal
+（-QT8) 
+3 
+GN 
+1867 
+0.35 
+Power liftgate closing 
+switch low level (Q8T) 
+4 
+RD/YE 
+1868 
+0.35 
+Power liftgate closing 
+switch signal (Q8T) 
+5 
+GN/RD 
+132 
+0.5 
+Backlight power supply 
+6 
+BK 
+450 
+0.5 
+Ground 
+7 
+YE/WH 
+5255 
+0.35 
+Liftgate switch signal (-
+QT8) 
+8 
+YE 
+382 
+2.0 
+Rear defroster power 
+supply (JJF) 
+9–12 
+- 
+- 
+- 
+Reserve"
+X902 Right Lift Gate Harness To Chassis Harness,6098-7906,361,"X902 Right Lift Gate Harness To Chassis Harness 
+ 
+ 
+Connector Component Information 
+6098-7906 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BU 
+351 
+0.5 
+Rearview camera video 
+signal + (RWR) 
+2 
+BK 
+352 
+- 
+Rearview camera video - 
+(RWR) 
+3 
+YE/VT 
+7309 
+0.5 
+Power supply (RWR) 
+4 
+BK 
+7350 
+0.5 
+Rear camera ground 
+(RWR) 
+5 
+BU 
+2122 
+0.5 
+Position lamp power 
+supply (UGE) 
+6 
+WH/RD 
+1840 
+0.5 
+Suction motor reset signal 
+(Q8T) 
+7 
+GN/RD 
+132 
+0.35 
+License plate lamp power 
+supply 
+8 
+BK 
+4350 
+0.5 
+Ground 
+9 
+VT 
+2373 
+0.5 
+Brake lamp power supply 
+10–11 
+- 
+- 
+- 
+Reserve 
+X902 Right Lift Gate Harness To Chassis Harness (continued)"
+X902 Right Lift Gate Harness To Chassis Harness (continued),6098-7906,361,"X902 Right Lift Gate Harness To Chassis Harness (continued) 
+ 
+ 
+Connector Component Information 
+6098-7906 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+12 
+BK 
+1650 
+2.0 
+Rear defroster ground 
+(JJF) 
+13 
+GN/BU 
+1861 
+0.35 
+Semi-lock switch signal 
+(Q8T) 
+14 
+BU/YE 
+1862 
+0.35 
+Full lock switch signal 
+(Q8T) 
+15 
+WH 
+1863 
+0.35 
+Liftgate ground (Q8T) 
+16–17 
+- 
+- 
+- 
+Reserve 
+18 
+YE/BK 
+489 
+0.35 
+Liftgate unlocking switch 
+19–24 
+- 
+- 
+- 
+Reserve 
+25 
+RD/WH 
+1860 
+0.35 
+Reset switch signal (Q8T) 
+26 
+WH 
+1841 
+1.5 
+Suction motor suction 
+signal (Q8T)"
+X903 Chassis Harness To Reversing Radar Harness,2098288-1,362,"X903 Chassis Harness To Reversing Radar Harness 
+ 
+Connector Component Information 
+2098288-1 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+GY 
+120 
+0.75 
+Reversing lamp power 
+supply 
+2 
+- 
+- 
+- 
+Reserve 
+3 
+RD/VT 
+548 
+0.5 
+Fog lamp Power supply 
+4 
+BK 
+4350 
+0.35 
+Ground 
+5 
+- 
+- 
+- 
+Reserve 
+6 
+YE 
+492 
+0.5 
+Reversing radar sensor 
+power supply (UD7) 
+7 
+OG 
+2244 
+0.5 
+Rear left middle sensor 
+signal (UD7) 
+8 
+BK 
+1650 
+0.5 
+Reversing radar sensor 
+ground (UD7) 
+9-10 
+- 
+- 
+- 
+Reserve 
+X904 Right Chassis Harness To Left Chassis Harness"
+X904 Right Chassis Harness To Left Chassis Harness,PP0457803,362,"X904 Right Chassis Harness To Left Chassis Harness 
+ 
+ 
+Connector Component Information 
+PP0457803 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1-2 
+- 
+- 
+- 
+Reserve 
+3 
+GN 
+1867 
+0.35 
+Power liftgate closing 
+switch signal 
+4 
+RD/YE 
+1868 
+0.35 
+Anti-pinch strip and power 
+liftgate closing switch low 
+level 
+5 
+GN 
+1833 
+0.5 
+Hall sensor low level 
+6 
+WH/YE 
+1821 
+0.5 
+Left electric pole position 
+signal 2 
+7 
+YE 
+1822 
+0.5 
+Left electric pole position 
+signal 1 
+8 
+WH/YE 
+1836 
+0.5 
+Hall sensor high level 
+9 
+WH/GN 
+1827 
+1.5 
+Left electric pole closing 
+10 
+BN/YE 
+1828 
+1.5 
+Left electric pole opening 
+11–16 
+- 
+- 
+- 
+Reserve"
+X906 Chassis Harness To Left Lift Gate Harness (HD Camera),2326910-4,363,"X906 Chassis Harness To Left Lift Gate Harness (HD Camera) 
+ 
+ 
+Connector Component Information 
+2326910-4 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+- 
+372 
+- 
+Rear camera signal 
+2 
+- 
+370 
+- 
+Shield wire 
+X909 Right Lift Gate Harness To Lift Gate Extension Harness"
+X909 Right Lift Gate Harness To Lift Gate Extension Harness,MG620393,363,"X909 Right Lift Gate Harness To Lift Gate Extension Harness 
+ 
+ 
+Connector Component Information 
+MG620393 
+Pin 
+Conductor Wire 
+Line No. 
+Wire 
+Diameter 
+(mm²) 
+Function Signal 
+1 
+BK 
+4350 
+0.5 
+Ground 
+2 
+VT 
+2373 
+0.5 
+Brake lamp power supply"

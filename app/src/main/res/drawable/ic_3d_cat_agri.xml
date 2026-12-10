@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <path android:pathData="M8,55 C8,52.5 19,50.5 32,50.5 C45,50.5 56,52.5 56,55 C56,57.5 45,59.5 32,59.5 C19,59.5 8,57.5 8,55 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="32" android:centerY="55" android:gradientRadius="24">
+                <item android:offset="0.0" android:color="#66020617" />
+                <item android:offset="1.0" android:color="#00020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Tractor Cab -->
+    <path android:fillColor="#0F172A" android:pathData="M14,11 L32,11 L34,27 L12,27 Z" />
+    <path android:fillColor="#38BDF8" android:pathData="M16,14 L30,14 L31.5,25 L14.5,25 Z" />
+
+    <!-- Tractor Green Hood & Engine Body -->
+    <path android:pathData="M11,26 L49,26 C52.3,26 55,28.7 55,32 L55,42 L11,42 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="11" android:startY="26" android:endX="55" android:endY="42">
+                <item android:offset="0.0" android:color="#FF34D399" />
+                <item android:offset="0.5" android:color="#FF10B981" />
+                <item android:offset="1.0" android:color="#FF047857" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#FACC15" android:pathData="M34,30 L52,30 L52,34 L34,34 Z" />
+    <!-- Exhaust Pipe -->
+    <path android:fillColor="#64748B" android:pathData="M39,14 L43,14 L43,26 L39,26 Z" />
+
+    <!-- Rear Big Lug Tire & Front Wheel -->
+    <path android:fillColor="#0F172A" android:pathData="M19,43 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0" />
+    <path android:fillColor="#FACC15" android:pathData="M19,43 m-5.5,0 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0" />
+    <path android:fillColor="#0F172A" android:pathData="M48,47 m-7.5,0 a7.5,7.5 0 1,0 15,0 a7.5,7.5 0 1,0 -15,0" />
+    <path android:fillColor="#FACC15" android:pathData="M48,47 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+</vector>

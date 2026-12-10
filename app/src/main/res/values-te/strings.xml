@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVA Assist</string>
+    <string name="nav_home">హోమ్</string>
+    <string name="nav_diagnostics">డయాగ్నోస్టిక్స్</string>
+    <string name="nav_diagnose">డయాగ్నోస్టిక్స్</string>
+    <string name="nav_videos">వీడియో శిక్షణ</string>
+    <string name="nav_nearby">సేవలు</string>
+    <string name="nav_library">నా ప్రొఫైల్</string>
+    <string name="nav_parts">స్పేర్ పార్ట్స్</string>
+    <string name="nav_services">సేవలు</string>
+    <string name="nav_profile">నా ప్రొఫైల్</string>
+    <string name="service_diagnostics">డయాగ్నోస్టిక్స్</string>
+    <string name="service_symptom_wizard">లక్షణ తనిఖీ</string>
+    <string name="service_engine_scan">ఇంజిన్ స్కాన్</string>
+    <string name="service_jcb">జేసీబీ సేవ</string>
+    <string name="service_car_obd">కార్ డయాగ్నోస్టిక్స్</string>
+    <string name="service_spare_parts">స్పేర్ పార్ట్స్</string>
+    <string name="service_schematics">సాంకేతిక డయాగ్రామ్</string>
+    <string name="service_masterclasses">వీడియో శిక్షణ</string>
+    <string name="service_field_techs">ఫీల్డ్ టెక్నీషియన్లు</string>
+    <string name="service_home_repairs">హోమ్ రిపేర్లు</string>
+    <string name="service_doc_locker">డాక్యుమెంట్ లాకర్</string>
+    <string name="service_fleet_spend">ఫ్లీట్ ఖర్చు</string>
+    <string name="home_diagnostic_hub_title">డయాగ్నోస్టిక్ &amp; ఫ్లీట్ హబ్</string>
+    <string name="home_technical_categories_title">సాంకేతిక వర్గాలు</string>
+    <string name="app_language_label">యాప్ భాష</string>
+    <string name="select_language_title">భాషను ఎంచుకోండి</string>
+    <string name="view_original_english">View Original English</string>
+    <string name="settings_language_title">భాష (Language)</string>
+    <string name="dtc_section_code">DTC కోడ్</string>
+    <string name="dtc_section_original_english">అసలు ఆంగ్ల వివరణ</string>
+    <string name="dtc_section_translated_desc">లోపం వివరణ</string>
+    <string name="dtc_section_causes">సంభావ్య కారణాలు</string>
+    <string name="dtc_section_symptoms">లక్షణాలు</string>
+    <string name="dtc_section_procedure">పరీక్షా విధానం</string>
+    <string name="dtc_section_repairs">మరమ్మత్తు పరిష్కారాలు</string>
+    <string name="dtc_section_safety">భద్రతా జాగ్రత్తలు</string>
+</resources>

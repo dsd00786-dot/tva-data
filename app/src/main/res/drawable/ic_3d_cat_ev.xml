@@ -1,0 +1,55 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <path android:pathData="M11,55 C11,52.5 20,50.5 32,50.5 C44,50.5 53,52.5 53,55 C53,57.5 44,59.5 32,59.5 C20,59.5 11,57.5 11,55 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="32" android:centerY="55" android:gradientRadius="21">
+                <item android:offset="0.0" android:color="#66020617" />
+                <item android:offset="1.0" android:color="#00020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Battery Terminals -->
+    <path android:fillColor="#94A3B8" android:pathData="M16,9 L23,9 L23,14 L16,14 Z M41,9 L48,9 L48,14 L41,14 Z" />
+
+    <!-- Extruded Battery Pack Casing -->
+    <path
+        android:fillColor="#082F49"
+        android:pathData="M11,15 L55,15 C57.2,15 59,16.8 59,19 L59,51 C59,53.2 57.2,55 55,55 L11,55 C8.8,55 7,53.2 7,51 L7,19 C7,16.8 8.8,15 11,15 Z" />
+    <path android:pathData="M9,12.5 L53,12.5 C55.2,12.5 57,14.3 57,16.5 L57,48.5 C57,50.7 55.2,52.5 53,52.5 L9,52.5 C6.8,52.5 5,50.7 5,48.5 L5,16.5 C5,14.3 6.8,12.5 9,12.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="5" android:startY="12" android:endX="57" android:endY="52">
+                <item android:offset="0.0" android:color="#FF38BDF8" />
+                <item android:offset="0.5" android:color="#FF2563EB" />
+                <item android:offset="1.0" android:color="#FF0F172A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Specular Rim -->
+    <path
+        android:pathData="M7,46 L7,16.5 C7,15 8.5,14 10,14 L52,14"
+        android:strokeColor="#E0F2FE"
+        android:strokeWidth="1.4"
+        android:strokeAlpha="0.7"
+        android:strokeLineCap="round" />
+
+    <!-- Dark High-Voltage Recess -->
+    <path android:fillColor="#020617" android:pathData="M13,20 L49,20 C50.1,20 51,20.9 51,22 L51,45 C51,46.1 50.1,47 49,47 L13,47 C11.9,47 11,46.1 11,45 L11,22 C11,20.9 11.9,20 13,20 Z" />
+
+    <!-- Glowing 3D High-Voltage Lightning Bolt -->
+    <path android:pathData="M34,21.5 L22,34.5 L30.5,34.5 L27.5,45.5 L41,31.5 L32,31.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="24" android:startY="22" android:endX="39" android:endY="45">
+                <item android:offset="0.0" android:color="#FFFEF9C3" />
+                <item android:offset="0.5" android:color="#FFFACC15" />
+                <item android:offset="1.0" android:color="#FF10B981" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVA Assist</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_diagnostics">ডায়াগনস্টিকস</string>
+    <string name="nav_diagnose">ডায়াগনস্টিকস</string>
+    <string name="nav_videos">ভিডিও প্রশিক্ষণ</string>
+    <string name="nav_nearby">পরিষেবা</string>
+    <string name="nav_library">আমার প্রোফাইল</string>
+    <string name="nav_parts">স্পেয়ার পার্টস</string>
+    <string name="nav_services">পরিষেবা</string>
+    <string name="nav_profile">আমার প্রোফাইল</string>
+    <string name="service_diagnostics">ডায়াগনস্টিকস</string>
+    <string name="service_symptom_wizard">লক্ষণ যাচাই</string>
+    <string name="service_engine_scan">ইঞ্জিন স্ক্যান</string>
+    <string name="service_jcb">জেসিবি সেবা</string>
+    <string name="service_car_obd">কার ডায়াগনস্টিকস</string>
+    <string name="service_spare_parts">স্পেয়ার পার্টস</string>
+    <string name="service_schematics">প্রযুক্তিগত ডায়াগ্রাম</string>
+    <string name="service_masterclasses">ভিডিও প্রশিক্ষণ</string>
+    <string name="service_field_techs">ফিল্ড টেকনিশিয়ান</string>
+    <string name="service_home_repairs">হোম রিপেয়ার</string>
+    <string name="service_doc_locker">ডকুমেন্ট লকার</string>
+    <string name="service_fleet_spend">ফ্লিট খরচ</string>
+    <string name="home_diagnostic_hub_title">ডায়াগনস্টিক ও ফ্লিট হাব</string>
+    <string name="home_technical_categories_title">প্রযুক্তিগত বিভাগ</string>
+    <string name="app_language_label">অ্যাপের ভাষা</string>
+    <string name="select_language_title">ভাষা নির্বাচন করুন</string>
+    <string name="view_original_english">View Original English</string>
+    <string name="settings_language_title">ভাষা (Language)</string>
+    <string name="dtc_section_code">DTC কোড</string>
+    <string name="dtc_section_original_english">মূল ইংরেজি বিবরণ</string>
+    <string name="dtc_section_translated_desc">ত্রুটির বিবরণ</string>
+    <string name="dtc_section_causes">সম্ভাব্য কারণ</string>
+    <string name="dtc_section_symptoms">উপসর্গ</string>
+    <string name="dtc_section_procedure">পরীক্ষার পদ্ধতি</string>
+    <string name="dtc_section_repairs">মেরামতের সমাধান</string>
+    <string name="dtc_section_safety">নিরাপত্তা সতর্কতা</string>
+</resources>

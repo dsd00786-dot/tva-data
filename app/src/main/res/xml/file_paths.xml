@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="expense_reports"
+        path="reports/" />
+    <files-path
+        name="exported_reports"
+        path="reports/" />
+    <files-path
+        name="vision_scans"
+        path="vision_scans/" />
+    <files-path
+        name="document_vault"
+        path="document_vault/" />
+</paths>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVA Assist</string>
+    <string name="nav_home">ہوم</string>
+    <string name="nav_diagnostics">تشخیص</string>
+    <string name="nav_diagnose">تشخیص</string>
+    <string name="nav_videos">ویڈیو تربیت</string>
+    <string name="nav_nearby">خدمات</string>
+    <string name="nav_library">میری پروفائل</string>
+    <string name="nav_parts">اسپیئر پارٹس</string>
+    <string name="nav_services">خدمات</string>
+    <string name="nav_profile">میری پروفائل</string>
+    <string name="service_diagnostics">تشخیص</string>
+    <string name="service_symptom_wizard">علامات کی جانچ</string>
+    <string name="service_engine_scan">انجن اسکین</string>
+    <string name="service_jcb">جے سی بی سروس</string>
+    <string name="service_car_obd">کار تشخیص</string>
+    <string name="service_spare_parts">اسپیئر پارٹس</string>
+    <string name="service_schematics">تکنیکی خاکے</string>
+    <string name="service_masterclasses">ویڈیو تربیت</string>
+    <string name="service_field_techs">فیلڈ ٹیکنیشن</string>
+    <string name="service_home_repairs">ہوم ریپیئر</string>
+    <string name="service_doc_locker">دستاویزات لاکر</string>
+    <string name="service_fleet_spend">فلیٹ اخراجات</string>
+    <string name="home_diagnostic_hub_title">تشخیصی اور فلیٹ ہب</string>
+    <string name="home_technical_categories_title">تکنیکی زمرے</string>
+    <string name="app_language_label">ایپ کی زبان</string>
+    <string name="select_language_title">زبان منتخب کریں</string>
+    <string name="view_original_english">View Original English</string>
+    <string name="settings_language_title">زبان (Language)</string>
+    <string name="dtc_section_code">DTC کوڈ</string>
+    <string name="dtc_section_original_english">اصل انگریزی تفصیل</string>
+    <string name="dtc_section_translated_desc">خرابی کی تفصیل</string>
+    <string name="dtc_section_causes">ممکنہ وجوہات</string>
+    <string name="dtc_section_symptoms">علامات</string>
+    <string name="dtc_section_procedure">جانچ کا طریقہ</string>
+    <string name="dtc_section_repairs">مرمت کا حل</string>
+    <string name="dtc_section_safety">حفاظتی احتیاطی تدابیر</string>
+</resources>

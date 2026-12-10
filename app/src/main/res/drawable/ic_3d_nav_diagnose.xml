@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Soft Ground Contact Shadow -->
+    <path android:pathData="M11,55 C11,52.5 20,50.5 32,50.5 C44,50.5 53,52.5 53,55 C53,57.5 44,59.5 32,59.5 C20,59.5 11,57.5 11,55 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="32" android:centerY="55" android:gradientRadius="21">
+                <item android:offset="0.0" android:color="#66020617" />
+                <item android:offset="1.0" android:color="#00020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3D Extruded Diagnostic Tablet Frame -->
+    <path
+        android:fillColor="#020617"
+        android:pathData="M15,12 L51,12 C54.3,12 57,14.7 57,18 L57,49 C57,52.3 54.3,55 51,55 L15,55 C11.7,55 9,52.3 9,49 L9,18 C9,14.7 11.7,12 15,12 Z" />
+    <path android:pathData="M13,9.5 L49,9.5 C52.3,9.5 55,12.2 55,15.5 L55,46.5 C55,49.8 52.3,52.5 49,52.5 L13,52.5 C9.7,52.5 7,49.8 7,46.5 L7,15.5 C7,12.2 9.7,9.5 13,9.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="7" android:startY="10" android:endX="55" android:endY="52">
+                <item android:offset="0.0" android:color="#FFFEF08A" />
+                <item android:offset="0.45" android:color="#FFFACC15" />
+                <item android:offset="1.0" android:color="#FFD97706" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Diagnostic Gauge Screen -->
+    <path
+        android:fillColor="#0B1120"
+        android:pathData="M13,15 L49,15 C50.1,15 51,15.9 51,17 L51,42 C51,43.1 50.1,44 49,44 L13,44 C11.9,44 11,43.1 11,42 L11,17 C11,15.9 11.9,15 13,15 Z" />
+
+    <!-- Telemetry Arc Gauge + Reticle Needle -->
+    <path
+        android:pathData="M20,34 C20,25.7 25.4,21 31,21 C36.6,21 42,25.7 42,34"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.0"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M31,34 L39,25"
+        android:strokeColor="#FACC15"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round" />
+    <path android:fillColor="#10B981" android:pathData="M31,34 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path android:fillColor="#10B981" android:pathData="M23,47.5 L39,47.5 L39,49.5 L23,49.5 Z" />
+</vector>

@@ -1,0 +1,916 @@
+# JCB Stage V - DTC Listing (P762 & P763) | Vers : 5 | 29/04/2021
+# Columns: DTC	ECU Source Address	DTC Description
+B00B7-29	MECU (0x27)	Both Front and Rear seat switches active simultaneously
+B00B8-29	MECU (0x27)	Front Seat Switch - Signal Disagreement
+B00B9-29	MECU (0x27)	Rear Seat Switch - Signal Disagreement
+B036D-01	Rotary Encoder (0x68)	Rotary Button 1 LED Failure
+B0370-01	Rotary Encoder (0x68)	Rotary Button 2 LED Failure
+B0373-01	Rotary Encoder (0x68)	Rotary Button 3 LED Failure
+B0376-01	Rotary Encoder (0x68)	Rotary Button 4 LED Failure
+B0379-01	Rotary Encoder (0x68)	Rotary Button 5 LED Failure
+B037C-01	Rotary Encoder (0x68)	Rotary Button 6 LED Failure
+B0380-16	Rotary Encoder (0x68)	Rotary PS Voltage Low
+B0381-17	Rotary Encoder (0x68)	Rotary PS Voltage High
+B0382-18	Rotary Encoder (0x68)	Rotary PS Current Low
+B0383-19	Rotary Encoder (0x68)	Rotary PS Current High
+B0384-44	Rotary Encoder (0x68)	Rotary EEPROM Corruption
+B0385-49	Rotary Encoder (0x68)	Rotary Crystal Oscillator Failure
+B0386-47	Rotary Encoder (0x68)	Rotary Watchdog Timer Error
+B1002-21	Display (0x28)	Alternator Not Charging
+B1010-29	MECU (0x27)	Engine Type Undefined in MECU
+B1021-7B	Display (0x28)	Washer Fluid Low Level switch activated
+B10B7-29	MECU (0x27)	Service Selection Switch - Signal Disagreement
+B1128-93	Rotary Encoder (0x68)	Button 1 Failure
+B1129-93	Rotary Encoder (0x68)	Button 2 Failure
+B112A-93	Rotary Encoder (0x68)	Button 3 Failure
+B112B-93	Rotary Encoder (0x68)	Button 4 Failure
+B112C-93	Rotary Encoder (0x68)	Button 5 Failure
+B112D-93	Rotary Encoder (0x68)	Button 6 Failure
+B112E-94	Rotary Encoder (0x68)	Button 1 Stuck
+B112F-94	Rotary Encoder (0x68)	Button 2 Stuck
+B1130-94	Rotary Encoder (0x68)	Button 3 Stuck
+B1131-94	Rotary Encoder (0x68)	Button 4 Stuck
+B1132-94	Rotary Encoder (0x68)	Button 5 Stuck
+B1133-94	Rotary Encoder (0x68)	Button 6 Stuck
+B1139-42	Rotary Encoder (0x68)	EEPROM Complete Failure
+B113A-47	Rotary Encoder (0x68)	Watchdog Timer Error
+B113C-9A	Rotary Encoder (0x68)	EMI Failure
+B113E-88	Rotary Encoder (0x68)	Bus Idle Error
+B113F-88	Rotary Encoder (0x68)	LED Bus Idle Error
+B1146-05	Rotary Encoder (0x68)	Encoder Data Erratic
+C1200-16	MECU (0x27)	Managed Power Circuit - Shorted To Low Source [Ground]
+C1200-17	MECU (0x27)	Managed Power Circuit - Shorted to High Source [Vbatt]
+C1201-16	MECU (0x27)	WUCU Trigger Circuit - Shorted To Low Source [Ground]
+C1201-17	MECU (0x27)	WUCU Trigger Circuit - Shorted to High Source [Vbatt]
+C1202-13	MECU (0x27)	Loader Energise Circuit - Circuit Open
+C1202-16	MECU (0x27)	Loader Energise Circuit - Shorted To Low Source [Ground]
+C1202-17	MECU (0x27)	Loader Energise Circuit - Shorted to High Source [Vbatt]
+C1203-13	MECU (0x27)	Excavator Energise Circuit - Circuit Open
+C1203-16	MECU (0x27)	Excavator Energise Circuit - Shorted To Low Source [Ground]
+C1203-17	MECU (0x27)	Excavator Energise Circuit - Shorted to High Source [Vbatt]
+C1204-29	MECU (0x27)	Automation Pack ID Undefined in MECU
+C1205-29	MECU (0x27)	4WD Type Undefined in MECU
+C1206-29	MECU (0x27)	Auto Measure Undefined in MECU
+C1207-29	MECU (0x27)	Center Mount Flag Undefined in MECU
+C1400-11	MECU (0x27)	SRS Relay Control - Shorted To Low Source [Ground]
+C1400-12	MECU (0x27)	SRS Relay Control - Shorted to High Source [Vbatt]
+C1400-13	MECU (0x27)	SRS Relay Control - Open Circuit
+C1403-11	MECU (0x27)	LH Stab Lever Track #1 Voltage Below Normal Operating Range [Less than 0.25V]
+C1403-12	MECU (0x27)	LH Stab Lever Track #1 Voltage Above Normal Operating Range [More than 4.75V]
+C1404-11	MECU (0x27)	LH Stab Lever Track #2 Voltage Below Normal Operating Range [Less than 0.25V]
+C1404-12	MECU (0x27)	LH Stab Lever Track #2 Voltage Above Normal Operating Range [More than 4.75V]
+C1404-29	MECU (0x27)	LH Stabiliser Lever - Track Disagreement
+C1405-11	MECU (0x27)	RH Stab Lever Track #1 Voltage Below Normal Operating Range [Less than 0.25V]
+C1405-12	MECU (0x27)	RH Stab Lever Track #1 Voltage Above Normal Operating Range [More than 4.75V]
+C1406-11	MECU (0x27)	RH Stab Lever Track #2 Voltage Below Normal Operating Range [Less than 0.25V]
+C1406-12	MECU (0x27)	RH Stab Lever Track #2 Voltage Above Normal Operating Range [More than 4.75V]
+C1406-29	MECU (0x27)	RH Stabiliser Lever - Track Disagreement
+C1407-11	MECU (0x27)	LH Stabiliser Retract Circuit - Shorted To Low Source [Ground]
+C1407-12	MECU (0x27)	LH Stabiliser Retract Circuit - Shorted to High Source [Vbatt]
+C1407-13	MECU (0x27)	LH Stabiliser Retract Circuit - Circuit Open
+C1408-11	MECU (0x27)	LH Stabiliser Extend Circuit - Shorted To Low Source [Ground]
+C1408-12	MECU (0x27)	LH Stabiliser Extend Circuit - Shorted to High Source [Vbatt]
+C1408-13	MECU (0x27)	LH Stabiliser Extend Circuit - Circuit Open
+C1409-11	MECU (0x27)	LH Stabiliser GND Return Circuit - Shorted To Low Source [Ground]
+C1409-12	MECU (0x27)	LH Stabiliser GND Return Circuit - Shorted to High Source [Vbatt]
+C140A-11	MECU (0x27)	RH Stabiliser Retract Circuit - Shorted To Low Source [Ground]
+C140A-12	MECU (0x27)	RH Stabiliser Retract Circuit - Shorted to High Source [Vbatt]
+C140A-13	MECU (0x27)	RH Stabiliser Retract Circuit - Circuit Open
+C140B-11	MECU (0x27)	RH Stabiliser Extend Circuit - Shorted To Low Source [Ground]
+C140B-12	MECU (0x27)	RH Stabiliser Extend Circuit - Shorted to High Source [Vbatt]
+C140B-13	MECU (0x27)	RH Stabiliser Extend Circuit - Circuit Open
+C140C-11	MECU (0x27)	RH Stabiliser GND Return Circuit - Shorted To Low Source [Ground]
+C140C-12	MECU (0x27)	RH Stabiliser GND Return Circuit - Shorted to High Source [Vbatt]
+C140D-86	Front Cluster (0x21)	SRS Status - Data Invalid
+C140D-87	Front Cluster (0x21)	SRS Status - Missing Message
+C140F-29	MECU (0x27)	SRS Type Undefined in MECU
+C1410-29	MECU (0x27)	Stabiliser Levers - Both Levers not in Neutral at Power Up
+C1411-29	MECU (0x27)	Stabiliser Levers - LH Lever not in Neutral at Power Up
+C1412-29	MECU (0x27)	Stabiliser Levers - RH Lever not in Neutral at Power Up
+C151D-46	MECU (0x27)	EEPROM Erase Failed
+P0001-13	Engine (0x00)	IMV driver signal open circuit (OC) fault is detected
+P0002-84	Engine (0x00)	Rail pressure control error (pressure error too low).
+P0002-85	Engine (0x00)	Rail pressure control error (pressure error too high).
+P0002-A6	Engine (0x00)	Rail under pressure fault during IMV only control. The rail pressure feedback has exceeded the allowed error below the demand
+P0002-A7	Engine (0x00)	Rail over pressure fault during IMV only control. The rail pressure feedback has exceeded the allowed error above the demand
+P0003-00	Engine (0x00)	Rail under pressure control trim fault, this occurred at low fuel demand. To increase pressure the IMV has opened but exceeded trim limits and the pressure
+P0003-11	Engine (0x00)	IMV (LSD) short circuit to Ground circuit (SC2G) fault is detected
+P0003-16	Engine (0x00)	IMV (HSD) short circuit to Ground circuit (SC2G) fault is detected
+P0003-18	Engine (0x00)	Rail under pressure control trim fault, this occurred at high fuel demand. To increase pressure the IMV has opened but exceeded trim limits and the pressure
+P0003-84	Engine (0x00)	Rail pressure control feedback low error
+P0004-00	Engine (0x00)	Rail over pressure control trim fault, this occurred at high fuel demand. To reduce pressure the IMV has closed but exceeded trim limits and the pressure
+P0004-03	Engine (0x00)	Rail pressure control fault by the IMV. Occurs when the PWM is clamped by a high value
+P0004-12	Engine (0x00)	IMV (LSD) short circuit to Battery circuit (SC2VBATT) fault is detected
+P0004-17	Engine (0x00)	IMV (HSD) short circuit to Battery circuit (SC2VBATT) fault is detected
+P0004-19	Engine (0x00)	Rail over pressure control trim fault, this occurred at low fuel demand. To reduce pressure the IMV has closed but exceeded trim limits and the pressure
+P0004-85	Engine (0x00)	Rail pressure control feedback high error
+P0033-00	Engine (0x00)	Turbo High Pressure System - Turbo actuator position control fault - (position error >13.5% for >3s)
+P0033-71	Engine (0x00)	Turbo High Pressure System - Turbo valve Anti-stuck procedure has failed, the valve is stuck
+P0045-08	Engine (0x00)	Turbocharger H-bridge drive micro to device bus error
+P0045-11	Engine (0x00)	Turbocharger H-bridge drive short circuit to Ground on positive side
+P0045-12	Engine (0x00)	Turbocharger H-bridge drive short circuit to Battery on positive side
+P0045-13	Engine (0x00)	Turbocharger H-bridge drive open circuit
+P0045-19	Engine (0x00)	Turbocharger H-bridge drive over current on positive side
+P0045-1C	Engine (0x00)	Turbocharger H-bridge drive supply voltage out of range
+P0045-98	Engine (0x00)	Turbo High Pressure System - Turbo H-Bridge driver in ECU fault: Over temperature detected
+P0047-11	Engine (0x00)	Turbocharger H-bridge drive short circuit to Ground on negative side
+P0048-12	Engine (0x00)	Turbocharger H-bridge drive short circuit to Battery on negative side
+P0048-19	Engine (0x00)	Turbocharger H-bridge drive over current on negative side
+P0070-81	DCU (0x3D)	CAN bus - AMB message - Incorrect data length
+P0070-87	DCU (0x3D)	CAN bus - AMB message - Time out
+P0071-87	DCU (0x3D)	CAN bus - AMB signal - Ambient Air temperature value out of range
+P007C-11	Engine (0x00)	Intercooler out temperature sensor signal low fault - (Sensor or SC2G)
+P007D-12	Engine (0x00)	Intercooler out temperature sensor signal high fault - (Sensor or SC2V / OC)
+P0087-FC	Engine (0x00)	Rail pressure too low, the system is unable to achieve the target when the fuel tank level is low
+P0088-00	Engine (0x00)	Rail over pressure fault during IMV only control (over absolute maximum system pressure limit)
+P0088-63	Engine (0x00)	Rail Pressure overpressure timeout
+P0088-A5	Engine (0x00)	Rail over pressure fault during HPV only control (over absolute maximum system pressure limit)
+P0089-25	Engine (0x00)	An abnormal variation of the slope has been detected since the last driving cycle
+P0089-64	Engine (0x00)	HPV slope drift detection
+P0089-77	Engine (0x00)	HPV did not close before the requested time
+P0089-A8	Engine (0x00)	Rail under pressure fault with low fuel tank level. The rail pressure feedback has exceeded the allowed error below the demand
+P0089-A9	Engine (0x00)	Rail over pressure fault with low fuel tank level. The rail pressure feedback has exceeded the allowed error above the demand
+P0089-AA	Engine (0x00)	Rail under pressure fault during rail discharge. The rail pressure feedback has exceeded the allowed error below the demand
+P0089-AB	Engine (0x00)	Rail over pressure fault during rail discharge. The rail pressure feedback has exceeded the allowed error above the demand
+P0089-AC	Engine (0x00)	Rail under pressure fault during HPV only control. The rail pressure feedback has exceeded the allowed error below the demand
+P0089-AD	Engine (0x00)	Rail over pressure fault during HPV only control. The rail pressure feedback has exceeded the allowed error above the demand
+P0090-13	Engine (0x00)	HPV driver signal open circuit (OC) fault is detected
+P0091-11	Engine (0x00)	HPV (LSD) short circuit to Ground circuit (SC2G) fault is detected
+P0091-16	Engine (0x00)	HPV (HSD) short circuit to Ground circuit (SC2G) fault is detected
+P0091-18	Engine (0x00)	Low HPV current feedback fault is detected
+P0091-1A	Engine (0x00)	Low HPV resistance fault is detected
+P0091-34	Engine (0x00)	Low HPV control current trim detection
+P0092-12	Engine (0x00)	HPV (LSD) short circuit to Battery circuit (SC2VBATT) fault is detected
+P0092-17	Engine (0x00)	HPV (HSD) short circuit to Battery circuit (SC2VBATT) fault is detected
+P0092-19	Engine (0x00)	High HPV current feedback fault is detected
+P0092-1B	Engine (0x00)	High HPV resistance fault is detected
+P0092-35	Engine (0x00)	High HPV control current trim detection
+P0093-7A	Engine (0x00)	Rail Pressure Sensor Signal Drop fault
+P0097-11	Engine (0x00)	TMAP sensor - Intake Plenum Temperature sensor low fault - (Sensor or SC2G)
+P0098-12	Engine (0x00)	TMAP sensor - Intake Plenum Temperature sensor high fault - (Sensor or SC2V / OC)
+P00AF-4A	Engine (0x00)	Turbocharger hardware not compatible with ECU software
+P00B7-87	DCU (0x3D)	CAN bus - ET1 signal - Engine Coolant temperature value out of range
+P00BA-9C	Engine (0x00)	Fault set if the rail pressure is too low for injection (excessive fuel pressure build time)
+P0100-11	Engine (0x00)	Mass Air Flow Sensor - Power supply SC2G
+P0100-12	Engine (0x00)	Mass Air Flow Sensor - Power supply SC2V
+P0102-23	Engine (0x00)	AMF electrical sensor low fault
+P0103-24	Engine (0x00)	AMF electrical sensor high fault
+P0106-84	Engine (0x00)	TMAP sensor - Intake Manifold Absolute Pressure sensor signal drift low fault (>15kPa below Atmospheric)
+P0106-85	Engine (0x00)	TMAP sensor - Intake Manifold Absolute Pressure sensor signal drift high fault (>15kPa above Atmospheric)
+P0107-11	Engine (0x00)	TMAP sensor - Intake Manifold Absolute Pressure sensor signal low fault - (Sensor or SC2G)
+P0108-12	Engine (0x00)	TMAP sensor - Intake Manifold Absolute Pressure sensor signal high fault - (Sensor or SC2V)
+P0112-11	Engine (0x00)	Inlet Air Temperature (IAT) sensor signal low fault detected
+P0113-12	Engine (0x00)	Inlet Air Temperature (IAT) sensor signal high fault detected
+P0115-22	Display (0x28)	Engine Coolant Over Temperature
+P0115-68	Display (0x28)	Engine Coolant Temperature High
+P0116-64	Engine (0x00)	Coolant sensor fault (plausibility)
+P0116-86	Front Cluster (0x21)	Engine Coolant Temperature Sensor 1 Circuit Range/Performance - Signal Invalid
+P0116-86	Display (0x28)	Engine Coolant Temperature - Data Invalid
+P0116-87	Front Cluster (0x21)	Engine Coolant Temperature Sensor 1 Circuit Range/Performance - Missing Message
+P0117-11	Engine (0x00)	Coolant sensor signal low fault - (Sensor or SC2G)
+P0118-12	Engine (0x00)	Coolant sensor signal high fault - (Sensor or wiring SC2V / OC)
+P0120-86	MECU (0x27)	Throttle Pedal Percent - SPN91 value deemed invalid
+P0120-87	MECU (0x27)	Throttle Pedal Percent - PGN 0xF003 missing / SPN91 not available [=0xFF]
+P0122-11	Engine (0x00)	Foot pedal signal track 1 low fault - (Sensor or 5VREF/Signal SC2G / OC)
+P0123-12	Engine (0x00)	Foot pedal signal track 1 high fault - (Sensor or 5VREF/Signal SC2V / Ground OC)
+P0181-27	Engine (0x00)	Fuel temperature sensor gradient fault
+P0181-64	Engine (0x00)	Fuel temperature sensor plausibility fault
+P0182-11	Engine (0x00)	Fuel temperature sensor low fault - (Sensor or SC2G)
+P0183-12	Engine (0x00)	Fuel temperature sensor high fault - (Sensor or SC2V / OC)
+P018F-00	Engine (0x00)	Fuel Pressure Regulator Limp Home Pressure Limiting Valve (LHPLV) detected as activated
+P0190-27	Engine (0x00)	Rail Pressure Sensor signal gradient fault
+P0191-23	Engine (0x00)	Rail Pressure Sensor fault. Below minimum threshold (out of range at key-on)
+P0191-24	Engine (0x00)	Rail Pressure Sensor fault. Above maximum threshold (out of range at key-on)
+P0191-2A	Engine (0x00)	Rail Pressure Sensor fault. Exceeds threshold (out of range at key-on)
+P0192-11	Engine (0x00)	Rail Pressure Sensor signal low fault - (Sensor or Signal SC2G)
+P0193-12	Engine (0x00)	Rail Pressure Sensor signal high fault - (Sensor or Signal SC2B/OC / 5VREF/Ground OC)
+P0201-13	Engine (0x00)	Cylinder 1 - Injector 0 Open Circuit fault (OC)
+P0202-13	Engine (0x00)	Cylinder 2 - Injector 3 Open Circuit fault (OC)
+P0203-13	Engine (0x00)	Cylinder 3 - Injector 1 Open Circuit fault (OC)
+P0204-13	Engine (0x00)	Cylinder 4 - Injector 2 Open Circuit fault (OC)
+P0222-11	Engine (0x00)	Foot pedal signal track 2 low fault - (Sensor or 5VREF/Signal SC2G / OC)
+P0223-12	Engine (0x00)	Foot pedal signal track 2 high fault - (Sensor or 5VREF/Signal SC2V / Ground OC)
+P0299-00	Engine (0x00)	Turbo High Pressure System - Turbo Underboost condition detected
+P029A-00	Engine (0x00)	Cylinder 1 - Injector 0 drift fault, fuelling error higher than threshold when operating in medium pressure zone
+P029A-9B	Engine (0x00)	Cylinder 1 - Injector 0 drift fault, fuelling error higher than threshold when operating in the high pressure zone
+P029A-9C	Engine (0x00)	Cylinder 1 - Injector 0 drift fault, fuelling error higher than threshold when operating in low pressure zone
+P029B-00	Engine (0x00)	Cylinder 1 - Injector 0 drift fault, fuelling error lower than threshold when operating in medium pressure zone
+P029B-9B	Engine (0x00)	Cylinder 1 - Injector 0 drift fault, fuelling error lower than threshold when operating in high pressure zone
+P029B-9C	Engine (0x00)	Cylinder 1 - Injector 0 drift fault, fuelling error lower than threshold when operating in low pressure zone
+P029B-9D	Engine (0x00)	Cylinder 1 - Injector 0 absolute MDP value is below threshold
+P029E-00	Engine (0x00)	Cylinder 2 - Injector 3 drift fault, fuelling error higher than threshold when operating in medium pressure zone
+P029E-9B	Engine (0x00)	Cylinder 2 - Injector 3 drift fault, fuelling error higher than threshold when operating in the high pressure zone
+P029E-9C	Engine (0x00)	Cylinder 2 - Injector 3 drift fault, fuelling error higher than threshold when operating in low pressure zone
+P029F-00	Engine (0x00)	Cylinder 2 - Injector 3 drift fault, fuelling error lower than threshold when operating in medium pressure zone
+P029F-9B	Engine (0x00)	Cylinder 2 - Injector 3 drift fault, fuelling error lower than threshold when operating in high pressure zone
+P029F-9C	Engine (0x00)	Cylinder 2 - Injector 3 drift fault, fuelling error lower than threshold when operating in low pressure zone
+P029F-9D	Engine (0x00)	Cylinder 2 - Injector 3 absolute MDP value is below threshold
+P02A2-00	Engine (0x00)	Cylinder 3 - Injector 1 drift fault, fuelling error higher than threshold when operating in medium pressure zone
+P02A2-9B	Engine (0x00)	Cylinder 3 - Injector 1 drift fault, fuelling error higher than threshold when operating in the high pressure zone
+P02A2-9C	Engine (0x00)	Cylinder 3 - Injector 1 drift fault, fuelling error higher than threshold when operating in low pressure zone
+P02A3-00	Engine (0x00)	Cylinder 3 - Injector 1 drift fault, fuelling error lower than threshold when operating in medium pressure zone
+P02A3-9B	Engine (0x00)	Cylinder 3 - Injector 1 drift fault, fuelling error lower than threshold when operating in high pressure zone
+P02A3-9C	Engine (0x00)	Cylinder 3 - Injector 1 drift fault, fuelling error lower than threshold when operating in low pressure zone
+P02A3-9D	Engine (0x00)	Cylinder 3 - Injector 1 absolute MDP value is below threshold
+P02A6-00	Engine (0x00)	Cylinder 4 - Injector 2 drift fault, fuelling error higher than threshold when operating in medium pressure zone
+P02A6-9B	Engine (0x00)	Cylinder 4 - Injector 2 drift fault, fuelling error higher than threshold when operating in the high pressure zone
+P02A6-9C	Engine (0x00)	Cylinder 4 - Injector 2 drift fault, fuelling error higher than threshold when operating in low pressure zone
+P02A7-00	Engine (0x00)	Cylinder 4 - Injector 2 drift fault, fuelling error lower than threshold when operating in medium pressure zone
+P02A7-9B	Engine (0x00)	Cylinder 4 - Injector 2 drift fault, fuelling error lower than threshold when operating in high pressure zone
+P02A7-9C	Engine (0x00)	Cylinder 4 - Injector 2 drift fault, fuelling error lower than threshold when operating in low pressure zone
+P02A7-9D	Engine (0x00)	Cylinder 4 - Injector 2 absolute MDP value is below threshold
+P02CC-00	Engine (0x00)	Cylinder 1 - Injector 0, failed MDP update (due to convergence criteria, or conditions not being met during the update).
+P02CE-00	Engine (0x00)	Cylinder 2 - Injector 3, failed MDP update (due to convergence criteria, or conditions not being met during the update).
+P02D0-00	Engine (0x00)	Cylinder 3 - Injector 1, failed MDP update (due to convergence criteria, or conditions not being met during the update).
+P02D2-00	Engine (0x00)	Cylinder 4 - Injector 2, failed MDP update (due to convergence criteria, or conditions not being met during the update).
+P02EE-19	Engine (0x00)	Cylinder 1 - Injector 0 Short Circuit HSD to LSD
+P02EF-19	Engine (0x00)	Cylinder 2 - Injector 3 Short Circuit HSD to LSD
+P02F0-19	Engine (0x00)	Cylinder 3 - Injector 1 Short Circuit HSD to LSD
+P02F1-19	Engine (0x00)	Cylinder 4 - Injector 2 Short Circuit HSD to LSD
+P0321-87	DCU (0x3D)	CAN bus - EEC1 signal - Engine Speed value out of range
+P0325-00	Engine (0x00)	Cylinders 1&2 - Accelerometer fault (signal/noise ratio too low in idle)
+P0330-00	Engine (0x00)	Cylinders 3&4 - Accelerometer fault (signal/noise ratio too low in idle)
+P0336-31	Engine (0x00)	Crank shaft sensor - signal gap lost
+P0336-85	Engine (0x00)	Crank shaft sensor - signal overspeed
+P0341-2F	Engine (0x00)	Cam shaft sensor - signal erratic response
+P0341-31	Engine (0x00)	Cam shaft sensor - signal lost (no Cam signal seen in 2 Crank rotations)
+P0341-85	Engine (0x00)	Cam shaft sensor - signal overspeed detected
+P0341-99	Engine (0x00)	Cam shaft sensor - signal last learnt value is outside of limits
+P0341-FD	Engine (0x00)	Cam shaft sensor - signal drift higher than threshold
+P0344-31	Engine (0x00)	Cam shaft sensor - signal missing (event within the expected window)
+P0350-02	DCU (0x3D)	Error monitoring for system protection based on ignition switch input
+P0371-66	Engine (0x00)	Crank shaft sensor - signal is too close to the previous one
+P0372-31	Engine (0x00)	Crank shaft sensor - signal elapsed time between trigger events is too high
+P0374-31	Engine (0x00)	Crank shaft sensor - signal lost (no CPS signal seen in 1 Cam rotation)
+P0380-13	Engine (0x00)	Glow Plug Relay - (12V supply to relay coil missing, relay coil or LSD from ECU is OC)
+P0381-86	Front Cluster (0x21)	Glow Plug/Heater Indicator Circuit – Signal Invalid
+P0381-86	Display (0x28)	Wait to Start - Data Invalid
+P0381-87	Front Cluster (0x21)	Glow Plug/Heater Indicator Circuit - Missing Message
+P0383-11	Engine (0x00)	Glow Plug Relay - Low side drive (LSD) detected as Short Circuit to Ground (SC2G)
+P0384-12	Engine (0x00)	Glow Plug Relay - Low side drive (LSD) detected as Short Circuit to Battery Voltage (SC2V)
+P0401-9C	Engine (0x00)	EGR High Pressure System - EGR low flow detected (Moderate)
+P0401-9D	Engine (0x00)	EGR High Pressure System - EGR low flow detected (Severe)
+P0403-00	Engine (0x00)	EGR High Pressure System - EGR valve position control fault - (position error >10% for >3s)
+P0403-08	Engine (0x00)	EGR valve H-bridge drive micro to device bus error
+P0403-11	Engine (0x00)	EGR valve H-bridge drive short circuit to ground on positive side
+P0403-12	Engine (0x00)	EGR valve H-bridge drive short circuit to battery on positive side
+P0403-13	Engine (0x00)	EGR valve H-bridge drive open circuit
+P0403-19	Engine (0x00)	EGR valve H-bridge drive over current on positive side
+P0403-1C	Engine (0x00)	EGR valve H-bridge drive supply voltage out of range
+P0403-71	Engine (0x00)	EGR High Pressure System - EGR valve Anti-stuck procedure has failed, the valve is stuck
+P0403-98	Engine (0x00)	EGR valve H-bridge drive temp >165°C
+P0405-11	Engine (0x00)	EGR valve H-bridge drive short circuit to ground on negative side
+P0406-12	Engine (0x00)	EGR valve H-bridge drive short circuit to battery on negative side
+P0406-19	Engine (0x00)	EGR valve H-bridge drive over current on negative side
+P0425-8F	Engine (0x00)	DOC In temperature sensor signal noise fault
+P0426-64	Engine (0x00)	DOC In temperature sensor signal plausibility fault
+P0427-00	Engine (0x00)	DOC In temperature sensor signal low fault - (Sensor or SC2G)
+P0428-00	Engine (0x00)	DOC In temperature sensor signal high fault - (Sensor or wiring SC2V / OC)
+P0460-7B	Display (0x28)	No Fuel
+P0461-1B	MECU (0x27)	Fuel Level Sensor Open (>= 205 Ohms)
+P046A-FA	Engine (0x00)	DOC In temperature sensor cross check fault, suspect sensor fitment location incorrect
+P046C-23	Engine (0x00)	EGR High Pressure System - EGR valve position feedback signal low error - (Valve, feedback sensor or SC2G)
+P046C-24	Engine (0x00)	EGR High Pressure System - EGR valve position feedback signal high error - (Valve, feedback sensor or SC2V)
+P0470-11	Engine (0x00)	Exhaust manifold pressure (P3) sensor - signal low fault - (Sensor or SC2G)
+P0471-12	Engine (0x00)	Exhaust manifold pressure (P3) sensor - signal high fault - (Sensor or SC2V)
+P0471-23	Engine (0x00)	Exhaust manifold pressure (P3) sensor - signal drift low fault (>20kPa below Atmospheric)
+P0471-24	Engine (0x00)	Exhaust manifold pressure (P3) sensor - signal drift high fault (>20kPa above Atmospheric)
+P0471-64	Engine (0x00)	Exhaust manifold pressure (P3) signal plausibility fault
+P0521-86	Front Cluster (0x21)	Engine Oil Pressure Sensor/Switch Range/Performance - Signal Invalid
+P0521-86	Display (0x28)	Engine Oil Pressure Low Lamp Command - Data Invalid
+P0521-87	Front Cluster (0x21)	Engine Oil Pressure Sensor/Switch Range/Performance - Missing Message
+P0524-FF	Engine (0x00)	Oil Pressure value has exceeded its calibrated low threshold - engine running
+P0545-11	Engine (0x00)	Turbine in temperature (T3) sensor - signal low fault (Sensor or SC2G)
+P0546-12	Engine (0x00)	Turbine in temperature (T3) sensor - signal high fault (Sensor or SC2V / OC)
+P055F-FF	Engine (0x00)	Oil Pressure value has exceeded its calibrated high threshold - engine running
+P0560-16	Engine (0x00)	Battery Voltage internal monitoring has detected below the threshold
+P0560-17	Engine (0x00)	Battery Voltage internal monitoring has detected above the threshold
+P0562-00	Engine (0x00)	Battery Voltage input is detected as below the threshold
+P0562-02	DCU (0x3D)	Low or High battery voltage supply to DCU
+P0562-16	MECU (0x27)	Supply Voltage Below Normal Operating Range [Less than 8V]
+P0562-16	DCU (0x3D)	Low battery voltage
+P0563-00	Engine (0x00)	Battery Voltage input is detected as above the threshold
+P0563-17	MECU (0x27)	Supply Voltage Above Normal Operating Range [>16V]
+P0563-17	DCU (0x3D)	High battery voltage
+P0602-00	Engine (0x00)	RAM corruption affecting Injector C2I data
+P0602-57	Engine (0x00)	ECU Production software not compatible with ECU hardware (Replace ECU for C1 sample)
+P0602-F1	Engine (0x00)	Injector C2I data not programmed
+P0602-F2	Engine (0x00)	Injector C2I data not programmed
+P0602-F3	Engine (0x00)	Injector C2I data not programmed
+P0602-F4	Engine (0x00)	Injector C2I data not programmed
+P0606-02	DCU (0x3D)	Peripheral monitoring error on DCU
+P060A-00	DCU (0x3D)	Monitoring error on DCU
+P060A-49	Engine (0x00)	Fault detected with C2MIO IC in ECU
+P060B-04	Engine (0x00)	ESM detected ADC fault
+P060B-49	Engine (0x00)	Analogue to digital converter inside ECU - Global for all sensor inputs
+P060C-00	DCU (0x3D)	DCU software reset performed
+P060C-41	DCU (0x3D)	DCU software reset performed
+P060C-94	DCU (0x3D)	DCU software reset performed
+P0610-46	Engine (0x00)	ECU Variant coding configuration fault - NVM Corrupted
+P0610-51	Engine (0x00)	ECU Variant coding configuration fault - Not programmed
+P0615-11	Engine (0x00)	Start Inhibit Relay - Low side drive (LSD) detected as Short Circuit to Ground (SC2G)
+P0615-12	Engine (0x00)	Start Inhibit Relay - Low side drive (LSD) detected as Short Circuit to Battery Voltage (SC2V)
+P0615-13	Engine (0x00)	Start Inhibit Relay - (12V supply to relay coil missing, relay coil or Low side drive from ECU is OC)
+P061B-00	Engine (0x00)	ESM Detected a Zero Torque Monitoring fault (Pulse detection at foot-off condition)
+P0627-13	Engine (0x00)	Fuel Lift Pump relay - (12V supply to relay coil missing, relay coil or LSD from ECU is OC)
+P0628-11	Engine (0x00)	Fuel Lift Pump relay - Low side drive (LSD) detected as Short Circuit to Ground (SC2G)
+P0629-12	Engine (0x00)	Fuel Lift Pump relay - Low side drive (LSD) detected as Short Circuit to Battery Voltage (SC2V)
+P062C-86	Front Cluster (0x21)	Vehicle Speed- Invalid Data Received
+P062C-86	MECU (0x27)	Vehicle Speed- Invalid Data Received
+P062C-87	Front Cluster (0x21)	Vehicle Speed- Missing Message
+P062C-87	MECU (0x27)	Vehicle Speed- Missing Message
+P062D-11	Engine (0x00)	Cylinders 1&4 - Injector Bank 0 fault, shorted to Ground (SC2G)
+P062D-12	Engine (0x00)	Cylinders 1&4 - Injector Bank 0 fault shorted to Battery (SC2VBATT)
+P062E-11	Engine (0x00)	Cylinders 2&3 - Injector Bank 1 fault shorted to Ground (SC2G)
+P062E-12	Engine (0x00)	Cylinders 2&3 - Injector Bank 1 fault shorted to Battery (SC2VBATT)
+P062F-49	Engine (0x00)	ECU non volatile memory fault
+P0630-46	Engine (0x00)	ECU Engine data plate information fault - NVM Corrupted
+P0630-51	Engine (0x00)	ECU Engine data plate information fault - Not programmed
+P0641-00	Engine (0x00)	ECU Internal 5V Supply 1 fault
+P0642-16	MECU (0x27)	Sensor Supply Voltage Below Normal Operating Range [Less than 4.5V]
+P0643-17	MECU (0x27)	Sensor Supply Voltage Above Normal Operating Range [More than 5.5V]
+P0651-00	Engine (0x00)	ECU Internal 5V Supply 2 fault
+P0654-86	Front Cluster (0x21)	Engine RPM Output Circuit - Signal Invalid
+P0654-86	MECU (0x27)	Engine Speed RPM - SPN190 value deemed invalid [>=Capped Value]
+P0654-86	Display (0x28)	Engine Speed Signal - Data Invalid
+P0654-87	Front Cluster (0x21)	Engine RPM Output Circuit - Missing Message
+P0654-87	MECU (0x27)	Engine RPM - PGN 0xF004 missing / SPN190 not available [>=0xFF00]
+P0658-14	DCU (0x3D)	Short circuit to ground of actuator relay 1
+P0659-12	DCU (0x3D)	Short circuit to battery of actuator relay 1
+P0685-00	Engine (0x00)	Main ECU Power hold relay unexpected low state
+P0685-71	Engine (0x00)	Main ECU Power hold relay stuck
+P0697-00	Engine (0x00)	ECU Internal 5V Supply 3 fault
+P06A3-00	Engine (0x00)	ECU Internal 5V Supply 4 fault
+P06A6-00	DCU (0x3D)	Sensor supply 1 monitoring error through DCU
+P06A7-00	DCU (0x3D)	DCU memory read error
+P0710-22	Display (0x28)	Transmission Oil Over High
+P0720-13	Transmission (0x03)	Sensor not present, failure in supply or short to ground
+P0720-86	MECU (0x27)	Output Speed Sensor Circuit - Signal Invalid
+P0720-87	MECU (0x27)	Output Speed Sensor Circuit - Missing Message
+P0721-12	MECU (0x27)	Speed sensor - short to battery
+P0721-16	Transmission (0x03)	Speed sensor signal below voltage
+P0721-16	MECU (0x27)	Speed sensor signal below voltage
+P0721-17	Transmission (0x03)	Speed sensor signal above voltage
+P0721-29	MECU (0x27)	Speed sensor signal invalid
+P0725-13	Transmission (0x03)	Engine speed sensor signal open circuit
+P0726-16	Transmission (0x03)	Engine speed sensor Out of range. Shorted to low source
+P0726-17	Transmission (0x03)	Engine speed sensor Short circuit to supply
+P0727-08	Transmission (0x03)	Engine speed sensor CAN data unavailable
+P081D-29	MECU (0x27)	Direction Selection Switch - Signal Disagreement
+P0868-21	Display (0x28)	Transmission Fluid Pressure Low
+P0934-16	MECU (0x27)	Pressure Sensor Voltage Below Normal Operating Range [Less than 0.25V]
+P0935-17	MECU (0x27)	Pressure Sensor Voltage Above Normal Operating Range [More than 4.75V]
+P1036-86	Display (0x28)	Auto Idle Status - Data Invalid
+P1040-86	MECU (0x27)	Forward Switch - Data Invalid
+P1040-87	MECU (0x27)	Forward Switch - Missing Message
+P1041-86	MECU (0x27)	Reverse Switch - Data Invalid
+P1041-87	MECU (0x27)	Reverse Switch - Missing Message
+P1118-86	MECU (0x27)	Eng OK to Stop - Data Invalid
+P1118-87	MECU (0x27)	Eng OK to Stop - Missing Message
+P1119-86	MECU (0x27)	Rotary Button 6 Status - Data Invalid
+P1119-87	MECU (0x27)	Rotary Button 6 Status - Missing Message
+P111A-86	MECU (0x27)	Front Worklights Status - Data Invalid
+P111A-87	MECU (0x27)	Front Worklights Status - Missing Message
+P111B-86	MECU (0x27)	Rear Worklights Status - Data Invalid
+P111B-87	MECU (0x27)	Rear Worklights Status - Missing Message
+P111C-86	MECU (0x27)	Direction Indicator Telltale Status - Data Invalid
+P111C-87	MECU (0x27)	Direction Indicator Telltale Status - Missing Message
+P111D-86	MECU (0x27)	4WD Switch Status - Data Invalid
+P111D-87	MECU (0x27)	4WD Switch Status - Missing Message
+P111F-86	MECU (0x27)	DPF Active Forced Status - Data Invalid
+P111F-87	MECU (0x27)	DPF Active Forced Status - Missing Message
+P1120-86	Transmission (0x03)	Throttle Lock Status invalid
+P1120-87	Transmission (0x03)	Throttle Lock Status missing
+P1122-86	Display (0x28)	HEST Lamp Data - Data Invalid
+P1123-86	Display (0x28)	DPF Active Regen Status - Data Invalid
+P1123-87	MECU (0x27)	DPF Active Regen Status - Missing Message
+P1124-86	MECU (0x27)	DPF Status - Data Invalid
+P1124-86	Display (0x28)	DPF Active Status - Data Invalid
+P1124-87	MECU (0x27)	DPF Status - Missing Message
+P1125-86	MECU (0x27)	DPF Active Regen Inhibit Switch - Data Invalid
+P1125-86	Display (0x28)	DPF Active Regen Inhibited Status - Data Invalid
+P1125-87	MECU (0x27)	DPF Active Regen Inhibit Switch - Missing Message
+P1128-86	Display (0x28)	Engine Red Stop Lamp Command - Data Invalid
+P1129-86	MECU (0x27)	Gauge Backlight Status - Data Invalid
+P1129-86	Display (0x28)	Road Lamp Status - Data Invalid
+P1129-87	MECU (0x27)	Gauge Backlight Status - Missing Message
+P112A-86	Display (0x28)	Air Filter Blocked - Data Invalid
+P112B-86	Display (0x28)	Trans Oil Temp Switch Status - Data Invalid
+P112C-86	Display (0x28)	Alternator Charging Status - Data Invalid
+P112D-86	Display (0x28)	Trans Oil Pressure Switch Status - Data Invalid
+P112E-86	Display (0x28)	Coolant Level Switch Status - Data Invalid
+P112F-86	Display (0x28)	Washer Fluid Level Switch Status - Data Invalid
+P1130-49	Engine (0x00)	CAN MAF Sensor - Differential Pressure Sensor defect
+P1131-49	Engine (0x00)	CAN MAF Sensor - Absolute Pressure Sensor defect
+P1132-49	Engine (0x00)	CAN MAF Sensor - Temperature Sensor defect
+P1133-00	Engine (0x00)	CAN MAF Sensor - Internal temperature >120°C
+P1134-98	Engine (0x00)	CAN MAF Sensor - Internal temperature >125°C
+P1135-00	Engine (0x00)	CAN MAF Sensor - Inlet Air temp >230°C
+P1136-98	Engine (0x00)	CAN MAF Sensor - Inlet Air temp >250°C
+P1137-00	Engine (0x00)	Differential pressure SENT sensor - Signal path error, Built-In-Self-Test (BIST)
+P1138-00	Engine (0x00)	Differential pressure SENT sensor - Diode signal error (bond defect)
+P1139-00	Engine (0x00)	Differential pressure SENT sensor - Element error (bond defect, etc.)
+P113A-00	Engine (0x00)	Differential pressure SENT sensor - Signal processing and initialisation error (self-checks)
+P113B-11	Engine (0x00)	Differential pressure SENT sensor - Undervoltage detection <4.0V
+P1141-47	Engine (0x00)	Engine Safety Monitor - Watchdog failure
+P1142-00	Engine (0x00)	EGR High Pressure System - EGR valve first close hard stop learning out of range
+P1144-00	Engine (0x00)	EGR High Pressure System - EGR valve close hard stop long deviation fault
+P1145-00	Engine (0x00)	EGR High Pressure System - EGR valve close hard stop short deviation fault
+P1148-00	Engine (0x00)	Intake Throttle Actuator - Throttle valve first close hard stop learning out of range
+P1149-00	Engine (0x00)	Intake Throttle Actuator - Throttle valve first open hard stop learning out of range
+P114A-00	Engine (0x00)	Intake Throttle Actuator - Throttle valve close hard stop long deviation fault
+P114B-00	Engine (0x00)	Intake Throttle Actuator - Throttle valve close hard stop short deviation fault
+P114C-00	Engine (0x00)	Intake Throttle Actuator - Throttle valve open hard stop long deviation fault
+P114D-00	Engine (0x00)	Intake Throttle Actuator - Throttle valve open hard stop short deviation fault
+P114E-00	Engine (0x00)	Intake Throttle Actuator - Throttle valve Anti-stuck procedure count exceeded calibrateable limit
+P1156-00	Engine (0x00)	Turbo High Pressure System - Turbo valve Anti-stuck procedure count exceeded calibrateable limit
+P1157-00	Engine (0x00)	Turbo High Pressure System - Turbo valve first close hard stop learning out of range
+P1159-00	Engine (0x00)	Turbo High Pressure System - Turbo valve close hard stop long deviation fault
+P115A-00	Engine (0x00)	Turbo High Pressure System - Turbo valve close hard stop short deviation fault
+P1160-00	Engine (0x00)	EGR High Pressure System - EGR valve Anti-stuck procedure count exceeded calibrateable limit
+P1164-85	Engine (0x00)	Post Injection fuel quantity high since last successful regen - (Severe warning, Manual regen required)
+P1165-66	Engine (0x00)	Post Injection fuel quantity high since last oil change - (Moderate warning, Work Machine harder)
+P1166-85	Engine (0x00)	Post Injection fuel quantity high since last oil change - (Severe warning, Replace Engine Oil & Filter)
+P116A-49	Engine (0x00)	Internal Control Module Monitoring Processor Group_0
+P116B-49	Engine (0x00)	Internal Control Module Monitoring Processor Group_1
+P116C-49	Engine (0x00)	Internal Control Module Monitoring Processor Group_2
+P116D-49	Engine (0x00)	Internal Control Module Monitoring Processor Group_5
+P116E-49	Engine (0x00)	Internal Control Module Monitoring Processor Group_6
+P116F-49	Engine (0x00)	Internal Control Module Monitoring Processor Group_7
+P1170-00	Engine (0x00)	Exhaust temp Range switching in ECU is not working
+P1171-00	Engine (0x00)	Unable to configure internal power supply
+P1172-00	Engine (0x00)	ECU power supply thermal fault
+P1173-00	Engine (0x00)	ECU internal power supply fault
+P1174-00	Engine (0x00)	ECU core supply issue
+P1194-00	Engine (0x00)	ESM Detected Clock Monitoring fault
+P1195-00	Engine (0x00)	ESM Function Safety Monitoring fault detected
+P1196-00	Engine (0x00)	ESM Level-2 Prime Fault Detected
+P1197-00	Engine (0x00)	ESM L2 QM scheduling monitoring fault soft
+P1198-00	Engine (0x00)	ESM Lock Monitoring Fault Detected
+P1199-00	Engine (0x00)	ESM Memory Integrity configuration fault
+P119A-00	Engine (0x00)	ESM MIC flash fault (MIC = Memory Integrity-test Config)
+P119B-00	Engine (0x00)	ESM memory protection fault
+P119C-00	Engine (0x00)	ESM Pulse check fault
+P119D-00	Engine (0x00)	ESM Pulse comparison fault
+P119E-00	Engine (0x00)	ESM scheduler monitoring fault
+P119F-00	Engine (0x00)	ESM SOP test OUTEN fault (SOP = Shut off path) - Outen signal will disable PWM command in case of ESM failure
+P11A0-00	Engine (0x00)	ESM SOP CAN fault
+P11A1-00	Engine (0x00)	ESM SOP test FC fault
+P11A2-00	Engine (0x00)	ESM SOP fuel pump fault
+P11A3-00	Engine (0x00)	ESM SOP test MM fault
+P11A4-00	Engine (0x00)	ESM SOP test on starter motor fault
+P11A6-00	Engine (0x00)	ESM reset monitoring fault
+P11A7-00	Engine (0x00)	ESM Detected incorrect calculation of Engine speed
+P1209-85	Engine (0x00)	CAN fault detected - TSC1 P32 Control Purpose (All Speed Governor) error too many messages received
+P1209-86	Engine (0x00)	CAN fault detected - TSC1 P32 Control Purpose (All Speed Governor) error with either (range, checksum, counter)
+P129B-00	Engine (0x00)	ESM Injector Trim MDP Fault - MDP Correction High Failure
+P130A-00	Engine (0x00)	No MDP update has occurred in fuelling zone 1 - environmental entry conditions not being satisfied
+P130B-00	Engine (0x00)	No MDP update has occurred in fuelling zone 2 - environmental entry conditions not being satisfied
+P130C-00	Engine (0x00)	No MDP update has occurred in fuelling zone 3 - environmental entry conditions not being satisfied
+P1460-86	Display (0x28)	Fuel Level - Data Invalid
+P1509-85	Engine (0x00)	CAN fault detected - TSC1 P1 Control Purpose (Idle Speed Governor) error too many messages received
+P1509-86	Engine (0x00)	CAN fault detected - TSC1 P1 Control Purpose (Idle Speed Governor) error with either (range, checksum, counter)
+P1560-00	Engine (0x00)	ECU External Voltage Diagnostics fault (ECU DCM-7.24)
+P157F-00	Engine (0x00)	ESM detected fault with Battery Voltage
+P1604-00	Engine (0x00)	ESM Detected ECU memory integrity fault (RAM integrity)
+P160A-00	Engine (0x00)	Used only for development
+P160D-00	Engine (0x00)	ESM foot pedal fault
+P1623-00	Engine (0x00)	ESM Monitoring Module has identified several errors and disabled the Fuel Injectors
+P1625-00	Engine (0x00)	ESM Detected a Background Flow Check failure
+P1640-00	Engine (0x00)	ESM Detected a Bad Response From the Monitoring Module
+P1687-12	MECU (0x27)	Power Management System - Wake Up Input Shorted to High Source
+P168B-35	MECU (0x27)	Power Management System - Wake Up Input De-Energized Performance - Too Late
+P16D2-00	Engine (0x00)	ESM Detected an error after resets in Reduced torque mode
+P16D6-00	Engine (0x00)	ESM Detected a difference between actual and calculated Engine speed
+P1700-01	Transmission (0x03)	Gear selector logical error
+P1700-86	MECU (0x27)	Transmission Selected Gear - Signal Invalid
+P1700-87	MECU (0x27)	Transmission Selected Gear - Missing Message
+P1701-09	Transmission (0x03)	Column switch electrical fault
+P1702-09	Transmission (0x03)	Joystick electrical fault
+P1703-09	Transmission (0x03)	Hand brake switch fault
+P1704-09	Transmission (0x03)	Foot brake pressure switch fault
+P1705-01	Transmission (0x03)	T solenoid electrical fault
+P1706-01	Transmission (0x03)	W solenoid electrical fault
+P1707-01	Transmission (0x03)	U solenoid electrical fault
+P1708-01	Transmission (0x03)	V solenoid electrical fault
+P1709-01	Transmission (0x03)	X solenoid electrical fault
+P170A-01	Transmission (0x03)	Y solenoid electrical fault
+P170B-01	Transmission (0x03)	LUC solenoid electrical fault
+P170B-86	MECU (0x27)	Torque Convertor Lock Up - Signal Invalid
+P170B-87	MECU (0x27)	Torque Convertor Lock Up - Missing Message
+P170C-01	Transmission (0x03)	Neutral start electrical fault
+P170D-01	Transmission (0x03)	Reverse lamp electrical fault
+P170E-01	Transmission (0x03)	Z solenoid electrical fault
+P170F-01	Transmission (0x03)	4WD solenoid electrical fault
+P170F-13	MECU (0x27)	2WD Solenoid Circuit - Circuit Open
+P170F-16	MECU (0x27)	2WD Solenoid Circuit - Shorted To Low Source [Ground]
+P170F-17	MECU (0x27)	2WD Solenoid Circuit - Shorted to High Source [Vbatt]
+P1710-01	Transmission (0x03)	Driver indicator electrical fault
+P1711-01	Transmission (0x03)	ECU buffered speed signal electrical fault
+P1712-01	Transmission (0x03)	Low oil pressure lamp electrical fault
+P1713-01	Transmission (0x03)	Kickdown/pressure electrical fault
+P1714-05	Transmission (0x03)	No setup file - blank ECU
+P1714-29	MECU (0x27)	Gearbox Type Undefined in MECU
+P1715-07	Transmission (0x03)	Oil temp is too high
+P1716-08	Transmission (0x03)	CAN data unavailable
+P1716-86	MECU (0x27)	Engine Load Percent - SPN92 value deemed invalid
+P1716-87	MECU (0x27)	Engine Load Percent - PGN 0xF003 missing / SPN92 not available [=0xFF]
+P1717-08	Transmission (0x03)	CAN data unavailable
+P171D-86	MECU (0x27)	Transmission Current Gear - Signal Invalid
+P171D-87	MECU (0x27)	Transmission Current Gear - Missing Message
+P1721-62	MECU (0x27)	Road Speed Disagreement
+P1721-68	MECU (0x27)	Road Speed Control - System Fault Active
+P17E0-86	MECU (0x27)	Speed Sensor Frequency - Data Invalid
+P17E0-87	MECU (0x27)	Speed Sensor Frequency - Missing Message
+P17E1-86	MECU (0x27)	Speed Sensor Operational Mode - Data Invalid
+P17E1-87	MECU (0x27)	Speed Sensor Operational Mode - Missing Message
+P17E2-86	MECU (0x27)	Speed Sensor Pulse Counter - Data Invalid
+P17E2-87	MECU (0x27)	Speed Sensor Pulse Counter - Missing Message
+P17E3-86	MECU (0x27)	Speed Sensor Forward Direction - Data Invalid
+P17E3-87	MECU (0x27)	Speed Sensor Forward Direction - Missing Message
+P17E4-86	MECU (0x27)	Speed Sensor Reverse Direction - Data Invalid
+P17E4-87	MECU (0x27)	Speed Sensor Reverse Direction - Missing Message
+P1893-29	Front Cluster (0x21)	Transmission Current Gear Data - Missing Message
+P1945-29	MECU (0x27)	Hydraulic Type Undefined in MECU
+P2000-00	DCU (0x3D)	SCR Conversion efficiency is below the threshold (Could be due to tampering if Dosing Module removed)
+P2000-02	DCU (0x3D)	SCR Conversion efficiency is below the threshold (Suspect NOx sensor fitment location incorrect, possibly swapped)
+P2000-04	DCU (0x3D)	SCR Conversion efficiency is below the threshold (range 3 - after DEF refill)
+P2000-06	DCU (0x3D)	SCR Conversion efficiency is below the threshold (Could be due to tampering if Dosing Module removed)
+P202A-13	DCU (0x3D)	Error for open load of DEF Tank heater actuator powerstage
+P202B-14	DCU (0x3D)	Error for short to ground of DEF Tank heater actuator powerstage
+P202C-15	DCU (0x3D)	Error for short to battery of DEF Tank heater actuator powerstage
+P202E-00	DCU (0x3D)	Error on dosing valve short circuit
+P202E-02	DCU (0x3D)	Error on dosing valve plausibility
+P202E-12	DCU (0x3D)	Error on dosing valve short circuit to battery
+P202E-13	DCU (0x3D)	Error on dosing valve short circuit to battery on high side or open load
+P202E-14	DCU (0x3D)	Error on dosing valve short to ground or open circuit
+P202E-4B	DCU (0x3D)	Error on dosing valve driver over temperature
+P2032-11	Engine (0x00)	DPF In temperature sensor signal low fault - (Sensor or SC2G)
+P2033-12	Engine (0x00)	DPF In temperature sensor signal high fault - (Sensor or SC2V / OC)
+P203A-86	Display (0x28)	DEF Level - Data Invalid
+P203A-87	Display (0x28)	Lost Communication with After Treatment ECU
+P203B-00	DCU (0x3D)	Tank level signal error
+P203B-14	DCU (0x3D)	Diesel Exhaust Fluid Level sensor short circuit to ground detected by the Tank head unit
+P203B-15	DCU (0x3D)	Diesel Exhaust Fluid Level sensor open circuit or shorted high detected by the Tank head unit
+P203B-22	DCU (0x3D)	Diesel Exhaust Fluid Level physical signal above maximum limit detected by Tank head unit
+P203B-81	DCU (0x3D)	CAN bus - A1DEFI message from Tank head unit - Incorrect data length
+P203B-86	DCU (0x3D)	CAN bus - AT1T1I signal - Diesel Exhaust Fluid Tank Level value out of range
+P203B-87	DCU (0x3D)	CAN bus - A1DEFI message from Tank head unit - Time out
+P203F-21	DCU (0x3D)	Diesel Exhaust Fluid Level physical signal below minimum limit detected by Tank head unit
+P203F-7B	Display (0x28)	DEF Critically Low
+P203F-7B	DCU (0x3D)	DEF Tank level low and empty
+P2043-81	DCU (0x3D)	CAN bus - AT1T1I message from Tank head unit - Incorrect data length
+P2043-86	DCU (0x3D)	CAN bus - A1DEFI signal - Diesel Exhaust Fluid temperature 2 value out of range
+P2043-87	DCU (0x3D)	CAN bus - AT1T1I message from Tank head unit - Time out
+P204B-00	DCU (0x3D)	Error while monitoring the stabilisation of pressure
+P204B-02	DCU (0x3D)	Error on pressure line & dosing valve while monitoring for blockage
+P204B-16	DCU (0x3D)	Measured value of pressure sensor below the tolerable limit
+P204B-17	DCU (0x3D)	Measured value of pressure sensor above the tolerable limit
+P204B-26	DCU (0x3D)	Error on rate of pressure reduction
+P204B-29	DCU (0x3D)	Error on pressure line while monitoring for blockage
+P204B-61	DCU (0x3D)	Error while monitoring of pressure buildup
+P204C-16	DCU (0x3D)	Pump pressure signal below the minimum voltage limit
+P204C-21	DCU (0x3D)	Error for pump pressure physical signal below lower limit
+P204D-17	DCU (0x3D)	Pump pressure signal above the maximum voltage limit
+P204F-06	DCU (0x3D)	Error to detect the clogged filter
+P204F-7A	DCU (0x3D)	Error to detect leakage during no dose
+P204F-9A	Engine (0x00)	Inducement Status - Repeat Offence Active
+P205B-00	DCU (0x3D)	Error to indicate over heating of DEF Tank
+P205B-06	DCU (0x3D)	Error in increase of DEF Tank temperature
+P205B-23	DCU (0x3D)	Error on Tank temperature sensor plausibility below minimum threshold
+P205B-24	DCU (0x3D)	Error on Tank temperature sensor plausibility exceeds maximum threshold
+P205C-16	DCU (0x3D)	DEF Tank temperature signal voltage below minimum limit
+P205D-17	DCU (0x3D)	DEF Tank temperature signal voltage above maximum limit
+P205E-81	DCU (0x3D)	Error with DEF Tank temperature signal via CAN
+P205E-87	DCU (0x3D)	CAN bus - AT1T1I signal - Diesel Exhaust Fluid Tank temperature value out of range
+P207F-86	DCU (0x3D)	CAN bus - A1DEFI signal - Diesel Exhaust Fluid concentration value out of range
+P207F-87	DCU (0x3D)	Diesel Exhaust Fluid property error detected by the Tank head unit
+P2084-64	Engine (0x00)	DPF In temperature sensor signal plausibility fault
+P2084-8F	Engine (0x00)	DPF In temperature sensor signal noise fault
+P208A-13	DCU (0x3D)	Error for open load of supply module pump motor
+P208B-02	DCU (0x3D)	Error on supply module pump speed permanent deviation
+P208B-21	DCU (0x3D)	Supply module internal duty cycle below min range
+P208B-22	DCU (0x3D)	Supply module internal duty cycle in invalid range
+P208B-4B	DCU (0x3D)	Error for over temperature of supply module pump motor
+P208B-84	DCU (0x3D)	Supply module motor speed duty cycle below minimum range
+P208B-85	DCU (0x3D)	Supply module motor speed duty cycle above maximum range
+P208C-14	DCU (0x3D)	Error for short circuit to ground of supply module pump motor
+P208D-13	DCU (0x3D)	Error for short circuit to battery of supply module pump motor
+P209F-4B	DCU (0x3D)	Error for over temperature of DEF Tank heater actuator powerstage
+P20A0-13	DCU (0x3D)	Error for open load of backflow pump actuator powerstage
+P20A1-4B	DCU (0x3D)	Error for over temperature of backflow pump actuator powerstage
+P20A2-14	DCU (0x3D)	Error for short to ground of backflow pump actuator powerstage
+P20A3-13	DCU (0x3D)	Error for short to battery of backflow pump actuator powerstage
+P20AD-06	DCU (0x3D)	Error on supply module temperature
+P20AD-21	DCU (0x3D)	Supply module temperature duty cycle below minimum range
+P20AD-22	DCU (0x3D)	Supply module temperature duty cycle above maximum range
+P20AD-92	DCU (0x3D)	Error on supply module temperature cold start
+P20B5-13	DCU (0x3D)	Error for open load of supply module heater actuator powerstage
+P20B6-21	DCU (0x3D)	Supply module heater temperature duty cycle below minimum range
+P20B6-22	DCU (0x3D)	Supply module heater temperature duty cycle above maximum range
+P20B6-4B	DCU (0x3D)	Error for over temperature of supply module heater actuator powerstage
+P20B8-15	DCU (0x3D)	Error for short to battery of supply module heater actuator powerstage
+P20B9-00	DCU (0x3D)	Error for open load on heater relay of backflow line
+P20B9-13	DCU (0x3D)	Error for open load of DEF backflow line heater actuator powerstage
+P20BA-4B	DCU (0x3D)	Error for over temperature of DEF backflow line heater actuator powerstage
+P20BB-00	DCU (0x3D)	Error for short to ground or open load on heater relay of backflow line
+P20BB-14	DCU (0x3D)	Error for short to ground of DEF backflow line heater actuator powerstage
+P20BC-15	DCU (0x3D)	Error for short to battery of DEF backflow line heater actuator powerstage
+P20BD-00	DCU (0x3D)	Error for open load on heater relay of pressure line
+P20BD-13	DCU (0x3D)	Error for open load on heater relay of pressure line
+P20BE-00	DCU (0x3D)	Error on supply module heater
+P20BE-02	DCU (0x3D)	Error on supply module heater temperature sensor
+P20BE-13	DCU (0x3D)	Error on heater relays for short to battery
+P20BE-4B	DCU (0x3D)	Error for over temperature of DEF pressure line heater actuator powerstage
+P20BE-93	DCU (0x3D)	Error on pressure line to perform afterrun
+P20BF-00	DCU (0x3D)	Error for short to ground or open load on heater relay of pressure line
+P20BF-14	DCU (0x3D)	Error for short to ground of DEF pressure line heater actuator powerstage
+P20C0-15	DCU (0x3D)	Error for short to battery of DEF pressure line heater actuator powerstage
+P20C1-00	DCU (0x3D)	Error for open load on heater relay of suction line
+P20C1-13	DCU (0x3D)	Error for open load of DEF suction line heater actuator powerstage
+P20C2-4B	DCU (0x3D)	Error for over temperature of DEF suction line heater actuator powerstage
+P20C3-00	DCU (0x3D)	Error for short to ground or open load on heater relay of suction line
+P20C3-14	DCU (0x3D)	Error for short to ground of DEF suction line heater actuator powerstage
+P20C4-15	DCU (0x3D)	Error for short to battery of DEF suction line heater actuator powerstage
+P20E2-FA	Engine (0x00)	DPF In temperature sensor cross check fault, suspect sensor fitment location incorrect
+P20E3-FA	Engine (0x00)	DPF Out temperature sensor cross check fault, suspect sensor fitment location incorrect
+P20E8-84	DCU (0x3D)	Under pressure error in metering control state
+P20E9-00	DCU (0x3D)	Over pressure error regardless of supply module state
+P20E9-85	DCU (0x3D)	Over pressure error in metering control state
+P20EA-72	DCU (0x3D)	DCU relay early opening
+P20EB-71	DCU (0x3D)	DCU relay stuck
+P2100-08	Engine (0x00)	Intake Throttle H-bridge drive micro to device bus error
+P2100-11	Engine (0x00)	Intake Throttle H-bridge drive short circuit to Ground on positive side
+P2100-12	Engine (0x00)	Intake Throttle H-bridge drive short circuit to Battery on positive side
+P2100-13	Engine (0x00)	Intake Throttle H-bridge drive open circuit
+P2100-19	Engine (0x00)	Intake Throttle H-bridge drive over current on positive side
+P2100-1C	Engine (0x00)	Intake Throttle H-bridge drive supply voltage out of range
+P2100-98	Engine (0x00)	Intake Throttle H-bridge drive temp >165°C
+P2101-00	Engine (0x00)	Intake Throttle Actuator - Throttle valve position control fault - (position error >100% for >1s)
+P2101-29	MECU (0x27)	Pedal Input Delay Undefined in MECU
+P2101-71	Engine (0x00)	Intake Throttle Actuator - Throttle valve Anti-stuck procedure has failed, the valve is stuck
+P2101-87	MECU (0x27)	Foot Pedal Input - Missing Message
+P2102-11	Engine (0x00)	Intake Throttle H-bridge drive short circuit to Ground on negative side
+P2103-12	Engine (0x00)	Intake Throttle H-bridge drive short circuit to Battery on negative side
+P2103-19	Engine (0x00)	Intake Throttle H-bridge drive over current on negative side
+P2120-86	MECU (0x27)	Hand Throttle Percent - SPN974 value deemed invalid
+P2120-87	MECU (0x27)	Hand Throttle Percent - PGN 0xF003 missing / SPN974 not available [=0xFF]
+P2122-11	Engine (0x00)	Hand Throttle signal track 1 low fault - (Sensor or 5VREF/Signal SC2G / OC)
+P2123-12	Engine (0x00)	Hand Throttle signal track 1 high fault - (Sensor or 5VREF/Signal SC2V / Ground OC)
+P2127-11	Engine (0x00)	Hand Throttle signal track 2 low fault - (Sensor or 5VREF/Signal SC2G / OC)
+P2128-12	Engine (0x00)	Hand Throttle signal track 2 high fault - (Sensor or 5VREF/Signal SC2V / Ground OC)
+P2135-FA	Engine (0x00)	Foot Pedal Correlation track 1 over track 2 fault detected (>7% difference)
+P2138-FA	Engine (0x00)	Hand Throttle Correlation track 1 over track 2 fault detected (>7% difference)
+P2146-8F	Engine (0x00)	Injector boost voltage noisy, fuelling and/or timing inaccuracy
+P2147-00	Engine (0x00)	Injector boost voltage low, fuelling and/or timing inaccuracy
+P2148-00	Engine (0x00)	Injector boost voltage high, fuelling and/or timing inaccuracy
+P218B-F7	Engine (0x00)	Hand Throttle signal fault set (triggers limp home mode)
+P218C-F8	Engine (0x00)	Hand Throttle signal fault set (triggers reduced torque mode)
+P219D-13	DCU (0x3D)	Error for open load of DEF heater relay actuator powerstage
+P219D-4B	DCU (0x3D)	Error for over temperature of DEF heater relay actuator powerstage
+P219E-13	DCU (0x3D)	Error for short to battery of DEF heater relay actuator powerstage
+P219F-14	DCU (0x3D)	Error for short to ground of DEF heater relay actuator powerstage
+P21A9-12	DCU (0x3D)	Short circuit to battery of actuator relay 4 (Supply Module heater supply)
+P21AB-14	DCU (0x3D)	Short circuit to ground of actuator relay 4 (Supply Module heater supply)
+P2200-00	DCU (0x3D)	Upstream NOx sensor wire diagnosis-error in voltage supply
+P2200-02	DCU (0x3D)	Upstream NOx sensor short circuit to gnd or batt
+P2200-13	DCU (0x3D)	Upstream NOx sensor open circuit
+P2201-00	DCU (0x3D)	Downstream NOx sensor wire diagnosis-error in voltage supply
+P2201-13	DCU (0x3D)	Downstream NOx sensor open circuit
+P2201-1C	DCU (0x3D)	Downstream NOx sensor short circuit to gnd or batt
+P2208-00	DCU (0x3D)	Downstream NOx sensor heater not available
+P2208-02	DCU (0x3D)	Downstream NOx sensor heater not heated quickly
+P2209-00	DCU (0x3D)	Upstream NOx sensor heater not available
+P2209-02	DCU (0x3D)	Upstream NOx sensor heater not heated quickly
+P2226-02	Engine (0x00)	Digital Barometric pressure sensor failure
+P2226-04	Engine (0x00)	Digital Barometric pressure sensor serial peripheral interface failure
+P2227-28	Engine (0x00)	Digital Barometric pressure sensor signal out of range
+P2227-8F	Engine (0x00)	Atmosp pressure sensor signal noise fault
+P2227-FA	Engine (0x00)	Atmosp pressure sensor crosscheck fault
+P2228-11	Engine (0x00)	Atmosp pressure sensor signal low fault
+P2229-12	Engine (0x00)	Atmosp pressure sensor signal high fault
+P2265-86	Front Cluster (0x21)	Water in fuel - SPN97 out of valid range (inc error value)
+P2265-86	Display (0x28)	Water in Fuel - Data Invalid
+P2265-87	Front Cluster (0x21)	Water in Fuel Sensor Circuit Range/Performance - Missing Message
+P2266-11	Engine (0x00)	Water in fuel sensor feedback signal SC2G
+P2267-12	Engine (0x00)	Water in fuel sensor feedback signal SC2VBAT or OC
+P2269-00	Engine (0x00)	Water in fuel detected from any source
+P2269-64	Engine (0x00)	Water in fuel sensor signal plausibility 1 or 2 (measured voltage not relevant)
+P2280-22	Front Cluster (0x21)	Air Filter Blocked input active
+P2280-22	Display (0x28)	Engine Air Filter Blocked
+P2280-29	Front Cluster (0x21)	Air Flow Restriction/Air Leak Between Air Filter and MAF - Signal Invalid
+P2413-81	DCU (0x3D)	CAN bus - PROSCR14 message - Incorrect data length
+P2413-86	DCU (0x3D)	CAN bus - EEC3 signal - Exhaust gas mass flow value out of range
+P2413-87	DCU (0x3D)	CAN bus - PROSCR14 message - Time out or EGR Impeded fault data
+P2428-00	Engine (0x00)	Turbine in temperature sensor signal over temperature (>800°C for longer than 10s or >850°C for longer than 5s)
+P2428-17	DCU (0x3D)	Exhaust catalyst temperature (DPF In temp sensor) temperature above maximum limit (Received from the ECU via CAN)
+P242B-00	DCU (0x3D)	Error on SCR catalyst upstream temperature sensor static plausibility
+P242B-16	DCU (0x3D)	Error on catalyst temperature sensor plausibility below min threshold
+P242B-17	DCU (0x3D)	Error on catalyst temperature sensor plausibility above max threshold
+P242B-23	DCU (0x3D)	Exhaust catalyst temperature (DPF In temp sensor) temperature below minimum limit (Received from the ECU via CAN)
+P242B-64	Engine (0x00)	DPF Out temperature sensor signal plausibility fault
+P242B-8F	Engine (0x00)	DPF Out temperature sensor signal noise fault
+P242C-00	Engine (0x00)	DPF Out temperature sensor signal low fault - (Sensor or SC2G)
+P242C-16	DCU (0x3D)	Exhaust catalyst temperature T4 voltage signal below minimum limit (Not applicable, sensor hardwired into the ECU sent to DCU via CAN)
+P242D-00	Engine (0x00)	DPF Out temperature sensor signal high fault - (Sensor or SC2V / OC)
+P242D-17	DCU (0x3D)	Exhaust catalyst temperature T4 voltage signal above maximum limit (Not applicable, sensor hardwired into the ECU sent to DCU via CAN)
+P242F-65	Engine (0x00)	Diesel Particulate Filter - Ash learn frequency fault
+P242F-97	Engine (0x00)	Diesel Particulate Filter Restriction - Max Ash accumulation reached
+P244A-93	Engine (0x00)	DPF detected as empty (substrate removed)
+P244B-00	Engine (0x00)	Differential pressure SENT sensor - Signal too high (more than 10% of range)
+P244B-12	Engine (0x00)	Differential pressure SENT sensor - Signal input too high (ADC overflow)
+P244C-00	Engine (0x00)	Differential pressure SENT sensor - Signal too low (more than 10% of range)
+P244C-11	Engine (0x00)	Differential pressure SENT sensor - Signal input too low (ADC overflow)
+P2453-64	Engine (0x00)	DPF Delta pressure sensor signal plausibility fault detected
+P2453-87	Engine (0x00)	Differential pressure SENT sensor - Sensor disconnected or wiring OC
+P2453-95	Engine (0x00)	DPF Delta pressure sensor signal plausibility fault detected - (DPF hoses to DP sensor crossed)
+P2453-97	Engine (0x00)	DPF Delta pressure sensor signal plausibility fault detected - (DPF hoses to DP sensor blocked)
+P2453-99	Engine (0x00)	DPF Delta Pressure sensor offset deviation fault
+P2459-00	Engine (0x00)	DPF regeneration fault. Set if regens are too frequent
+P2459-65	Engine (0x00)	Second threshold time since last DPF regeneration is elapsed
+P2459-7A	Engine (0x00)	Diesel Particulate Filter Regeneration Frequency: Oil Dilution Protection
+P2459-85	Engine (0x00)	DPF number of incomplete regenerations - (Severe warning, Manual regen required)
+P2463-00	Engine (0x00)	DPF detected as being pre-plugged from DP sensor
+P2463-06	Engine (0x00)	DPF detected as being pre-plugged from model-based calibration
+P246C-00	Engine (0x00)	DPF detected as being plugged from DP sensor
+P246C-06	Engine (0x00)	DPF detected as being plugged from the model-based calibration
+P250F-21	Display (0x28)	Engine Oil Level Low
+P250F-86	Display (0x28)	Engine Oil Level - Data Invalid
+P2552-F7	Engine (0x00)	Foot pedal signal fault set (triggers limp home mode)
+P2560-21	Display (0x28)	Engine Coolant Level Low
+P2564-00	Engine (0x00)	Turbo High Pressure System - Turbo actuator position feedback signal high error - (Valve, feedback sensor or SC2G)
+P2565-00	Engine (0x00)	Turbo High Pressure System - Turbo actuator position feedback signal high error - (Valve, feedback sensor or SC2V)
+P2600-13	Engine (0x00)	After-treatment Coolant run on pump open circuit fault (OC)
+P2601-77	Engine (0x00)	After-treatment Coolant run on pump stuck impeller
+P2601-79	Engine (0x00)	After-treatment Coolant run on pump lost impeller
+P2602-11	Engine (0x00)	After-treatment Coolant run on pump low fault (SC2G)
+P2603-12	Engine (0x00)	After-treatment Coolant run on pump high fault (SC2V)
+P2621-00	Engine (0x00)	Intake Throttle Actuator - Throttle valve position feedback signal error low (Valve, feedback sensor or SC2G)
+P2622-00	Engine (0x00)	Intake Throttle Actuator - Throttle valve position feedback signal error high (Valve, feedback sensor or SC2V)
+P2670-14	DCU (0x3D)	Short circuit to ground of actuator relay 2 (Supply Module Main and Backflow pumps supply)
+P2671-12	DCU (0x3D)	Short circuit to battery of actuator relay 2 (Supply Module Main and Backflow pumps supply)
+P2685-14	DCU (0x3D)	Short circuit to ground of actuator relay 3 (Heated line relay and Tank heater valve supply)
+P2686-12	DCU (0x3D)	Short circuit to battery of actuator relay 3 (Heated line relay and Tank heater valve supply)
+P2A00-00	DCU (0x3D)	Upstream NOx sensor not mounted or loose
+P2A01-00	DCU (0x3D)	Downstream NOx sensor not mounted or loose
+P2BA7-68	Engine (0x00)	Inducement Status - Tank Level Level 2 Enacted
+P2BA7-7B	Engine (0x00)	Inducement Status - Tank Level Warning Requested
+P2BA7-92	Engine (0x00)	Inducement Status - Tank Level Level 1 Enacted
+P2BA7-94	Engine (0x00)	Inducement Status - Tank Level Level 1 Requested
+P2BA7-9A	Engine (0x00)	Level Level3 Enacted
+P2BA7-F0	Engine (0x00)	Inducement Status - Tank Level Level 2 Requested
+P2BA7-F1	Engine (0x00)	Level Level3 Requested
+P2BA8-00	Engine (0x00)	Inducement Status - Interruption Warning Requested
+P2BA8-68	Engine (0x00)	Inducement Status - Interruption Level 2 Enacted
+P2BA8-92	Engine (0x00)	Inducement Status - Interruption Level 1 Enacted
+P2BA8-94	Engine (0x00)	Inducement Status - Interruption Level 1 Requested
+P2BA8-9A	Engine (0x00)	Interruption Level3 Enacted
+P2BA8-F0	Engine (0x00)	Inducement Status - Interruption Level 2 Requested
+P2BA8-F1	Engine (0x00)	Interruption Level3 Requested
+P2BA9-00	Engine (0x00)	Inducement Status - Quality Warning Requested
+P2BA9-68	Engine (0x00)	Inducement Status - Quality Level 2 Enacted
+P2BA9-92	Engine (0x00)	Inducement Status - Quality Level 1 Enacted
+P2BA9-94	Engine (0x00)	Inducement Status - Quality Level 1 Requested
+P2BA9-9A	Engine (0x00)	Quality Level3 Enacted
+P2BA9-F0	Engine (0x00)	Inducement Status - Quality Level 2 Requested
+P2BA9-F1	Engine (0x00)	Quality Level3 Requested
+P2BAA-00	Engine (0x00)	Inducement Status - Consumption Warning Requested
+P2BAA-68	Engine (0x00)	Inducement Status - Consumption Level 2 Enacted
+P2BAA-92	Engine (0x00)	Inducement Status - Consumption Level 1 Enacted
+P2BAA-94	Engine (0x00)	Inducement Status - Consumption Level 1 Requested
+P2BAA-9A	Engine (0x00)	Consumption Level3 Enacted
+P2BAA-F0	Engine (0x00)	Inducement Status - Consumption Level 2 Requested
+P2BAA-F1	Engine (0x00)	Consumption Level3 Requested
+P2BAB-00	Engine (0x00)	Inducement Status - EGR Warning Requested
+P2BAB-68	Engine (0x00)	Inducement Status - EGR Level 2 Enacted
+P2BAB-92	Engine (0x00)	Inducement Status - EGR Level 1 Enacted
+P2BAB-94	Engine (0x00)	Inducement Status - EGR Level 1 Requested
+P2BAB-9A	Engine (0x00)	EGR Level3 Enacted
+P2BAB-F0	Engine (0x00)	Inducement Status - EGR Level 2 Requested
+P2BAB-F1	Engine (0x00)	EGR Level3 Requested
+P2BAE-00	Engine (0x00)	Inducement Status - System Tampering Warning
+P2BAE-68	Engine (0x00)	Inducement Status - System Tampering Level 2 Enacted
+P2BAE-92	Engine (0x00)	Inducement Status - System Tampering Level 1 Enacted
+P2BAE-94	Engine (0x00)	Inducement Status - System Tampering Level 1 Requested
+P2BAE-9A	Engine (0x00)	System Tampering Level 3 Enacted
+P2BAE-F0	Engine (0x00)	Inducement Status - System Tampering Level 2 Requested
+P2BAE-F1	Engine (0x00)	System Tampering Level 3 Requested
+P3401-87	DCU (0x3D)	Diesel Exhaust Fluid Concentration sensing element open circuit detected by the Tank head unit
+P3402-87	DCU (0x3D)	Diesel Exhaust Fluid Concentration high detected by the Tank head unit
+P3403-87	DCU (0x3D)	Diesel Exhaust Fluid Concentration low detected by the Tank head unit
+P3404-87	DCU (0x3D)	Diesel Exhaust Fluid Temperature2 sensor excessive ambient/operating temperature detected by the Tank head unit
+P3405-87	DCU (0x3D)	Diesel Exhaust Fluid Temperature2 is too high detected by the Tank head unit
+P3406-87	DCU (0x3D)	Diesel Exhaust Fluid Temperature2 is too low detected by the Tank head unit
+P3407-87	DCU (0x3D)	Diesel Exhaust Fluid Temperature2 sensor open circuit or shorted high detected by the Tank head unit
+P3408-87	DCU (0x3D)	Diesel Exhaust Fluid Temperature2 sensor short circuit to ground detected by the Tank head unit
+P3409-87	DCU (0x3D)	Diesel Exhaust Fluid Level sensor excessive ambient/operating detected by the Tank head unit
+P3424-85	Engine (0x00)	SCR Partially Blocked - Plugged
+P3425-85	Engine (0x00)	SCR Fully Blocked - Overloaded
+U0029-00	Engine (0x00)	CAN Bus Diagnostics - CAN-0 250kB Passive fault detected (Bus wires open circuit or no other node responding)
+U0029-87	DCU (0x3D)	CAN bus passive error 250kbps
+U0029-88	DCU (0x3D)	CAN bus off error 250kbps
+U0036-00	Engine (0x00)	CAN Bus Diagnostics - CAN-0 250kB Bus off fault detected (Bus wires short circuit)
+U0038-00	Engine (0x00)	CAN Bus Diagnostics - CAN-1 500kB Passive fault detected (Bus wires open circuit or no other node responding)
+U0038-87	DCU (0x3D)	CAN bus passive error 500kbps
+U0038-88	DCU (0x3D)	CAN bus off error 500kbps
+U0045-00	Engine (0x00)	CAN Bus Diagnostics - CAN-1 500kB Bus off fault detected (Bus wires short circuit)
+U0100-88	Display (0x28)	Lost communication with Engine ECU
+U0103-87	Front Cluster (0x21)	Transmission Current Gear Data - Missing Message
+U0104-87	Front Cluster (0x21)	Throttle Lock Data - Missing Message
+U0105-87	DCU (0x3D)	CAN bus - PROSCR2 signal - Total engine injection quantity value out of range
+U010E-08	Engine (0x00)	J1939 CAN message fault timeout - DCU Engine Rating (PROSCRT2) JCB-specific
+U010E-87	Engine (0x00)	J1939 CAN message fault timeout - Aftertreatment Inducement Status (JCBPM10) JCB-specific
+U0140-87	Engine (0x00)	J1939 CAN message fault timeout - Cab Message 1 (CM1)
+U0140-88	Display (0x28)	Lost Communication with Body Control Module
+U0141-88	Display (0x28)	Lost Communication with Front Warning Cluster
+U024A-86	MECU (0x27)	Illumination Brightness - SPN1487 value deemed invalid
+U024A-87	Front Cluster (0x21)	Display Illumination – Message Timeout
+U024A-87	MECU (0x27)	Illumination Brightness - PGN 0xD000 missing
+U0257-87	MECU (0x27)	Stationary Refresh Request Data - Missing Message
+U0401-29	Display (0x28)	Invalid Data Received From ECM/PCM "A"
+U0401-61	DCU (0x3D)	CAN bus - PROSCR2 signal - Model value for NOx Concentration upstream value out of range
+U0401-81	DCU (0x3D)	CAN bus - either EEC1, EEC3, ET1, PROSCR2 messages - Incorrect data length
+U0401-86	DCU (0x3D)	CAN bus - PROSCR2 signal - Engine operation status value out of range
+U0401-87	DCU (0x3D)	CAN bus - either EEC1, EEC3, ET1, PROSCR2 messages - Time out
+U0405-86	Front Cluster (0x21)	Throttle Lock Data - Invalid Data Received
+U040F-29	Display (0x28)	Inducement Lamp Command - Data Invalid
+U040F-81	Engine (0x00)	Engine rating mismatch detected
+U059E-00	DCU (0x3D)	CAN bus - AT1I1 signal - temp signal status from downstream NOx sensor value out of range
+U059E-08	DCU (0x3D)	CAN bus - AT1I1 signal - O2 signal status from upstream NOx sensor value out of range
+U059E-29	DCU (0x3D)	CAN bus - AT1IGC1 message from upstream NOx sensor - Time out
+U059E-81	DCU (0x3D)	CAN bus - AT1I1 message error from upstream NOx sensor - Incorrect data length
+U059E-84	DCU (0x3D)	CAN bus - AT1I1 signal - power signal status from upstream NOx sensor value out of range
+U059E-87	Engine (0x00)	J1939 CAN message fault timeout - Aftertreatment 1 Intake Gas 1 (AT1IG1)
+U059E-87	DCU (0x3D)	CAN bus - AT1I1 message error from upstream NOx sensor - Time out
+U059E-93	Engine (0x00)	CAN bus - AT1IG1 signal - NOx concentration from upstream NOx sensor value out of range at ECU
+U059E-93	DCU (0x3D)	CAN bus - AT1I1 signal - NOx concentration from upstream NOx sensor value out of range
+U059E-97	DCU (0x3D)	CAN bus - AT1I1 signal - NOx signal status from upstream NOx sensor value out of range
+U059E-9A	DCU (0x3D)	CAN bus - AT1IGC1 signal - heater ratio from upstream NOx sensor value out of range
+U059F-00	DCU (0x3D)	CAN bus - AT1O1 signal - temp signal status from upstream NOx sensor value out of range
+U059F-08	DCU (0x3D)	CAN bus - AT1O1 signal - O2 signal status from downstream NOx sensor value out of range
+U059F-29	DCU (0x3D)	CAN bus - AT1OGC1 message from downstream NOx sensor - Time out
+U059F-81	DCU (0x3D)	CAN bus - AT1O1 message from downstream NOx sensor - Incorrect data length
+U059F-84	DCU (0x3D)	CAN bus - AT1O1 signal - power signal status from downstream NOx sensor value out of range
+U059F-87	DCU (0x3D)	CAN bus - AT1O1 message from downstream NOx sensor - Time out
+U059F-93	DCU (0x3D)	CAN bus - AT1O1 signal - NOx concentration from downstream NOx sensor value out of range
+U059F-97	DCU (0x3D)	CAN bus - AT1O1 signal - NOx signal status from downstream NOx sensor value out of range
+U059F-9A	DCU (0x3D)	CAN bus - AT1OGC1 signal - heater ratio from downstream NOx sensor value out of range
+U1128-87	Front Cluster (0x21)	Park Brake Signal - Missing Message
+U1417-86	Front Cluster (0x21)	Park Brake Signal - Invalid Data Received
+U1900-16	Livelink (0x4A)	LIVELINK - VEHICLE VOLTAGE BELOW NORMAL
+U1901-16	Livelink (0x4A)	LIVELINK - INTERNAL VOLTAGE BELOW NORMAL
+U1904-85	Livelink (0x4A)	LIVELINK - ECU ABOVE TEMPERATURE THRESHOLD
+U1905-84	Livelink (0x4A)	LIVELINK - ECU BELOW TEMPERATURE THRESHOLD
+U1906-96	Livelink (0x4A)	LIVELINK - ACCELEROMETER INTERNAL FAILURE
+U1907-09	Livelink (0x4A)	LIVELINK - MODEM JAMMED
+U1908-09	Livelink (0x4A)	LIVELINK - GPS ANTENNA NOT OK
+U1909-96	Livelink (0x4A)	LIVELINK - NO COMMS WITH GPS MODULE
+U190A-09	Livelink (0x4A)	LIVELINK - SIM CARD FAILURE
+U190B-96	Livelink (0x4A)	LIVELINK - NO COMMS WITH GSM MODULE
+U190C-86	Livelink (0x4A)	LIVELINK - GSM NETWORK REGISTRATION FAILED
+U190E-06	Immobiliser (0x1D)	Immobiliser - Anti Tamper Lockout LiveLink
+U190E-87	Immobiliser (0x1D)	Immobiliser - Anti Tamper Lockout Engine
+U1910-16	Immobiliser (0x1D)	Relay 1 Failure - no voltage detected when relay on
+U1910-17	Immobiliser (0x1D)	Relay 1 Failure - voltage detected when relay off
+U1911-16	Immobiliser (0x1D)	Relay 2 Failure - no voltage detected when relay on
+U1911-17	Immobiliser (0x1D)	Relay 2 Failure - voltage detected when relay off
+U1912-16	Immobiliser (0x1D)	Relay 3 Failure - no voltage detected when relay on
+U1912-17	Immobiliser (0x1D)	Relay 3 Failure - voltage detected when relay off
+U1913-84	Immobiliser (0x1D)	Supply Voltage Below Normal Operating Range (6.0V for 1s)
+U1913-85	Immobiliser (0x1D)	Supply Voltage Above Normal Operating Range (32V)
+U1914-96	Immobiliser (0x1D)	Immobiliser Lockout (5 Incorrect Access Attempts)
+U1915-09	Immobiliser (0x1D)	Transponder System - Antenna Fault
+U1915-56	Immobiliser (0x1D)	Transponder System - Invalid Key Detected
+U1915-96	Immobiliser (0x1D)	Transponder System - No Transponder Key Detected In Key
+U1916-56	Immobiliser (0x1D)	Keypad System - Invalid Keypad Code Entered
+U1916-85	Immobiliser (0x1D)	Key / Keypad Code Memory Full
+U1917-04	Immobiliser (0x1D)	Engine - Error State
+U1917-09	Immobiliser (0x1D)	Engine - ECU Lockout (Anti Scan)
+U1917-2F	Immobiliser (0x1D)	Engine - Communications Fault
+U1917-87	Immobiliser (0x1D)	Engine - No Communication
+U1917-96	Immobiliser (0x1D)	Engine - Disarm Failure
+U1918-96	Immobiliser (0x1D)	Immobiliser Internal Fault (Memory Checksum Failure)
+U2B00-87	Engine (0x00)	CAN MAF Sensor - Air flow/pressure/temperature CAN message missing, time out fault
+U2B01-87	Engine (0x00)	CAN MAF Sensor - Adaption/learn value CAN message missing, time out fault
+U2B04-86	DCU (0x3D)	CAN bus - EC1 signal - Engine Reference Torque value out of range
+U2B05-81	DCU (0x3D)	CAN bus - AT1I2 message - Incorrect data length
+U2B05-87	DCU (0x3D)	CAN bus - AT1I2 message - Time out
+U2B07-81	DCU (0x3D)	CAN bus - AT1OG2 message - Incorrect data length
+U2B07-87	DCU (0x3D)	CAN bus - AT1OG2 message - Time out
+U2B08-81	DCU (0x3D)	CAN bus - PROSCR1 message - Incorrect data length
+U2B08-86	DCU (0x3D)	CAN bus - PROSCR1 signal - Torque generating fuel quantity value out of range
+U2B08-87	DCU (0x3D)	CAN bus - PROSCR1 message - Time out
+U2B09-86	DCU (0x3D)	CAN bus - PROSCR1 signal - Actual HC emission of engine upstream of SCR catalyst value out of range
+U2B0A-81	DCU (0x3D)	CAN bus - AT1S1 message - Incorrect data length
+U2B0A-86	DCU (0x3D)	CAN bus - AT1S1 signal - Diesel Particulate Filter Soot load value out of range
+U2B0A-87	DCU (0x3D)	CAN bus - AT1S1 message - Time out
+U2B0B-81	DCU (0x3D)	CAN bus - DPFC1 message - Incorrect data length
+U2B0B-86	DCU (0x3D)	CAN bus - DPFC1 signal - Diesel Particulate Filter status value out of range
+U2B0B-87	DCU (0x3D)	CAN bus - DPFC1 message - Time out
+U2B0C-81	DCU (0x3D)	CAN bus - IC1 message - Incorrect data length
+U2B0C-86	DCU (0x3D)	CAN bus - IC1 signal - Estimated DPF inlet pressure value out of range
+U2B0C-87	DCU (0x3D)	CAN bus - IC1 message - Time out
+U2B0D-86	DCU (0x3D)	CAN bus - IC1 signal - Intake Manifold Boost pressure value out of range
+U2B0E-86	DCU (0x3D)	CAN bus - IC1 signal - Intake Manifold temperature value out of range
+U2B20-87	Engine (0x00)	J1939 CAN message fault timeout - Electronic Engine Controller 3 (EEC3) from DCU
+U2B21-87	Engine (0x00)	J1939 CAN message fault timeout - Cooling Run on Pump Status (JCBPM12) JCB-specific

@@ -1,0 +1,53 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Soft Ground Contact Shadow -->
+    <path android:pathData="M11,55 C11,52.5 20,50.5 32,50.5 C44,50.5 53,52.5 53,55 C53,57.5 44,59.5 32,59.5 C20,59.5 11,57.5 11,55 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="32" android:centerY="55" android:gradientRadius="21">
+                <item android:offset="0.0" android:color="#66020617" />
+                <item android:offset="1.0" android:color="#00020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Extruded Armored Vault Case Depth -->
+    <path
+        android:fillColor="#020617"
+        android:pathData="M14,12 L52,12 C55.3,12 58,14.7 58,18 L58,49 C58,52.3 55.3,55 52,55 L14,55 C10.7,55 8,52.3 8,49 L8,18 C8,14.7 10.7,12 14,12 Z" />
+
+    <!-- Brushed Slate Steel Vault Shell -->
+    <path android:pathData="M12,9.5 L50,9.5 C53.3,9.5 56,12.2 56,15.5 L56,46.5 C56,49.8 53.3,52.5 50,52.5 L12,52.5 C8.7,52.5 6,49.8 6,46.5 L6,15.5 C6,12.2 8.7,9.5 12,9.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="6" android:startY="10" android:endX="56" android:endY="52">
+                <item android:offset="0.0" android:color="#FF64748B" />
+                <item android:offset="0.45" android:color="#FF334155" />
+                <item android:offset="1.0" android:color="#FF0F172A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Recessed Dark Interior Door -->
+    <path
+        android:fillColor="#0B1120"
+        android:pathData="M14,15.5 L48,15.5 C49.1,15.5 50,16.4 50,17.5 L50,44.5 C50,45.6 49.1,46.5 48,46.5 L14,46.5 C12.9,46.5 12,45.6 12,44.5 L12,17.5 C12,16.4 12.9,15.5 14,15.5 Z" />
+
+    <!-- Golden Metallic Combination Wheel Dial -->
+    <path android:pathData="M31,31 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="22" android:startY="22" android:endX="40" android:endY="40">
+                <item android:offset="0.0" android:color="#FFFEF08A" />
+                <item android:offset="0.5" android:color="#FFFACC15" />
+                <item android:offset="1.0" android:color="#FFD97706" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#0F172A" android:pathData="M31,31 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" />
+    <path android:fillColor="#38BDF8" android:pathData="M31,31 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <!-- Hinge Bolts -->
+    <path android:fillColor="#94A3B8" android:pathData="M11,21 L15,21 L15,25 L11,25 Z M11,37 L15,37 L15,41 L11,41 Z" />
+</vector>

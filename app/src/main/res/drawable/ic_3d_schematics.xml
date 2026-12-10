@@ -1,0 +1,92 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Soft Ground Contact Shadow -->
+    <path android:pathData="M11,55 C11,52.5 20,50.5 32,50.5 C44,50.5 53,52.5 53,55 C53,57.5 44,59.5 32,59.5 C20,59.5 11,57.5 11,55 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="32" android:centerY="55" android:gradientRadius="21">
+                <item android:offset="0.0" android:color="#66020617" />
+                <item android:offset="1.0" android:color="#00020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Back Rolled Blueprint Cylinder Depth -->
+    <path
+        android:fillColor="#082F49"
+        android:pathData="M13,13 L51,13 C53.2,13 55,14.8 55,17 L55,50 C55,52.2 53.2,54 51,54 L13,54 C10.8,54 9,52.2 9,50 L9,17 C9,14.8 10.8,13 13,13 Z" />
+
+    <!-- Main 3D Blueprint Technical Sheet -->
+    <path android:pathData="M11,10 L49,10 C51.2,10 53,11.8 53,14 L53,47 C53,49.2 51.2,51 49,51 L11,51 C8.8,51 7,49.2 7,47 L7,14 C7,11.8 8.8,10 11,10 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="7" android:startY="10" android:endX="53" android:endY="51">
+                <item android:offset="0.0" android:color="#FF0284C7" />
+                <item android:offset="0.55" android:color="#FF1D4ED8" />
+                <item android:offset="1.0" android:color="#FF0F172A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Specular Top-Left Blueprint Edge -->
+    <path
+        android:pathData="M8.5,45 L8.5,14 C8.5,12.5 9.8,11.5 11.5,11.5 L48,11.5"
+        android:strokeColor="#BAE6FD"
+        android:strokeWidth="1.4"
+        android:strokeAlpha="0.75"
+        android:strokeLineCap="round" />
+
+    <!-- Engineering CAD Grid Lines -->
+    <path
+        android:pathData="M13,20 L47,20 M13,30 L47,30 M13,40 L47,40 M21,15 L21,46 M31,15 L31,46 M41,15 L41,46"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="0.8"
+        android:strokeAlpha="0.32" />
+
+    <!-- Glowing White/Cyan Hydraulic Circuit Schematic Trace -->
+    <path
+        android:pathData="M14,25 L23,25 L26,20 L35,20 L35,34 L45,34"
+        android:strokeColor="#E0F2FE"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M14,39 L27,39 L27,31 L35,31"
+        android:strokeColor="#7DD3FC"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Schematic Node Terminals -->
+    <path android:fillColor="#FACC15" android:pathData="M23,25 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M35,34 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <path android:fillColor="#10B981" android:pathData="M45,34 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+
+    <!-- 3D Rolled Blueprint Curl on Bottom-Right -->
+    <path android:pathData="M38,44 L53,44 C55.2,44 57,45.8 57,48 C57,50.2 55.2,52 53,52 L38,52 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="47" android:startY="44" android:endX="47" android:endY="52">
+                <item android:offset="0.0" android:color="#FFBAE6FD" />
+                <item android:offset="0.6" android:color="#FF38BDF8" />
+                <item android:offset="1.0" android:color="#FF0369A1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3D Golden Drafting Caliper / Divider Overlay -->
+    <path
+        android:fillColor="#92400E"
+        android:pathData="M44.5,14 L46.5,14 L52.5,33 L49.5,33 L45.5,19.5 L41.5,33 L38.5,33 Z" />
+    <path android:pathData="M43.5,12.5 L45.5,12.5 L51.5,31.5 L48.5,31.5 L44.5,18 L40.5,31.5 L37.5,31.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="38" android:startY="12" android:endX="51" android:endY="32">
+                <item android:offset="0.0" android:color="#FFFEF08A" />
+                <item android:offset="0.55" android:color="#FFFACC15" />
+                <item android:offset="1.0" android:color="#FFD97706" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#FFFFFF" android:pathData="M44.5,13 m-2.3,0 a2.3,2.3 0 1,0 4.6,0 a2.3,2.3 0 1,0 -4.6,0" />
+</vector>

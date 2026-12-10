@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Soft Ground Contact Shadow -->
+    <path android:pathData="M12,55 C12,52.5 21,50.5 32,50.5 C43,50.5 52,52.5 52,55 C52,57.5 43,59.5 32,59.5 C21,59.5 12,57.5 12,55 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="32" android:centerY="55" android:gradientRadius="20">
+                <item android:offset="0.0" android:color="#66020617" />
+                <item android:offset="1.0" android:color="#00020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Outer 3D Extruded Steel Disc -->
+    <path
+        android:fillColor="#020617"
+        android:pathData="M33.5,33.5 m-24,0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0" />
+    <path android:pathData="M31.5,31.5 m-24,0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="10" android:startY="10" android:endX="52" android:endY="52">
+                <item android:offset="0.0" android:color="#FF0284C7" />
+                <item android:offset="0.55" android:color="#FF1E293B" />
+                <item android:offset="1.0" android:color="#FF0F172A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Specular Outer Ring -->
+    <path
+        android:pathData="M31.5,31.5 m-21,0 a21,21 0 1,0 42,0 a21,21 0 1,0 -42,0"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="1.4"
+        android:strokeAlpha="0.65" />
+
+    <!-- Extruded Play Triangle -->
+    <path
+        android:fillColor="#92400E"
+        android:pathData="M26.5,21 L44.5,33 L26.5,45 Z" />
+    <path android:pathData="M24.5,19 L42.5,31 L24.5,43 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="24" android:startY="19" android:endX="42" android:endY="43">
+                <item android:offset="0.0" android:color="#FFFEF9C3" />
+                <item android:offset="0.45" android:color="#FFFACC15" />
+                <item android:offset="1.0" android:color="#FFD97706" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <path android:pathData="M6,54 C6,51.5 18,49.5 32,49.5 C46,49.5 58,51.5 58,54 C58,56.5 46,58.5 32,58.5 C18,58.5 6,56.5 6,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="32" android:centerY="54" android:gradientRadius="26">
+                <item android:offset="0.0" android:color="#66020617" />
+                <item android:offset="1.0" android:color="#00020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Cargo Container Trailer Box -->
+    <path android:pathData="M5,17 L39,17 C40.7,17 42,18.3 42,20 L42,45 L5,45 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="5" android:startY="17" android:endX="42" android:endY="45">
+                <item android:offset="0.0" android:color="#FF3B82F6" />
+                <item android:offset="0.55" android:color="#FF1D4ED8" />
+                <item android:offset="1.0" android:color="#FF1E3A8A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#FACC15" android:pathData="M5,39 L42,39 L42,42 L5,42 Z" />
+
+    <!-- Heavy Tractor Cab -->
+    <path android:pathData="M42,23 L51,23 C54.5,23 58,28.5 58,33 L58,45 L42,45 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="42" android:startY="23" android:endX="58" android:endY="45">
+                <item android:offset="0.0" android:color="#FFFEF08A" />
+                <item android:offset="0.5" android:color="#FFFACC15" />
+                <item android:offset="1.0" android:color="#FFD97706" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Cab Windshield -->
+    <path android:fillColor="#0F172A" android:pathData="M45,26 L51.5,26 L55.5,33 L45,33 Z" />
+
+    <!-- Heavy Chassis & 3D Wheels -->
+    <path android:fillColor="#0F172A" android:pathData="M5,44 L59,44 L59,48 L5,48 Z" />
+    <path android:fillColor="#1E293B" android:pathData="M15,48 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <path android:fillColor="#1E293B" android:pathData="M29,48 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <path android:fillColor="#1E293B" android:pathData="M49,48 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <path android:fillColor="#CBD5E1" android:pathData="M15,48 m-2.6,0 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0" />
+    <path android:fillColor="#CBD5E1" android:pathData="M29,48 m-2.6,0 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0" />
+    <path android:fillColor="#CBD5E1" android:pathData="M49,48 m-2.6,0 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0" />
+</vector>

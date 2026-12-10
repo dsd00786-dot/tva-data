@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <path android:pathData="M11,56 C11,53.5 20,51.5 32,51.5 C44,51.5 53,53.5 53,56 C53,58.5 44,60.5 32,60.5 C20,60.5 11,58.5 11,56 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="32" android:centerY="56" android:gradientRadius="21">
+                <item android:offset="0.0" android:color="#66020617" />
+                <item android:offset="1.0" android:color="#00020617" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Worktable Pedestal -->
+    <path android:pathData="M12,44 L52,44 L55,54 L9,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="12" android:startY="44" android:endX="52" android:endY="54">
+                <item android:offset="0.0" android:color="#FF475569" />
+                <item android:offset="1.0" android:color="#FF0F172A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Gantry Bridge Columns -->
+    <path android:fillColor="#1E293B" android:pathData="M11,13 L18,13 L18,45 L11,45 Z M46,13 L53,13 L53,45 L46,45 Z" />
+    <path android:pathData="M8,10 L56,10 L56,18 L8,18 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="8" android:startY="10" android:endX="56" android:endY="18">
+                <item android:offset="0.0" android:color="#FF38BDF8" />
+                <item android:offset="1.0" android:color="#FF1D4ED8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Spindle Head & Endmill Bit -->
+    <path android:pathData="M25,15 L39,15 L39,30 L25,30 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="25" android:startY="15" android:endX="39" android:endY="30">
+                <item android:offset="0.0" android:color="#FFFEF08A" />
+                <item android:offset="1.0" android:color="#FFD97706" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#E2E8F0" android:pathData="M30,30 L34,30 L32,42 Z" />
+    <path android:fillColor="#10B981" android:pathData="M24,41 L40,41 L40,45 L24,45 Z" />
+</vector>

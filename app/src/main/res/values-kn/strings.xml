@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVA Assist</string>
+    <string name="nav_home">ಹೋಮ್</string>
+    <string name="nav_diagnostics">ಡಯಾಗ್ನೋಸ್ಟಿಕ್ಸ್</string>
+    <string name="nav_diagnose">ಡಯಾಗ್ನೋಸ್ಟಿಕ್ಸ್</string>
+    <string name="nav_videos">ವೀಡಿಯೊ ತರಬೇತಿ</string>
+    <string name="nav_nearby">ಸೇವೆಗಳು</string>
+    <string name="nav_library">ನನ್ನ ಪ್ರೊಫೈಲ್</string>
+    <string name="nav_parts">ಬಿಡಿ ಭಾಗಗಳು</string>
+    <string name="nav_services">ಸೇವೆಗಳು</string>
+    <string name="nav_profile">ನನ್ನ ಪ್ರೊಫೈಲ್</string>
+    <string name="service_diagnostics">ಡಯಾಗ್ನೋಸ್ಟಿಕ್ಸ್</string>
+    <string name="service_symptom_wizard">ಲಕ್ಷಣ ತಪಾಸಣೆ</string>
+    <string name="service_engine_scan">ಎಂಜಿನ್ ಸ್ಕ್ಯಾನ್</string>
+    <string name="service_jcb">ಜೆಸಿಬಿ ಸೇವೆ</string>
+    <string name="service_car_obd">ಕಾರ್ ಡಯಾಗ್ನೋಸ್ಟಿಕ್ಸ್</string>
+    <string name="service_spare_parts">ಬಿಡಿ ಭಾಗಗಳು</string>
+    <string name="service_schematics">ತಾಂತ್ರಿಕ ನಕ್ಷೆ</string>
+    <string name="service_masterclasses">ವೀಡಿಯೊ ತರಬೇತಿ</string>
+    <string name="service_field_techs">ಫೀಲ್ಡ್ ತಂತ್ರಜ್ಞರು</string>
+    <string name="service_home_repairs">ಮನೆ ದುರಸ್ತಿ</string>
+    <string name="service_doc_locker">ದಾಖಲೆ ಲಾಕರ್</string>
+    <string name="service_fleet_spend">ಫ್ಲೀಟ್ ವೆಚ್ಚ</string>
+    <string name="home_diagnostic_hub_title">ಡಯಾಗ್ನೋಸ್ಟಿಕ್ ಮತ್ತು ಫ್ಲೀಟ್ ಹಬ್</string>
+    <string name="home_technical_categories_title">ತಾಂತ್ರಿಕ ವಿಭಾಗಗಳು</string>
+    <string name="app_language_label">ಆ್ಯಪ್ ಭಾಷೆ</string>
+    <string name="select_language_title">ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="view_original_english">View Original English</string>
+    <string name="settings_language_title">ಭಾಷೆ (Language)</string>
+    <string name="dtc_section_code">DTC ಕೋಡ್</string>
+    <string name="dtc_section_original_english">ಮೂಲ ಇಂಗ್ಲಿಷ್ ವಿವರಣೆ</string>
+    <string name="dtc_section_translated_desc">ದೋಷದ ವಿವರಣೆ</string>
+    <string name="dtc_section_causes">ಸಂಭವನೀಯ ಕಾರಣಗಳು</string>
+    <string name="dtc_section_symptoms">ಲಕ್ಷಣಗಳು</string>
+    <string name="dtc_section_procedure">ಪರಿಶೀಲನಾ ವಿಧಾನ</string>
+    <string name="dtc_section_repairs">ದುರಸ್ತಿ ಪರಿಹಾರಗಳು</string>
+    <string name="dtc_section_safety">ಸುರಕ್ಷತಾ ಕ್ರಮಗಳು</string>
+</resources>

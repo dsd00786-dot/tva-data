@@ -1,0 +1,59 @@
+﻿reference,rated_current,description,pdf_page,source_line
+F1UA,10A,BMS                          11           F11UA          -               Reserve,29,1            F1UA         10A           BMS                          11           F11UA          -               Reserve
+F2UA,-,Reserve                         12           F12UA        10A            Brake switch,29,2            F2UA           -               Reserve                         12           F12UA        10A            Brake switch
+F3UA,10A,ABS diagnosis/ESC                    13           F13UA        10A          Main relay fuse,29,3            F3UA         10A       ABS diagnosis/ESC                    13           F13UA        10A          Main relay fuse
+F4UA,10A,EBS/EPS                         14           F14UA        10A,29,4            F4UA         10A             EBS/EPS                         14           F14UA        10A
+F5UA,-,Reserve                                                                                     15           F15UA        10A          BMS/MCU,29,5            F5UA           -               Reserve                                                                                     15           F15UA        10A          BMS/MCU
+F6UA,15A,VCU                                                                                     16           F16UA          -               Reserve,29,6            F6UA         15A           VCU                                                                                     16           F16UA          -               Reserve
+F7UA,15A,PTC                                                                                     17           F17UA          -               Reserve,29,7            F7UA         15A             PTC                                                                                     17           F17UA          -               Reserve
+F8UA,15A,Water pump fuse                                                                                     18           F18UA          -               Reserve,29,8            F8UA         15A        Water pump fuse                                                                                     18           F18UA          -               Reserve
+F9UA,20A,Horn                                                                                     19           F19UA          -               Reserve,29,9            F9UA        20A             Horn                                                                                     19           F19UA          -               Reserve
+F10UA,25A,Front wiper                                                                                     20           F20UA          -               Reserve,29,10            F10UA        25A            Front wiper                                                                                     20           F20UA          -               Reserve
+F21UA,40A,EBS1                          31                -             -               Reserve,30,21            F21UA        40A             EBS1                          31                -             -               Reserve
+F22UA,40A,EBS                           32            KR73           -         Main control relay,30,22           F22UA        40A              EBS                           32            KR73           -         Main control relay
+KR73,-,Main control relay,30,22           F22UA        40A              EBS                           32            KR73           -         Main control relay
+F23UA,40A,ABS/ESC pump                      33                -             -               Reserve,30,23           F23UA        40A         ABS/ESC pump                      33                -             -               Reserve
+F24UA,40A,ABS/ESC solenoid valve                  34                -             -               Reserve,30,24           F24UA        40A      ABS/ESC solenoid valve                  34                -             -               Reserve
+KR3,-,Horn relay,30,25                -             -               Reserve                         35             KR3            -            Horn relay
+KR12B,-,Windshield wiper relay,30,27            KR12B          -        Windshield wiper relay
+F1D,30A,Blower                         11           F11D        30A               IBC3,31,1             F1D         30A              Blower                         11           F11D        30A               IBC3
+F2D,40A,Power Window                      12           F12D        30A               IBC4,31,2             F2D         40A         Power Window                      12           F12D        30A               IBC4
+F3D,40A,ACC/IG1                        13           F13D        30A               IBC5,31,3             F3D         40A            ACC/IG1                        13           F13D        30A               IBC5
+F4D,30A,IG2                           14           F14D        10A        Instrument cluster/user,31,4             F4D         30A               IG2                           14           F14D        10A        Instrument cluster/user
+F5D,30A,The Canopy of The Heavens,31,5             F5D         30A    The Canopy of The Heavens
+F15D,10A,OBD,31,15           F15D        10A           OBD
+F6D,-,Reserve                                                              Network-connected,31,6             F6D           -               Reserve                                                              Network-connected
+F7D,30A,Power Seat,31,7             F7D         30A           Power Seat
+F17D,15A,Electric door handle,31,17           F17D        15A           Electric door handle
+F8D,30A,Power liftgate,31,8             F8D         30A         Power liftgate
+F18D,30A,Defrosting,31,18           F18D        30A              Defrosting
+F9D,30A,IBC1,31,9             F9D         30A              IBC1
+F10D,30A,IBC2                                                                           steering column lock,31,10            F10D        30A              IBC2                                                                           steering column lock
+F20D,10A,Power liftgate,31,20           F20D        10A          Power liftgate
+F31D,-,Reserve         21            F21D         10A,32,Air conditioner /EVCC                   31            F31D           -               Reserve         21            F21D         10A
+F32D,-,Reserve,32,32            F32D           -               Reserve
+F22D,10A,VCU,32,22            F22D         10A           VCU
+F33D,10A,SDM,32,33            F33D         10A          SDM
+F23D,30A,Power amplifier,32,23            F23D         30A         Power amplifier
+F34D,10A,CDU/MCU/SCU,32,34            F34D         10A        CDU/MCU/SCU
+F24D,10A,Camera sensor module,32,24            F24D         10A      Camera sensor module
+F35D,10A,VCU,32,35            F35D         10A           VCU
+F25D,10A,USB,32,25            F25D         10A            USB
+F26D,10A,IBC\Multimedia                                                                               liftgate IG1/air conditioner,32,26            F26D         10A          IBC\Multimedia                                                                               liftgate IG1/air conditioner
+F27D,20A,On-board power supply                  37            F37D         10A,32,27            F27D        20A     On-board power supply                  37            F37D         10A
+F28D,10A,VCU/ACC                                                                                     38            F38D           -               Reserve,32,28            F28D         10A          VCU/ACC                                                                                     38            F38D           -               Reserve
+F29D,-,Reserve                                                                          Wireless charging/,32,29            F29D           -               Reserve                                                                          Wireless charging/
+F30D,-,Reserve,32,30            F30D           -               Reserve
+F40D,-,Reserve,32,40            F40D           -               Reserve
+F41D,-,Reserve                         51            KR4C           -,33,41            F41D           -               Reserve                         51            KR4C           -
+KR4A,-,unfolding relay,33,rain                          52            KR4A           -                                                                                                                                 unfolding relay
+F43D,-,Reserve                        53            KR72B          -              IG2 relay,33,43            F43D           -               Reserve                        53            KR72B          -              IG2 relay
+KR72B,-,IG2 relay,33,43            F43D           -               Reserve                        53            KR72B          -              IG2 relay
+F44D,15A,Washing                        54           KR72C          -              IG1 relay,33,44            F44D         15A            Washing                        54           KR72C          -              IG1 relay
+KR72C,-,IG1 relay,33,44            F44D         15A            Washing                        54           KR72C          -              IG1 relay
+F45D,10A,Compressor (AC)                    55           KR72A          -          ACC relay,33,45            F45D         10A        Compressor (AC)                    55           KR72A          -          ACC relay
+KR72A,-,ACC relay,33,45            F45D         10A        Compressor (AC)                    55           KR72A          -          ACC relay
+F46D,-,Reserve                        56            KR10           -        Power window relay,33,46            F46D           -               Reserve                        56            KR10           -        Power window relay
+KR10,-,Power window relay,33,46            F46D           -               Reserve                        56            KR10           -        Power window relay
+KR32E,-,Blower relay,33,47            KR32E          -            Blower relay
+KR5,-,Defogger relay,33,48             KR5            -           Defogger relay

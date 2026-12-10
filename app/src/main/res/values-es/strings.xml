@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVA Assist</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_diagnostics">Diagnóstico</string>
+    <string name="nav_diagnose">Diagnóstico</string>
+    <string name="nav_videos">Videos</string>
+    <string name="nav_nearby">Servicios</string>
+    <string name="nav_library">Mi Perfil</string>
+    <string name="nav_parts">Repuestos</string>
+    <string name="nav_services">Servicios</string>
+    <string name="nav_profile">Mi Perfil</string>
+    <string name="service_diagnostics">Diagnóstico</string>
+    <string name="service_symptom_wizard">Síntomas</string>
+    <string name="service_engine_scan">Escaneo Motor</string>
+    <string name="service_jcb">Servicio JCB</string>
+    <string name="service_car_obd">Auto OBD-II</string>
+    <string name="service_spare_parts">Repuestos</string>
+    <string name="service_schematics">Esquemas</string>
+    <string name="service_masterclasses">Clases Video</string>
+    <string name="service_field_techs">Técnicos</string>
+    <string name="service_home_repairs">Reparación Hogar</string>
+    <string name="service_doc_locker">Documentos</string>
+    <string name="service_fleet_spend">Gastos Flota</string>
+    <string name="home_diagnostic_hub_title">Centro de Diagnóstico y Flota</string>
+    <string name="home_technical_categories_title">Categorías Técnicas</string>
+    <string name="app_language_label">Idioma de la aplicación</string>
+    <string name="select_language_title">Seleccionar idioma</string>
+    <string name="view_original_english">View Original English</string>
+    <string name="settings_language_title">Idioma</string>
+    <string name="dtc_section_code">Código DTC</string>
+    <string name="dtc_section_original_english">Descripción original (inglés)</string>
+    <string name="dtc_section_translated_desc">Descripción de la falla</string>
+    <string name="dtc_section_causes">Causas posibles</string>
+    <string name="dtc_section_symptoms">Síntomas</string>
+    <string name="dtc_section_procedure">Procedimiento de diagnóstico</string>
+    <string name="dtc_section_repairs">Soluciones de reparación</string>
+    <string name="dtc_section_safety">Precauciones de seguridad</string>
+</resources>

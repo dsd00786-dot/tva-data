@@ -1,0 +1,791 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated workshop technician or fleet owner profile.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the owner." },
+        "publicUserId": { "type": "string", "description": "Unique human-readable account ID (e.g., VD-100001)." },
+        "displayName": { "type": "string", "description": "Full name of the user." },
+        "email": { "type": "string", "description": "Email address." },
+        "phoneNumber": { "type": "string", "description": "Mobile number." },
+        "emailVerified": { "type": "boolean", "description": "Whether email/Gmail is verified." },
+        "mobileVerified": { "type": "boolean", "description": "Whether mobile number was verified via SMS OTP." },
+        "termsAccepted": { "type": "boolean", "description": "Whether Terms & Conditions and Privacy Policy were accepted." },
+        "linkedProviders": { "type": "array", "description": "List of linked authentication providers (e.g., phone, google.com, password)." },
+        "accountType": { "type": "string", "description": "Account role classification." },
+        "selectedHub": { "type": "string", "description": "Active regional workshop dispatch hub." },
+        "profileCompletedPercentage": { "type": "integer", "description": "Profile completion score 0-100." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "displayName", "selectedHub", "createdAt", "updatedAt"]
+    },
+    "UserIdCounter": {
+      "title": "UserIdCounter",
+      "description": "Atomic sequential counter used to allocate unique VD-XXXXXX User IDs.",
+      "type": "object",
+      "properties": {
+        "lastSequence": { "type": "integer", "description": "Monotonically increasing integer starting at 100001." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["lastSequence", "updatedAt"]
+    },
+    "IdentityRegistryEntry": {
+      "title": "IdentityRegistryEntry",
+      "description": "SHA-256 hashed uniqueness lock mapping a verified email or mobile number to a single Firebase UID and VD User ID.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "kind": { "type": "string", "enum": ["EMAIL", "PHONE"], "description": "Identity type." },
+        "publicUserId": { "type": "string", "description": "Allocated VD-XXXXXX public User ID." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "kind", "publicUserId", "createdAt"]
+    },
+    "RepairOrder": {
+      "title": "RepairOrder",
+      "description": "Synthesized vehicle or heavy-equipment diagnostic dossier and repair order.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "vehicleModel": { "type": "string", "description": "Machine or vehicle model name." },
+        "machineType": { "type": "string", "description": "Equipment domain such as JCB or CAR." },
+        "operatingHoursOrKm": { "type": "string", "description": "Recorded operating hours or odometer reading." },
+        "symptomsSummary": { "type": "string", "description": "Observed field symptoms." },
+        "dtcCodes": { "type": "string", "description": "Comma-separated OBD-II or J1939 fault codes." },
+        "confirmedFaults": { "type": "string", "description": "Confirmed bench/meter faults." },
+        "repairPlanSummary": { "type": "string", "description": "Prioritized corrective action steps." },
+        "severity": { "type": "string", "enum": ["LOW", "MEDIUM", "HIGH", "CRITICAL"], "description": "Diagnostic severity level." },
+        "status": { "type": "string", "enum": ["OPEN", "RESOLVED"], "description": "Repair order lifecycle state." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "userId",
+        "vehicleModel",
+        "machineType",
+        "operatingHoursOrKm",
+        "symptomsSummary",
+        "dtcCodes",
+        "confirmedFaults",
+        "repairPlanSummary",
+        "severity",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Vehicle": {
+      "title": "Vehicle",
+      "description": "Managed vehicle or heavy machinery profile for fuel, expense, and mileage tracking.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "vehicleType": { "type": "string", "enum": ["CAR", "TWO_WHEELER", "TRUCK", "BUS", "JCB", "TRACTOR", "COMMERCIAL_VEHICLE", "ELECTRIC_VEHICLE", "OTHER"], "description": "Vehicle classification." },
+        "name": { "type": "string", "description": "User-facing vehicle display name." },
+        "brand": { "type": "string", "description": "Vehicle manufacturer or OEM." },
+        "model": { "type": "string", "description": "Vehicle model name." },
+        "registrationNumber": { "type": "string", "description": "Registration or fleet asset number." },
+        "fuelType": { "type": "string", "enum": ["PETROL", "DIESEL", "CNG", "ELECTRIC", "HYBRID", "OTHER"], "description": "Primary fuel or energy source." },
+        "photoUri": { "type": "string", "description": "Optional vehicle photo URI from Photo Picker." },
+        "purchaseDate": { "type": "string", "description": "Optional ISO purchase date." },
+        "registrationYear": { "type": "string", "description": "Optional vehicle registration year (e.g., 2023)." },
+        "currentOdometerKm": { "type": "number", "description": "Current odometer reading in KM." },
+        "currentEngineHours": { "type": "number", "description": "Current engine hours reading (especially for JCB/equipment)." },
+        "notes": { "type": "string", "description": "Optional vehicle notes." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "userId",
+        "vehicleType",
+        "name",
+        "brand",
+        "model",
+        "registrationNumber",
+        "fuelType",
+        "photoUri",
+        "purchaseDate",
+        "currentOdometerKm",
+        "currentEngineHours",
+        "notes",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "FuelEntry": {
+      "title": "FuelEntry",
+      "description": "Daily fuel, CNG, or EV charging log with odometer/engine hour readings for mileage analytics.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "vehicleId": { "type": "string", "description": "Parent vehicle document ID." },
+        "vehicleName": { "type": "string", "description": "Denormalized vehicle display name." },
+        "vehicleType": { "type": "string", "enum": ["CAR", "TWO_WHEELER", "TRUCK", "BUS", "JCB", "TRACTOR", "COMMERCIAL_VEHICLE", "ELECTRIC_VEHICLE", "OTHER"], "description": "Vehicle category." },
+        "fuelType": { "type": "string", "enum": ["PETROL", "DIESEL", "CNG", "ELECTRIC", "HYBRID", "OTHER"], "description": "Fuel type." },
+        "dateTimeIso": { "type": "string", "description": "Entry date & time string (yyyy-MM-dd HH:mm)." },
+        "date": { "type": "string", "description": "ISO date string (yyyy-MM-dd)." },
+        "quantity": { "type": "number", "description": "Fuel quantity in Liters, KG, or kWh." },
+        "unit": { "type": "string", "enum": ["L", "KG", "kWh"], "description": "Fuel unit." },
+        "totalCostInr": { "type": "number", "description": "Total fuel/charging cost in INR." },
+        "pricePerUnit": { "type": "number", "description": "Auto-calculated cost per L/KG/kWh in INR." },
+        "odometerKm": { "type": "number", "description": "Optional odometer reading in KM." },
+        "engineHours": { "type": "number", "description": "Optional engine hours reading." },
+        "stationName": { "type": "string", "description": "Fuel pump or charging station name." },
+        "paymentMethod": { "type": "string", "description": "Payment mode." },
+        "isFullTank": { "type": "boolean", "description": "Whether tank or battery was filled to 100%." },
+        "receiptUri": { "type": "string", "description": "Optional bill or receipt photo URI." },
+        "notes": { "type": "string", "description": "Optional log remarks." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "userId",
+        "vehicleId",
+        "vehicleName",
+        "vehicleType",
+        "fuelType",
+        "dateTimeIso",
+        "date",
+        "quantity",
+        "unit",
+        "totalCostInr",
+        "pricePerUnit",
+        "stationName",
+        "paymentMethod",
+        "isFullTank",
+        "receiptUri",
+        "notes",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "FleetExpense": {
+      "title": "FleetExpense",
+      "description": "Fleet fuel, OEM spare parts, workshop labor, insurance, or operating expense record.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "vehicleId": { "type": "string", "description": "Optional linked vehicle document ID." },
+        "title": { "type": "string", "description": "Expense item summary." },
+        "category": { "type": "string", "description": "Expense category." },
+        "amountInr": { "type": "integer", "description": "Expense amount in INR (rounded integer)." },
+        "exactAmountInr": { "type": "number", "description": "Exact decimal expense amount in INR." },
+        "date": { "type": "string", "description": "ISO date string." },
+        "vehicleName": { "type": "string", "description": "Vehicle or machine identifier." },
+        "vendor": { "type": "string", "description": "Supplier or station name." },
+        "invoiceNumber": { "type": "string", "description": "Optional invoice or bill reference." },
+        "receiptUri": { "type": "string", "description": "Optional receipt image URI." },
+        "paymentMethod": { "type": "string", "description": "Payment mode." },
+        "transactionType": { "type": "string", "enum": ["EXPENSE", "INCOME", "TRANSFER"], "description": "Cash flow transaction type." },
+        "currencyCode": { "type": "string", "description": "ISO currency code (default INR)." },
+        "tags": { "type": "array", "description": "Optional quick tags (e.g., Coffee, Fuel, Wants)." },
+        "accountName": { "type": "string", "description": "Source wallet or payment account name." },
+        "toAccountName": { "type": "string", "description": "Destination account name for transfers." },
+        "notes": { "type": "string", "description": "Optional technician note or remarks." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "userId",
+        "title",
+        "category",
+        "amountInr",
+        "date",
+        "vehicleName",
+        "vendor",
+        "paymentMethod",
+        "notes",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ExpenseReport": {
+      "title": "ExpenseReport",
+      "description": "Generated multi-page PDF expense report audit metadata.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "vehicleId": { "type": "string", "description": "Vehicle ID or ALL_VEHICLES." },
+        "vehicleLabel": { "type": "string", "description": "Display label of report vehicle scope." },
+        "periodType": { "type": "string", "description": "Report period preset." },
+        "startDate": { "type": "string", "description": "ISO start date." },
+        "endDate": { "type": "string", "description": "ISO end date." },
+        "totalAmountInr": { "type": "number", "description": "Total report spend in INR." },
+        "fuelCount": { "type": "integer", "description": "Number of fuel logs in report." },
+        "expenseCount": { "type": "integer", "description": "Number of other expense items in report." },
+        "fileName": { "type": "string", "description": "Exported PDF filename." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "userId",
+        "vehicleId",
+        "vehicleLabel",
+        "periodType",
+        "startDate",
+        "endDate",
+        "totalAmountInr",
+        "fuelCount",
+        "expenseCount",
+        "fileName",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ExpenseBudget": {
+      "title": "ExpenseBudget",
+      "description": "Monthly spending budget cap per category or overall fleet/personal scope.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "category": { "type": "string", "description": "Category label or ALL for overall monthly cap." },
+        "monthlyLimitInr": { "type": "number", "description": "Monthly budget limit amount in INR." },
+        "monthKey": { "type": "string", "description": "Target month key (yyyy-MM) or ALL for recurring monthly cap." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "category", "monthlyLimitInr", "monthKey", "createdAt", "updatedAt"]
+    },
+    "VehicleDocument": {
+      "title": "VehicleDocument",
+      "description": "Smart Document Vault compliance, ownership, service, and custom vehicle document metadata.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "title": { "type": "string", "description": "Document display title." },
+        "docType": { "type": "string", "enum": ["RC", "INSURANCE", "POLLUTION", "FITNESS_CERT", "CUSTOM", "PERMIT", "DRIVING_LICENCE", "ROAD_TAX", "INVOICE", "WARRANTY", "AMC"], "description": "Document classification." },
+        "vehicleNumber": { "type": "string", "description": "Registration or chassis number." },
+        "expiryStatus": { "type": "string", "description": "Validity note." },
+        "imageUri": { "type": "string", "description": "Local URI reference from Android Photo Picker or Vault storage." },
+        "vehicleId": { "type": "string", "description": "Linked Vehicle document ID (empty if unlinked)." },
+        "vehicleName": { "type": "string", "description": "Denormalized vehicle display name." },
+        "vehicleType": { "type": "string", "enum": ["CAR", "TWO_WHEELER", "TRUCK", "BUS", "JCB", "TRACTOR", "COMMERCIAL_VEHICLE", "ELECTRIC_VEHICLE", "OTHER"], "description": "Vehicle category." },
+        "docCategory": { "type": "string", "description": "Human-readable vehicle-specific category label." },
+        "customCategory": { "type": "string", "description": "Optional user-defined category." },
+        "documentNumber": { "type": "string", "description": "Policy, RC, PUC, or permit reference number." },
+        "issueDate": { "type": "string", "description": "ISO issue date (yyyy-MM-dd)." },
+        "expiryDate": { "type": "string", "description": "ISO expiry date (yyyy-MM-dd)." },
+        "issuingAuthority": { "type": "string", "description": "RTO, insurer, or OEM issuer name." },
+        "description": { "type": "string", "description": "Optional document notes or remarks." },
+        "fileName": { "type": "string", "description": "Stored local filename." },
+        "mimeType": { "type": "string", "description": "Stored file MIME type." },
+        "fileExtension": { "type": "string", "description": "Normalized extension (pdf, jpg, png, etc.)." },
+        "fileSizeBytes": { "type": "integer", "description": "Stored local file size in bytes." },
+        "localFilePath": { "type": "string", "description": "App-private storage path inside filesDir/document_vault." },
+        "thumbnailBase64": { "type": "string", "description": "Bounded compact JPEG preview thumbnail." },
+        "pageCount": { "type": "integer", "description": "Page count for PDFs and multi-page scans." },
+        "folderId": { "type": "string", "description": "Optional custom vault folder ID." },
+        "isFavourite": { "type": "boolean", "description": "Starred/pinned document flag." },
+        "isTrashed": { "type": "boolean", "description": "Soft-delete Trash bin flag." },
+        "trashedAtIso": { "type": "string", "description": "ISO date when document moved to Trash." },
+        "contentHash": { "type": "string", "description": "SHA-256 hash for duplicate file detection." },
+        "uploadStatus": { "type": "string", "enum": ["SAVED", "LOCAL_ONLY", "FAILED"], "description": "Local storage and sync status." },
+        "reminderOffsets": { "type": "array", "description": "Reminder offsets in days before expiry." },
+        "aiExtracted": { "type": "boolean", "description": "Whether user confirmed AI-extracted metadata." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "userId",
+        "title",
+        "docType",
+        "vehicleNumber",
+        "expiryStatus",
+        "imageUri",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "VaultFolder": {
+      "title": "VaultFolder",
+      "description": "User-created custom organization folder inside TVA Smart Document Vault.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "name": { "type": "string", "description": "Folder name." },
+        "description": { "type": "string", "description": "Optional folder description." },
+        "colorKey": { "type": "string", "enum": ["BLUE", "AMBER", "EMERALD", "ROSE", "VIOLET", "SLATE"], "description": "Accent color token." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "name", "description", "colorKey", "createdAt", "updatedAt"]
+    },
+    "VaultLog": {
+      "title": "VaultLog",
+      "description": "Immutable activity audit log for document uploads, downloads, shares, and recovery.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "actionType": { "type": "string", "enum": ["UPLOAD", "DOWNLOAD", "SHARE", "REPLACE", "TRASH", "RESTORE", "DELETE", "EXPORT", "REMINDER"], "description": "Vault activity action type." },
+        "documentId": { "type": "string", "description": "Related document ID or empty string." },
+        "documentTitle": { "type": "string", "description": "Document or export summary title." },
+        "vehicleNumber": { "type": "string", "description": "Related vehicle registration number." },
+        "details": { "type": "string", "description": "Human-readable audit details." },
+        "eventDateIso": { "type": "string", "description": "ISO timestamp/date string." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "actionType", "documentId", "documentTitle", "vehicleNumber", "details", "eventDateIso", "createdAt", "updatedAt"]
+    },
+    "VaultReminderPrefs": {
+      "title": "VaultReminderPrefs",
+      "description": "User preferences for expiry reminder schedules and local Android notifications.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "reminderDays": { "type": "array", "description": "Active reminder day offsets (e.g., [30, 15, 7, 1])." },
+        "localNotificationsEnabled": { "type": "boolean", "description": "Whether local on-device reminder alerts are enabled." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "reminderDays", "localNotificationsEnabled", "createdAt", "updatedAt"]
+    },
+    "MaintenanceLog": {
+      "title": "MaintenanceLog",
+      "description": "Preventive maintenance reminder and operating-hour interval checklist item.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "vehicleName": { "type": "string", "description": "Vehicle or machine name." },
+        "category": { "type": "string", "description": "Maintenance category." },
+        "taskTitle": { "type": "string", "description": "Maintenance task title." },
+        "dueSchedule": { "type": "string", "description": "Due schedule description." },
+        "intervalHoursOrKm": { "type": "string", "description": "Service interval." },
+        "estimatedCostInr": { "type": "integer", "description": "Estimated service cost in INR." },
+        "isCompleted": { "type": "boolean", "description": "Whether the maintenance item has been completed." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "userId",
+        "vehicleName",
+        "category",
+        "taskTitle",
+        "dueSchedule",
+        "intervalHoursOrKm",
+        "estimatedCostInr",
+        "isCompleted",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ServiceBooking": {
+      "title": "ServiceBooking",
+      "description": "Mobile field engineer dispatch or home repair technician booking.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "bookingType": { "type": "string", "enum": ["MOBILE_ENGINEER", "HOME_REPAIR"], "description": "Dispatch category." },
+        "providerOrServiceName": { "type": "string", "description": "Assigned specialist or home service name." },
+        "machineOrCategory": { "type": "string", "description": "Target machine or repair trade." },
+        "issueSummary": { "type": "string", "description": "Reported fault summary." },
+        "customerLocation": { "type": "string", "description": "Selected workshop hub or zone." },
+        "urgency": { "type": "string", "enum": ["EMERGENCY", "SCHEDULED"], "description": "Dispatch priority." },
+        "status": { "type": "string", "enum": ["CONFIRMED", "COMPLETED"], "description": "Booking state." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "userId",
+        "bookingType",
+        "providerOrServiceName",
+        "machineOrCategory",
+        "issueSummary",
+        "customerLocation",
+        "urgency",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "BookmarkItem": {
+      "title": "BookmarkItem",
+      "description": "Saved DTC code, OEM technical manual, or AI component inspection bookmark.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "itemKey": { "type": "string", "description": "Logical bookmark identifier." },
+        "itemType": { "type": "string", "enum": ["MANUAL", "DTC", "PHOTO_SCAN"], "description": "Bookmarked item category." },
+        "title": { "type": "string", "description": "Bookmarked item title." },
+        "subtitle": { "type": "string", "description": "Bookmarked item subtitle." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "userId",
+        "itemKey",
+        "itemType",
+        "title",
+        "subtitle",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "VisionScan": {
+      "title": "VisionScan",
+      "description": "User-saved TVA AI Vision vehicle component or dashboard symbol diagnostic report.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "title": { "type": "string", "description": "Primary component or symbol identification." },
+        "technicalName": { "type": "string", "description": "Standard OEM/engineering technical name." },
+        "commonName": { "type": "string", "description": "Workshop / mechanic common name." },
+        "category": { "type": "string", "description": "Automotive system category." },
+        "vehicleType": { "type": "string", "enum": ["CAR", "JCB", "EXCAVATOR", "TWO_WHEELER", "TRUCK_BUS", "TRACTOR", "ELECTRIC_VEHICLE", "OTHER"], "description": "Selected vehicle classification." },
+        "scanMode": { "type": "string", "enum": ["COMPONENT_INSPECTION", "DASHBOARD_WARNING_SYMBOL"], "description": "Vision scan mode." },
+        "confidence": { "type": "string", "enum": ["HIGH", "MEDIUM", "LOW"], "description": "AI identification confidence level." },
+        "severity": { "type": "string", "enum": ["INFORMATIONAL", "CAUTION", "CRITICAL"], "description": "Diagnostic severity." },
+        "languageCode": { "type": "string", "description": "Language code of the report." },
+        "immediateAction": { "type": "string", "description": "Immediate safety/action summary." },
+        "userNotes": { "type": "string", "description": "Optional technician field notes." },
+        "localImagePath": { "type": "string", "description": "App-private local file path for captured photo." },
+        "thumbnailBase64": { "type": "string", "description": "Bounded compact JPEG thumbnail preview." },
+        "reportPayload": { "type": "object", "description": "Structured diagnostic report fields map." },
+        "followUpHistory": { "type": "array", "description": "Multi-turn AI follow-up chat transcript." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "userId",
+        "title",
+        "technicalName",
+        "commonName",
+        "category",
+        "vehicleType",
+        "scanMode",
+        "confidence",
+        "severity",
+        "languageCode",
+        "immediateAction",
+        "userNotes",
+        "localImagePath",
+        "thumbnailBase64",
+        "reportPayload",
+        "followUpHistory",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ProfessionalPublicProfile": {
+      "title": "ProfessionalPublicProfile",
+      "description": "Public searchable mechanic or automotive engineer profile (no privateAddress, raw phoneNumber, email, or exact GPS coordinates).",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Firebase Auth UID matching the document ID." },
+        "fullName": { "type": "string", "description": "Professional full name." },
+        "photoUrl": { "type": "string", "description": "Firebase Storage public download URL for profile photo." },
+        "professionalType": { "type": "string", "enum": ["MECHANIC", "AUTOMOTIVE_ENGINEER", "ELECTRICAL_TECHNICIAN", "VEHICLE_DIAGNOSTIC_EXPERT", "JCB_HEAVY_EQUIPMENT_TECHNICIAN", "EV_TECHNICIAN", "AC_TECHNICIAN", "DIESEL_ENGINE_SPECIALIST", "SERVICE_TECHNICIAN", "WORKSHOP_OWNER", "OTHER"], "description": "Primary technical role." },
+        "customProfessionalType": { "type": "string", "description": "Custom label when professionalType is OTHER." },
+        "phoneHash": { "type": "string", "description": "SHA-256 identity hash preventing duplicate verified accounts." },
+        "phoneLast4": { "type": "string", "description": "Masked last 4 digits for display." },
+        "phoneVerified": { "type": "boolean", "description": "True only after Firebase Phone Auth SMS verification." },
+        "phoneVisibility": { "type": "boolean", "description": "Consent flag: true reveals verified phone to signed-in contact requests; false reveals only after request acceptance." },
+        "state": { "type": "string", "description": "Service state." },
+        "district": { "type": "string", "description": "Service district." },
+        "city": { "type": "string", "description": "Service city." },
+        "cityLower": { "type": "string", "description": "Lowercase normalized city for indexed search." },
+        "pinCode": { "type": "string", "description": "6-digit Indian PIN code." },
+        "publicServiceLocation": { "type": "string", "description": "Public service area display label without street address." },
+        "approxLatitude": { "type": "number", "description": "Bounded approximate service latitude (~1.1km precision)." },
+        "approxLongitude": { "type": "number", "description": "Bounded approximate service longitude (~1.1km precision)." },
+        "approxGeohash": { "type": "string", "description": "Precision-5 geohash prefix for approximate area discovery." },
+        "locationVisibility": { "type": "boolean", "description": "Toggle allowing approximate map pin visibility." },
+        "experienceYears": { "type": "integer", "description": "Years of field experience." },
+        "workshopName": { "type": "string", "description": "Optional current workshop or company name." },
+        "languagesKnown": { "type": "array", "description": "Spoken service languages." },
+        "availabilityStatus": { "type": "string", "enum": ["ONLINE", "WORKSHOP_HOURS", "EMERGENCY_24X7", "BUSY", "OFFLINE"], "description": "Current work availability." },
+        "pauseNewRequests": { "type": "boolean", "description": "When true, pauses incoming support requests." },
+        "serviceRadiusKm": { "type": "integer", "enum": [5, 10, 25, 50, 100], "description": "Service coverage radius in kilometers." },
+        "shortDescription": { "type": "string", "description": "Short professional bio and diagnostic expertise summary." },
+        "vehicleCategories": { "type": "array", "description": "Selected vehicle categories served." },
+        "vehicleBrands": { "type": "array", "description": "Selected vehicle OEM brands served (independent of skills)." },
+        "skills": { "type": "array", "description": "Selected technical skills and services." },
+        "published": { "type": "boolean", "description": "False while saved as draft; true when live in directory." },
+        "profileCompletionPct": { "type": "integer", "description": "Profile completion score 0-100." },
+        "verificationStatus": { "type": "string", "enum": ["UNVERIFIED", "PHONE_VERIFIED", "PROFILE_COMPLETE", "ADDITIONAL_DOCS_PENDING", "ADMIN_REVIEWED"], "description": "Clear distinction between phone verification and manual admin review." },
+        "documentsVerified": { "type": "boolean", "description": "Admin-only flag confirming supporting documents were reviewed." },
+        "accountStatus": { "type": "string", "enum": ["ACTIVE", "SUSPENDED"], "description": "Moderation lifecycle state." },
+        "suspiciousFlagsCount": { "type": "integer", "description": "Count of suspicious activity flags or reports." },
+        "profileViews": { "type": "integer", "description": "Total profile view counter." },
+        "completedJobsCount": { "type": "integer", "description": "Verified completed support requests count." },
+        "averageRating": { "type": "number", "description": "Average star rating 0.0-5.0." },
+        "reviewCount": { "type": "integer", "description": "Total verified reviews count." },
+        "lastReviewId": { "type": "string", "description": "Last applied review ID for atomic stat sync." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "uid", "fullName", "photoUrl", "professionalType", "customProfessionalType",
+        "phoneHash", "phoneLast4", "phoneVerified", "phoneVisibility",
+        "state", "district", "city", "cityLower", "pinCode", "publicServiceLocation",
+        "approxLatitude", "approxLongitude", "approxGeohash", "locationVisibility",
+        "experienceYears", "workshopName", "languagesKnown", "availabilityStatus",
+        "pauseNewRequests", "serviceRadiusKm", "shortDescription",
+        "vehicleCategories", "vehicleBrands", "skills",
+        "published", "profileCompletionPct", "verificationStatus", "documentsVerified",
+        "accountStatus", "suspiciousFlagsCount", "profileViews", "completedJobsCount",
+        "averageRating", "reviewCount", "createdAt", "updatedAt"
+      ]
+    },
+    "ProfessionalPrivateDetails": {
+      "title": "ProfessionalPrivateDetails",
+      "description": "Strictly owner-and-admin-only PII including complete private address, verified phone, email, and exact GPS coordinates.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "phoneNumber": { "type": "string", "description": "Verified mobile number." },
+        "email": { "type": "string", "description": "Optional email address." },
+        "privateAddress": { "type": "string", "description": "Private complete street address (never exposed to public)." },
+        "exactLatitude": { "type": "number", "description": "Exact GPS latitude." },
+        "exactLongitude": { "type": "number", "description": "Exact GPS longitude." },
+        "verificationDocUrls": { "type": "array", "description": "Optional verification document Storage URLs." },
+        "adminNotes": { "type": "string", "description": "Admin moderation notes." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["uid", "phoneNumber", "email", "privateAddress", "exactLatitude", "exactLongitude", "verificationDocUrls", "adminNotes", "createdAt", "updatedAt"]
+    },
+    "ProfessionalContactPhone": {
+      "title": "ProfessionalContactPhone",
+      "description": "Consent-gated verified phone contact document readable by signed-in users only when phoneVisibility is enabled.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "phoneNumber": { "type": "string", "description": "Verified contact number." },
+        "whatsappEnabled": { "type": "boolean", "description": "Whether WhatsApp outreach is enabled." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["uid", "phoneNumber", "whatsappEnabled", "updatedAt"]
+    },
+    "SupportRequest": {
+      "title": "SupportRequest",
+      "description": "Vehicle support or dispatch request sent by a user to a verified professional.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Requester Firebase Auth UID." },
+        "requesterName": { "type": "string", "description": "Requester display name." },
+        "requesterPhone": { "type": "string", "description": "Optional requester contact phone shared with assigned professional." },
+        "professionalId": { "type": "string", "description": "Target professional document ID." },
+        "professionalUid": { "type": "string", "description": "Target professional Firebase Auth UID." },
+        "professionalName": { "type": "string", "description": "Target professional full name." },
+        "professionalPhoneRevealed": { "type": "string", "description": "Verified phone shared by professional when accepting request." },
+        "vehicleCategory": { "type": "string", "description": "Vehicle category." },
+        "vehicleBrand": { "type": "string", "description": "Vehicle brand." },
+        "vehicleModel": { "type": "string", "description": "Vehicle model." },
+        "vehicleYear": { "type": "string", "description": "Optional vehicle manufacturing year." },
+        "problemDescription": { "type": "string", "description": "Detailed breakdown or diagnostic issue." },
+        "dtcCode": { "type": "string", "description": "Optional fault or DTC code." },
+        "photoUrls": { "type": "array", "description": "Firebase Storage URLs for problem photos or scanner screenshots." },
+        "locationText": { "type": "string", "description": "Service location text." },
+        "latitude": { "type": "number", "description": "Service location latitude." },
+        "longitude": { "type": "number", "description": "Service location longitude." },
+        "supportType": { "type": "string", "enum": ["PHONE_CONSULTATION", "ONLINE_TECH_SUPPORT", "WORKSHOP_VISIT", "ON_SITE_SERVICE", "EMERGENCY_ROADSIDE"], "description": "Requested mode of support." },
+        "status": { "type": "string", "enum": ["PENDING", "ACCEPTED", "IN_PROGRESS", "COMPLETED", "REJECTED", "CANCELLED"], "description": "Workflow state." },
+        "statusNote": { "type": "string", "description": "Status update or rejection reason." },
+        "reviewed": { "type": "boolean", "description": "True once requester submits a verified job review." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "userId", "requesterName", "requesterPhone", "professionalId", "professionalUid",
+        "professionalName", "professionalPhoneRevealed", "vehicleCategory", "vehicleBrand",
+        "vehicleModel", "vehicleYear", "problemDescription", "dtcCode", "photoUrls",
+        "locationText", "latitude", "longitude", "supportType", "status", "statusNote",
+        "reviewed", "createdAt", "updatedAt"
+      ]
+    },
+    "ProfessionalReview": {
+      "title": "ProfessionalReview",
+      "description": "Verified completed-job review and multi-criteria feedback for a professional (document ID equals requestId).",
+      "type": "object",
+      "properties": {
+        "requestId": { "type": "string", "description": "Completed support request document ID." },
+        "professionalId": { "type": "string", "description": "Reviewed professional ID." },
+        "userId": { "type": "string", "description": "Reviewer Firebase Auth UID." },
+        "reviewerName": { "type": "string", "description": "Reviewer display name." },
+        "overallRating": { "type": "integer", "description": "Overall rating 1-5." },
+        "serviceQualityRating": { "type": "integer", "description": "Service quality score 1-5." },
+        "serviceQualityFeedback": { "type": "string", "description": "Service quality notes." },
+        "behaviourRating": { "type": "integer", "description": "Professional behaviour score 1-5." },
+        "behaviourFeedback": { "type": "string", "description": "Behaviour feedback." },
+        "technicalKnowledgeRating": { "type": "integer", "description": "Technical knowledge score 1-5." },
+        "technicalKnowledgeFeedback": { "type": "string", "description": "Technical knowledge notes." },
+        "writtenReview": { "type": "string", "description": "Detailed written review." },
+        "moderationStatus": { "type": "string", "enum": ["VISIBLE", "FLAGGED", "HIDDEN"], "description": "Moderation visibility status." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "requestId", "professionalId", "userId", "reviewerName", "overallRating",
+        "serviceQualityRating", "serviceQualityFeedback", "behaviourRating", "behaviourFeedback",
+        "technicalKnowledgeRating", "technicalKnowledgeFeedback", "writtenReview",
+        "moderationStatus", "createdAt", "updatedAt"
+      ]
+    },
+    "NetworkNotification": {
+      "title": "NetworkNotification",
+      "description": "In-app alert for new support requests, status transitions, reviews, and moderation events.",
+      "type": "object",
+      "properties": {
+        "recipientUid": { "type": "string", "description": "Recipient Firebase Auth UID." },
+        "senderUid": { "type": "string", "description": "Triggering user Firebase Auth UID." },
+        "type": { "type": "string", "enum": ["SUPPORT_REQUEST_NEW", "SUPPORT_REQUEST_STATUS", "REVIEW_RECEIVED", "ACCOUNT_MODERATION"], "description": "Notification type." },
+        "title": { "type": "string", "description": "Alert headline." },
+        "body": { "type": "string", "description": "Alert detail message." },
+        "relatedId": { "type": "string", "description": "Related request or profile ID." },
+        "read": { "type": "boolean", "description": "Whether recipient marked as read." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["recipientUid", "senderUid", "type", "title", "body", "relatedId", "read", "createdAt", "updatedAt"]
+    },
+    "ModerationReport": {
+      "title": "ModerationReport",
+      "description": "User report flagging a professional profile or review for admin moderation.",
+      "type": "object",
+      "properties": {
+        "reporterUid": { "type": "string", "description": "Reporting user Firebase Auth UID." },
+        "targetType": { "type": "string", "enum": ["PROFESSIONAL", "REVIEW"], "description": "Target entity type." },
+        "targetId": { "type": "string", "description": "Target document ID." },
+        "professionalId": { "type": "string", "description": "Associated professional ID." },
+        "reason": { "type": "string", "description": "Report reason category." },
+        "details": { "type": "string", "description": "Report explanation." },
+        "status": { "type": "string", "enum": ["OPEN", "REVIEWED", "DISMISSED", "ACTION_TAKEN"], "description": "Moderation resolution status." },
+        "adminResolutionNote": { "type": "string", "description": "Admin resolution note." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["reporterUid", "targetType", "targetId", "professionalId", "reason", "details", "status", "adminResolutionNote", "createdAt", "updatedAt"]
+    },
+    "NetworkCatalogConfig": {
+      "title": "NetworkCatalogConfig",
+      "description": "Admin-managed additional vehicle brands and technical skills for the Mechanic & Engineer Network.",
+      "type": "object",
+      "properties": {
+        "customBrands": { "type": "array", "description": "Admin-approved additional vehicle brands." },
+        "customSkills": { "type": "array", "description": "Admin-approved additional technical skills." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()." }
+      },
+      "required": ["customBrands", "customSkills", "updatedAt"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Trusted network moderator record provisioned out-of-band.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Admin Firebase Auth UID." },
+        "role": { "type": "string", "description": "Admin role label." }
+      },
+      "required": ["uid", "role"]
+    }
+  },
+  "firestore": {
+    "/counters/{counterId}": {
+      "schema": "UserIdCounter",
+      "description": "Atomic counter (counters/user_ids) allocating sequential VD-XXXXXX User IDs."
+    },
+    "/identity_registry/{entryId}": {
+      "schema": "IdentityRegistryEntry",
+      "description": "Privacy-preserving SHA-256 identity uniqueness index preventing duplicate accounts per verified email or phone."
+    },
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "Owner-isolated technician profile and selected dispatch hub."
+    },
+    "/users/{userId}/repair_orders/{orderId}": {
+      "schema": "RepairOrder",
+      "description": "User-owned diagnostic repair orders with terminal RESOLVED state locking."
+    },
+    "/users/{userId}/vehicles/{vehicleId}": {
+      "schema": "Vehicle",
+      "description": "User-owned vehicles and construction machinery profiles."
+    },
+    "/users/{userId}/fuel_entries/{entryId}": {
+      "schema": "FuelEntry",
+      "description": "User-owned daily fuel, CNG, diesel, and EV charging entries."
+    },
+    "/users/{userId}/fleet_expenses/{expenseId}": {
+      "schema": "FleetExpense",
+      "description": "User-owned fleet operating expenses."
+    },
+    "/users/{userId}/expense_reports/{reportId}": {
+      "schema": "ExpenseReport",
+      "description": "User-owned exported PDF expense report records."
+    },
+    "/users/{userId}/expense_budgets/{budgetId}": {
+      "schema": "ExpenseBudget",
+      "description": "User-owned monthly spending budgets per category or overall cap."
+    },
+    "/users/{userId}/vehicle_documents/{documentId}": {
+      "schema": "VehicleDocument",
+      "description": "User-owned compliance document vault records."
+    },
+    "/users/{userId}/vault_folders/{folderId}": {
+      "schema": "VaultFolder",
+      "description": "User-owned custom document vault folders."
+    },
+    "/users/{userId}/vault_logs/{logId}": {
+      "schema": "VaultLog",
+      "description": "User-owned immutable document vault activity logs."
+    },
+    "/users/{userId}/vault_settings/{settingId}": {
+      "schema": "VaultReminderPrefs",
+      "description": "User-owned expiry reminder schedules and local notification settings."
+    },
+    "/users/{userId}/maintenance_logs/{logId}": {
+      "schema": "MaintenanceLog",
+      "description": "User-owned preventive maintenance reminders."
+    },
+    "/users/{userId}/service_bookings/{bookingId}": {
+      "schema": "ServiceBooking",
+      "description": "User-owned mobile engineer and home repair bookings."
+    },
+    "/users/{userId}/bookmarks/{bookmarkId}": {
+      "schema": "BookmarkItem",
+      "description": "User-owned technical manual, DTC, and photo inspection bookmarks."
+    },
+    "/users/{userId}/vision_scans/{scanId}": {
+      "schema": "VisionScan",
+      "description": "User-owned TVA AI Vision saved inspection reports and follow-up chats."
+    },
+    "/professionals/{professionalId}": {
+      "schema": "ProfessionalPublicProfile",
+      "description": "Public searchable mechanic and engineer marketplace profile."
+    },
+    "/professionals/{professionalId}/private/details": {
+      "schema": "ProfessionalPrivateDetails",
+      "description": "Owner-and-admin-only private address, phone, email, and exact GPS location."
+    },
+    "/professionals/{professionalId}/contact/phone": {
+      "schema": "ProfessionalContactPhone",
+      "description": "Consent-gated verified contact phone readable by signed-in users only when phoneVisibility is enabled."
+    },
+    "/supportRequests/{requestId}": {
+      "schema": "SupportRequest",
+      "description": "Vehicle support requests linking requesters and professionals with strict workflow state transitions."
+    },
+    "/professionalReviews/{reviewId}": {
+      "schema": "ProfessionalReview",
+      "description": "Verified completed-job ratings and reviews (reviewId == requestId)."
+    },
+    "/notifications/{notificationId}": {
+      "schema": "NetworkNotification",
+      "description": "Recipient-isolated in-app notifications for support requests, reviews, and moderation."
+    },
+    "/moderationReports/{reportId}": {
+      "schema": "ModerationReport",
+      "description": "User reports against profiles or reviews handled by Network Admins."
+    },
+    "/networkCatalog/{docId}": {
+      "schema": "NetworkCatalogConfig",
+      "description": "Admin-managed extra vehicle brands and skills catalog."
+    },
+    "/admins/{uid}": {
+      "schema": "AdminUser",
+      "description": "Trusted administrator lookup documents."
+    }
+  }
+}

@@ -1,0 +1,1092 @@
+[
+  {
+    "id": "GEN-P0299",
+    "code": "P0299",
+    "baseCode": "P0299",
+    "failureTypeByte": "",
+    "standardTitle": "Turbocharger / Supercharger 'A' Underboost Condition",
+    "descriptionEn": "Measured intake manifold boost pressure stays consistently below the ECM target pressure during engine acceleration under load.",
+    "descriptionHi": "लोड के समय टर्बोचार्जर से इंजन तक पहुंचने वाला बूस्ट प्रेशर तय मानक से कम है — इंटरकूलर पाइप लीक, VGT वैक्यूम एक्चुएटर या बूस्ट सेंसर की जांच करें।",
+    "category": "P",
+    "classification": "GENERIC_OBD2",
+    "systemSubsystem": "Forced Induction / VGT Turbocharger Control",
+    "affectedComponents": [
+      "VGT Turbocharger Actuator",
+      "Intercooler Charge Air Hoses",
+      "MAP / Boost Pressure Sensor",
+      "N75 Vacuum Solenoid Valve"
+    ],
+    "manufacturer": "Generic",
+    "compatibleModels": [
+      "Tata Harrier / Safari",
+      "Mahindra Scorpio-N / XUV700",
+      "Hyundai Creta CRDi",
+      "VW Virtus / Polo TDI"
+    ],
+    "applicableYears": "2014 – 2026",
+    "symptoms": [
+      "Sluggish pickup and delayed throttle response above 1,800 RPM",
+      "Audible air hissing or whistling noise from engine bay under acceleration",
+      "Vehicle enters limp-home mode with Check Engine Light (MIL) active"
+    ],
+    "warningLights": ["MIL", "Glow Plug / Drivetrain Alert"],
+    "possibleCauses": [
+      {
+        "likelihood": "HIGH",
+        "text": "Split or loose silicone intercooler charge pipe or blown turbo outlet O-ring",
+        "system": "Intake & Charge Air"
+      },
+      {
+        "likelihood": "HIGH",
+        "text": "Carbon-seized VGT turbine vanes or ruptured vacuum diaphragm on turbo actuator",
+        "system": "Turbocharger Assembly"
+      },
+      {
+        "likelihood": "MEDIUM",
+        "text": "Cracked vacuum supply hose or sluggish N75 boost control solenoid",
+        "system": "Vacuum Control"
+      },
+      {
+        "likelihood": "LOW",
+        "text": "Oil-fouled MAP sensor reading falsely low boost pressure",
+        "system": "Sensors"
+      }
+    ],
+    "requiredTools": [
+      {
+        "tool": "OBD-II Live Data Scanner",
+        "specification": "PIDs: Commanded Boost vs Actual MAP (kPa/bar)",
+        "expectedMeasurement": "Actual boost within ±10 kPa of commanded target under 2,500 RPM pull"
+      },
+      {
+        "tool": "Handheld Vacuum Pump & Smoke Leak Tester",
+        "specification": "Vacuum 0–30 inHg / Smoke 1.5 Bar pressure",
+        "expectedMeasurement": "VGT actuator holds -20 inHg with zero pressure bleed-down"
+      },
+      {
+        "tool": "Digital Multimeter",
+        "specification": "DC Volts 0–20V / Resistance Ohms",
+        "expectedMeasurement": "MAP 5.0V ref; N75 solenoid coil 14–18 Ohms"
+      }
+    ],
+    "safetyPrecautions": [
+      "Turbocharger housing and exhaust downpipe reach 700°C; allow minimum 45 minutes cooldown.",
+      "Keep fingers and loose clothing clear of turbo compressor inlet during boost testing."
+    ],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "Pressurized Smoke Test of Charge Air Circuit",
+        "procedure": "Cap airbox outlet and inject 1.2 Bar smoke through intercooler piping to reveal splits in silicone boots or intercooler end-tanks.",
+        "toolRequired": "Intake Smoke Leak Tester",
+        "expectedReading": "Zero smoke leaks across all clamps, intercooler fins, and throttle seals"
+      },
+      {
+        "step": 2,
+        "title": "VGT Actuator Rod Travel & Vacuum Hold Test",
+        "procedure": "Apply -18 inHg vacuum directly to VGT actuator pod and watch linkage rod movement.",
+        "toolRequired": "Mityvac Hand Vacuum Pump",
+        "expectedReading": "Smooth 12–15 mm full linkage travel; holds vacuum steady for 60 seconds"
+      },
+      {
+        "step": 3,
+        "title": "Compare KOEO MAP vs Barometric Pressure",
+        "procedure": "With ignition ON and engine OFF, compare MAP sensor kPa against local Baro PID on scan tool.",
+        "toolRequired": "OBD-II Diagnostic Scanner",
+        "expectedReading": "Within ±3 kPa of ambient atmospheric pressure (~100 kPa at sea level)"
+      }
+    ],
+    "wiringHarnessChecks": [
+      "Inspect 3-pin MAP sensor connector for oil wicking and verify Pin 1 (5V), Pin 2 (GND), and Pin 3 (Signal ~1.4V at idle).",
+      "Check N75 boost control solenoid 2-pin pigtail for 12V battery feed and intact ECU PWM ground wire."
+    ],
+    "multimeterScanToolInstructions": [
+      "Graph 'Target Boost Pressure' and 'Measured Boost Pressure' simultaneously during a 3rd-gear 1,500–3,200 RPM pull.",
+      "Actuate VGT Duty Cycle output test (0% to 90%) via bi-directional scan tool and observe vane arm sweep."
+    ],
+    "recommendedRepairActions": [
+      "Replace split intercooler charge hose and torque heavy-duty T-bolt clamps to 6 Nm.",
+      "Clean soot-bound VGT unison ring or replace faulty turbocharger vacuum/electronic actuator.",
+      "Clean oil-fouled MAP sensor with MAF/electronics-safe cleaner or replace with OEM unit."
+    ],
+    "postRepairVerification": [
+      "Clear P0299 and reset turbo actuator learned limits where applicable.",
+      "Road test under full acceleration and confirm Actual Boost tracks Target Boost within 0.1 Bar."
+    ],
+    "relatedCodes": ["P0234", "P2263", "P0101", "P0400"],
+    "verificationStatus": "VERIFIED",
+    "isGeneric": true,
+    "severity": "HIGH",
+    "domain": "CAR",
+    "systemType": "MECHANICAL",
+    "recommendedOemPart": "OEM VGT Turbo Actuator & Charge Air Hose Kit"
+  },
+  {
+    "id": "GEN-P0AA6",
+    "code": "P0AA6",
+    "baseCode": "P0AA6",
+    "failureTypeByte": "",
+    "standardTitle": "Hybrid / EV High-Voltage Battery System Isolation Fault",
+    "descriptionEn": "High-voltage DC bus positive or negative rail has leaked insulation resistance to vehicle chassis ground below the safety threshold (< 500 Ohm/V).",
+    "descriptionHi": "ईवी/हाइब्रिड की हाई-वोल्टेज बैटरी (400V/800V) में अर्थ लीकेज (आइसोलेशन फॉल्ट) पाया गया है — बिना 1000V इंसुलेटेड दस्तानों के ऑरेंज केबल न छुएं।",
+    "category": "P",
+    "classification": "GENERIC_OBD2",
+    "systemSubsystem": "High-Voltage Battery Pack & HV Isolation Monitoring (BMS)",
+    "affectedComponents": [
+      "HV Battery Pack Busbars",
+      "On-Board Electric AC Compressor",
+      "PTC Cabin HV Heater",
+      "Traction Inverter & Orange HV Cables"
+    ],
+    "manufacturer": "Generic",
+    "compatibleModels": [
+      "Tata Nexon EV / Punch EV",
+      "MG ZS EV / Windsor EV",
+      "Mahindra XUV400",
+      "Hyundai Kona / Ioniq 5",
+      "Toyota Hyryder / Innova Hycross"
+    ],
+    "applicableYears": "2019 – 2026",
+    "symptoms": [
+      "Vehicle refuses to enter READY drive mode after key-off",
+      "Red HV Battery / Isolation Warning lamp active on cluster",
+      "AC charging fails to initiate or trips EVSE ground fault protection"
+    ],
+    "warningLights": ["HV Isolation Lamp", "Ready Off", "MIL"],
+    "possibleCauses": [
+      {
+        "likelihood": "HIGH",
+        "text": "Moisture ingress inside underbody HV battery connector or punctured orange HV harness",
+        "system": "HV Harness & Pack"
+      },
+      {
+        "likelihood": "HIGH",
+        "text": "Internal winding insulation breakdown in HV electric AC compressor (ester oil contamination)",
+        "system": "HV Thermal / AC"
+      },
+      {
+        "likelihood": "MEDIUM",
+        "text": "Shorted PTC coolant heater element or leaking DC-DC converter housing",
+        "system": "Auxiliary HV Loads"
+      }
+    ],
+    "requiredTools": [
+      {
+        "tool": "CAT III 1000V Insulation Megohmmeter (Fluke 1507)",
+        "specification": "500V DC test voltage across HV+ / HV- to chassis",
+        "expectedMeasurement": "> 500 MOhm total system isolation (> 500 Ohm/Volt minimum)"
+      },
+      {
+        "tool": "Class 0 1000V Insulated Safety Gloves & Dielectric Mat",
+        "specification": "EN 60903 / ASTM D120 certified",
+        "expectedMeasurement": "Air-pinch leak check passed prior to touching orange HV components"
+      }
+    ],
+    "safetyPrecautions": [
+      "LETHAL VOLTAGE (350V–800V DC): Wear certified Class 0 1000V insulated gloves and remove Service Disconnect Plug before touching HV connectors.",
+      "Wait 10 minutes after removing MSD/Service Plug and confirm < 10V DC across inverter capacitors before probing."
+    ],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "De-energize HV System & Verify Zero Energy",
+        "procedure": "Turn ignition OFF, remove key 5 meters from car, pull HV Manual Service Disconnect (MSD), wait 10 minutes, and verify 0V DC on inverter bus.",
+        "toolRequired": "CAT III 1000V Multimeter + Class 0 Gloves",
+        "expectedReading": "0.0V – 2.0V DC residual voltage"
+      },
+      {
+        "step": 2,
+        "title": "Branch-by-Branch Megohm Isolation Test",
+        "procedure": "Unplug HV AC compressor, PTC heater, and DC-DC branch harnesses sequentially; test each branch to chassis ground at 500V DC.",
+        "toolRequired": "Fluke 1507 Insulation Tester",
+        "expectedReading": "Healthy branches > 200 MOhm; faulty branch drops below 2 MOhm"
+      }
+    ],
+    "wiringHarnessChecks": [
+      "Inspect orange corrugated HV conduit along subframe for gravel abrasion or rodent bites.",
+      "Check HV interlock loop (HVIL) 2-pin signal continuity inside every orange plug lock."
+    ],
+    "multimeterScanToolInstructions": [
+      "Read BMS Freeze Frame PID 'Positive Isolation Resistance (kOhm)' and 'Negative Isolation Resistance (kOhm)' to identify which rail leaked first.",
+      "Perform Zero-Potential verification test on a known 12V source before and after measuring HV busbar."
+    ],
+    "recommendedRepairActions": [
+      "Replace failed HV AC compressor using strictly POE non-conductive compressor oil (never PAG oil).",
+      "Replace corroded underbody HV harness and pressure-test battery breather membrane."
+    ],
+    "postRepairVerification": [
+      "Verify total HV bus isolation > 500 MOhm before reinstalling Manual Service Disconnect.",
+      "Clear BMS latched isolation lock via OEM scan tool and confirm READY mode & fast charging."
+    ],
+    "relatedCodes": ["P0A0D", "P0A80", "P0A7F", "U0100"],
+    "verificationStatus": "VERIFIED",
+    "isGeneric": true,
+    "severity": "CRITICAL",
+    "domain": "EV",
+    "systemType": "ELECTRICAL",
+    "recommendedOemPart": "OEM HV Isolation Harness Seal & POE AC Compressor"
+  },
+  {
+    "id": "GEN-B0001",
+    "code": "B0001",
+    "baseCode": "B0001",
+    "failureTypeByte": "",
+    "standardTitle": "Driver Frontal Stage 1 Deployment Control (Squib Circuit)",
+    "descriptionEn": "SRS Airbag Control Module detected open circuit, high resistance, or short-to-ground across the driver steering wheel frontal airbag squib igniter.",
+    "descriptionHi": "ड्राइवर स्टीयरिंग एयरबैग (SRS) के क्लॉक स्प्रिंग या स्क्विब सर्किट में हाई रेजिस्टेंस या ओपन सर्किट है — क्लॉक स्प्रिंग और येलो कपलर चेक करें।",
+    "category": "B",
+    "classification": "GENERIC_OBD2",
+    "systemSubsystem": "Supplemental Restraint System (SRS Airbag & Clock Spring)",
+    "affectedComponents": [
+      "Steering Column Clock Spring (Spiral Cable)",
+      "Driver Frontal Airbag Module",
+      "SRS Control Unit (ACU)"
+    ],
+    "manufacturer": "Generic",
+    "compatibleModels": [
+      "Maruti Suzuki Swift / Baleno / Grand Vitara",
+      "Hyundai i20 / Creta",
+      "Kia Seltos / Sonet",
+      "Honda City / Amaze"
+    ],
+    "applicableYears": "2015 – 2026",
+    "symptoms": [
+      "Red SRS Airbag warning lamp permanently illuminated on instrument cluster",
+      "Horn or steering-mounted audio/cruise buttons intermittently fail when turning wheel",
+      "Driver frontal airbag disabled in crash safety state"
+    ],
+    "warningLights": ["SRS Airbag", "Cluster Alert"],
+    "possibleCauses": [
+      {
+        "likelihood": "HIGH",
+        "text": "Broken internal FFC ribbon traces inside steering clock spring (spiral cable)",
+        "system": "Steering Column"
+      },
+      {
+        "likelihood": "MEDIUM",
+        "text": "Loose yellow CPA locking tab under steering column or behind airbag inflator",
+        "system": "Wiring & Connectors"
+      },
+      {
+        "likelihood": "LOW",
+        "text": "Faulty driver airbag inflator squib or ACU driver stage",
+        "system": "SRS Module"
+      }
+    ],
+    "requiredTools": [
+      {
+        "tool": "OBD-II SRS-Capable Scan Tool",
+        "specification": "Live Squib Resistance PID (Ohms)",
+        "expectedMeasurement": "1.8 – 2.8 Ohms nominal across Stage 1 igniter"
+      },
+      {
+        "tool": "2.2 Ohm SRS Airbag Simulator Resistor",
+        "specification": "0.5W precision resistor load",
+        "expectedMeasurement": "Replaces squib during safe circuit verification"
+      }
+    ],
+    "safetyPrecautions": [
+      "EXPLOSIVE PYROTECHNIC HAZARD: Disconnect 12V battery negative cable and wait minimum 10 minutes before touching any yellow SRS connector.",
+      "NEVER measure airbag squib resistance directly with an analog/digital ohmmeter — meter test current can fire the inflator!"
+    ],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "Read Live SRS Squib Resistance PID via Scan Tool",
+        "procedure": "Connect SRS scan tool and inspect Driver Stage 1 Resistance PID while rotating steering wheel slowly left and right.",
+        "toolRequired": "Diagnostic Scan Tool (SRS Live Data)",
+        "expectedReading": "Steady 2.0–2.6 Ohms; spikes > 4.5 Ohms when turning indicate broken clock spring"
+      },
+      {
+        "step": 2,
+        "title": "Substitute Squib with 2.2 Ohm SRS Test Resistor",
+        "procedure": "After 10-minute battery-off discharge, unplug driver airbag yellow plug and insert calibrated 2.2 Ohm simulator; reconnect battery and clear code.",
+        "toolRequired": "2.2 Ohm SRS Simulator",
+        "expectedReading": "Code clears and stays OFF -> confirms faulty clock spring/airbag; stays active -> check ACU harness"
+      }
+    ],
+    "wiringHarnessChecks": [
+      "Verify yellow connector CPA (Connector Position Assurance) clip snaps flush; unlatched CPA trips internal shorting bar!",
+      "Inspect under-column 4-pin yellow harness continuity between clock spring base and ACU module."
+    ],
+    "multimeterScanToolInstructions": [
+      "Only probe harness continuity with BOTH battery disconnected AND airbag inflator removed to a safe storage tray facing upward.",
+      "Use Scan Tool Live PIDs exclusively for squib ohm checks."
+    ],
+    "recommendedRepairActions": [
+      "Center front wheels straight ahead and install OEM Steering Clock Spring with transport locking pin in place.",
+      "Seat yellow CPA locking clips firmly and clear latched SRS fault codes."
+    ],
+    "postRepairVerification": [
+      "Verify SRS warning lamp performs 6-second bulb check at Key-ON and switches OFF cleanly.",
+      "Turn steering lock-to-lock twice and confirm B0001 does not return."
+    ],
+    "relatedCodes": ["B0002", "B1000", "B1346", "U0151"],
+    "verificationStatus": "VERIFIED",
+    "isGeneric": true,
+    "severity": "HIGH",
+    "domain": "CAR",
+    "systemType": "ELECTRICAL",
+    "recommendedOemPart": "OEM Steering Clock Spring (Spiral Cable) Assembly"
+  },
+  {
+    "id": "GEN-C0035",
+    "code": "C0035",
+    "baseCode": "C0035",
+    "failureTypeByte": "",
+    "standardTitle": "Left Front Wheel Speed Sensor Circuit Malfunction",
+    "descriptionEn": "ABS / ESC module reports missing, erratic, or implausible frequency signal from the Left Front Wheel Speed Sensor.",
+    "descriptionHi": "बाएं आगे के पहिए के ABS स्पीड सेंसर का सिग्नल कट गया है या मैग्नेटिक रिंग गंदी है — सेंसर वायर और बेयरिंग रिंग चेक करें।",
+    "category": "C",
+    "classification": "GENERIC_OBD2",
+    "systemSubsystem": "Anti-Lock Braking System (ABS) & Electronic Stability Control",
+    "affectedComponents": [
+      "Left Front Active AMR Wheel Speed Sensor",
+      "Wheel Bearing Magnetic Encoder Ring",
+      "ABS Harness & Hydraulic Modulator (HCU)"
+    ],
+    "manufacturer": "Generic",
+    "compatibleModels": [
+      "Hyundai Creta / Venue",
+      "Maruti Suzuki Baleno / Dzire",
+      "Tata Altroz / Nexon",
+      "Honda City / Elevate"
+    ],
+    "applicableYears": "2015 – 2026",
+    "symptoms": [
+      "ABS, ESC, and Hill-Hold warning lights illuminated on dashboard",
+      "False brake pedal pulsation under gentle braking below 15 km/h",
+      "Automatic disabling of Traction Control and Cruise Control"
+    ],
+    "warningLights": ["ABS", "ESC / Traction", "Brake"],
+    "possibleCauses": [
+      {
+        "likelihood": "HIGH",
+        "text": "Pinched or severed ABS sensor cable near strut knuckle bracket",
+        "system": "Wiring & Connectors"
+      },
+      {
+        "likelihood": "HIGH",
+        "text": "Iron brake dust or damaged magnetic tone ring on inner wheel bearing seal",
+        "system": "Wheel Hub & Encoder"
+      },
+      {
+        "likelihood": "MEDIUM",
+        "text": "Internal Hall/AMR IC failure in left front wheel speed sensor",
+        "system": "Sensors"
+      }
+    ],
+    "requiredTools": [
+      {
+        "tool": "ABS Live Data Scanner",
+        "specification": "All 4 wheel speed km/h graphing",
+        "expectedMeasurement": "All 4 wheels match within ±1 km/h on straight roll"
+      },
+      {
+        "tool": "Digital Multimeter & Magnetic Flux Card",
+        "specification": "DC Volts + mA current pulse",
+        "expectedMeasurement": "11.5–12.5V bias; 7mA/14mA current square wave on spin"
+      }
+    ],
+    "safetyPrecautions": [
+      "Support front axle with rated jack stands before removing wheel for hub inspection.",
+      "Inform driver ABS emergency modulation is disabled until fault is repaired."
+    ],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "Compare 4-Wheel Speed PIDs During Low-Speed Roll",
+        "procedure": "Graph FL, FR, RL, RR wheel speeds while rolling forward at 15 km/h.",
+        "toolRequired": "ABS Diagnostic Scanner",
+        "expectedReading": "FL matches FR/RL/RR smoothly without zero-dropouts"
+      },
+      {
+        "step": 2,
+        "title": "Sensor Bias Voltage & Harness Continuity Check",
+        "procedure": "Unplug 2-pin sensor connector inside fender liner and measure Key-ON supply voltage.",
+        "toolRequired": "Fluke Digital Multimeter",
+        "expectedReading": "11.5V – 12.5V reference voltage on supply pin"
+      }
+    ],
+    "wiringHarnessChecks": [
+      "Flex the 2-wire ABS lead at the strut clamp while watching scanner speed or resistance.",
+      "Inspect fender connector pins for green water corrosion."
+    ],
+    "multimeterScanToolInstructions": [
+      "Insert 100-Ohm resistor in series on signal line and measure voltage toggle (0.7V vs 1.4V) while turning hub slowly.",
+      "Do NOT connect ohmmeter directly across active semiconductor AMR sensors."
+    ],
+    "recommendedRepairActions": [
+      "Clean rust jacking from steering knuckle bore and install OEM Left Front ABS Sensor.",
+      "Replace wheel bearing if magnetic encoder seal is torn or delaminated."
+    ],
+    "postRepairVerification": [
+      "Clear C0035, drive above 25 km/h to let ABS complete self-check, and confirm all warning lamps stay OFF."
+    ],
+    "relatedCodes": ["C0040", "C0045", "C0050", "U0121"],
+    "verificationStatus": "VERIFIED",
+    "isGeneric": true,
+    "severity": "HIGH",
+    "domain": "CAR",
+    "systemType": "ELECTRICAL",
+    "recommendedOemPart": "Bosch Left Front Active Wheel Speed Sensor"
+  },
+  {
+    "id": "GEN-U0100",
+    "code": "U0100",
+    "baseCode": "U0100",
+    "failureTypeByte": "",
+    "standardTitle": "Lost Communication With ECM / PCM 'A'",
+    "descriptionEn": "Gateway, BCM, ABS, or Instrument Cluster failed to receive periodic high-speed CAN bus messages from the Engine Control Module within timeout window.",
+    "descriptionHi": "CAN बस नेटवर्क पर ECM/PCM के साथ संचार टूट गया है — ECM मेन फ्यूज, इग्निशन रिले और OBD पिन 6 व 14 पर 60 ओम रेजिस्टेंस चेक करें।",
+    "category": "U",
+    "classification": "GENERIC_OBD2",
+    "systemSubsystem": "High-Speed Controller Area Network (CAN-C Bus)",
+    "affectedComponents": [
+      "Engine Control Module (ECM)",
+      "ECM Main Relay & 15A/20A Power Fuses",
+      "CAN-High (Pin 6) & CAN-Low (Pin 14) Twisted Pair"
+    ],
+    "manufacturer": "Generic",
+    "compatibleModels": [
+      "Tata Nexon / Harrier",
+      "Maruti Suzuki Swift / Brezza",
+      "Mahindra XUV700",
+      "Toyota Innova Crysta"
+    ],
+    "applicableYears": "2012 – 2026",
+    "symptoms": [
+      "Engine cranks with zero spark/fuel or refuses to crank",
+      "Multiple cluster alerts (MIL, ABS, EPS, Immobiliser flashing)",
+      "Cooling fan runs at 100% emergency speed with key ON"
+    ],
+    "warningLights": ["MIL", "Immobiliser", "ABS", "CAN Fault"],
+    "possibleCauses": [
+      {
+        "likelihood": "HIGH",
+        "text": "Blown ECM main power fuse or burnt ECM relay contact",
+        "system": "Power Distribution"
+      },
+      {
+        "likelihood": "HIGH",
+        "text": "Open/shorted CAN-High or CAN-Low wire or loose 120-Ohm terminating resistor",
+        "system": "CAN Bus Network"
+      },
+      {
+        "likelihood": "MEDIUM",
+        "text": "Corroded engine block/chassis ground strap G101",
+        "system": "Ground Circuit"
+      }
+    ],
+    "requiredTools": [
+      {
+        "tool": "Digital Multimeter",
+        "specification": "Resistance Ohms + DC Volts",
+        "expectedMeasurement": "60 Ohms ± 2 Ohms across OBD Pin 6 & Pin 14 (battery disconnected)"
+      },
+      {
+        "tool": "2-Channel Oscilloscope",
+        "specification": "CAN-H / CAN-L differential waveform",
+        "expectedMeasurement": "CAN-H 2.5V->3.5V mirror of CAN-L 2.5V->1.5V"
+      }
+    ],
+    "safetyPrecautions": [
+      "Disconnect negative battery cable before measuring CAN bus resistance to prevent false ohmmeter readings or module surge.",
+      "Do not pierce CAN twisted-pair insulation; always use rear-entry silicone back-probes."
+    ],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "OBD-II DLC Pin 6 to Pin 14 Terminating Resistance",
+        "procedure": "Disconnect battery negative terminal, wait 2 minutes for caps to bleed, and measure Ohms across Pin 6 (CAN-H) and Pin 14 (CAN-L).",
+        "toolRequired": "Digital Multimeter",
+        "expectedReading": "58 – 62 Ohms (120 Ohms means one open bus branch; < 5 Ohms means CAN shorted)"
+      },
+      {
+        "step": 2,
+        "title": "ECM Power & Ground Verification",
+        "procedure": "Check ECM constant +12V BATT, switched +12V IGN, and ground continuity at main ECM plug.",
+        "toolRequired": "12V Load Test Light & Multimeter",
+        "expectedReading": "12.4V+ under load; < 0.1V ground offset"
+      }
+    ],
+    "wiringHarnessChecks": [
+      "Inspect twisted-pair harness passing battery tray and transmission mount for chafing.",
+      "Verify each CAN pin resistance to chassis ground is > 10 kOhm with modules unplugged."
+    ],
+    "multimeterScanToolInstructions": [
+      "Run full Vehicle Topology / Auto-Scan on diagnostic tool to see which modules respond and which time out.",
+      "Measure CAN-H (~2.6V DC avg) and CAN-L (~2.4V DC avg) at Key-ON."
+    ],
+    "recommendedRepairActions": [
+      "Replace blown ECM fuse / relay and repair underlying harness short.",
+      "Splice damaged CAN twisted-pair maintaining identical twist pitch (1 twist per 25mm)."
+    ],
+    "postRepairVerification": [
+      "Confirm ECM responds cleanly to scan tool Auto-Scan and clear residual U-codes across BCM/ABS/IPC."
+    ],
+    "relatedCodes": ["U0101", "U0121", "U0155", "P0606"],
+    "verificationStatus": "VERIFIED",
+    "isGeneric": true,
+    "severity": "CRITICAL",
+    "domain": "CAR",
+    "systemType": "ELECTRICAL",
+    "recommendedOemPart": "OEM Main ECM Relay & CAN Twisted Harness Splice Kit"
+  },
+  {
+    "id": "COM-SPN3251",
+    "code": "SPN-3251",
+    "baseCode": "SPN 3251",
+    "failureTypeByte": "FMI 0/16",
+    "standardTitle": "Aftertreatment DPF Differential Pressure Above Normal Range",
+    "descriptionEn": "SAE J1939 SPN 3251 indicates excessive soot or ash backpressure across the Diesel Particulate Filter (DPF), triggering forced regeneration demand or torque derate.",
+    "descriptionHi": "DPF (डीजल पार्टिकुलेट फिल्टर) में कालिख (Soot) बहुत अधिक जमा हो गई है या DPF डिफरेंशियल प्रेशर पाइप जाम/टूटा है — पार्क्ड रीजेन और सेंसर पाइप चेक करें।",
+    "category": "P",
+    "classification": "HEAVY_EQUIPMENT_SPN_FMI",
+    "systemSubsystem": "BS6 / Stage V Diesel Exhaust Aftertreatment (DPF)",
+    "affectedComponents": [
+      "DPF Differential Pressure Sensor",
+      "Silicone / Stainless Pressure Sampling Pipes",
+      "Diesel Particulate Filter Core & DOC"
+    ],
+    "manufacturer": "Tata",
+    "compatibleModels": [
+      "Tata Prima / Signa BS6",
+      "JCB 3DX / JS205 Stage V",
+      "Mahindra Blazo X BS6"
+    ],
+    "applicableYears": "2020 – 2026 BS6 / Stage V",
+    "symptoms": [
+      "Amber DPF Regeneration indicator flashing on cluster",
+      "25–40% engine torque derate and RPM capped at 1,600 RPM",
+      "Frequent stalled regeneration aborts or elevated exhaust temperatures"
+    ],
+    "warningLights": ["DPF Lamp", "MIL", "Torque Derate"],
+    "possibleCauses": [
+      {
+        "likelihood": "HIGH",
+        "text": "High soot load from prolonged low-RPM idling or interrupted passive regenerations",
+        "system": "DPF Filter Core"
+      },
+      {
+        "likelihood": "HIGH",
+        "text": "Soot-plugged or split silicone pressure hoses feeding DPF Delta-P sensor",
+        "system": "Pressure Sampling Lines"
+      },
+      {
+        "likelihood": "MEDIUM",
+        "text": "Drifted DPF Differential Pressure Sensor or upstream exhaust leak",
+        "system": "Sensors"
+      }
+    ],
+    "requiredTools": [
+      {
+        "tool": "J1939 Heavy-Duty Diagnostic Scanner",
+        "specification": "DPF Delta-P (kPa), Soot Load %, Stationary Regen Trigger",
+        "expectedMeasurement": "Delta-P < 1.5 kPa at idle; < 6.5 kPa at high idle"
+      },
+      {
+        "tool": "Digital Manometer & Compressed Air",
+        "specification": "0–30 kPa range",
+        "expectedMeasurement": "Sampling lines blow completely clear"
+      }
+    ],
+    "safetyPrecautions": [
+      "REGEN FIRE HAZARD: During parked DPF regeneration, exhaust tailpipe exceeds 620°C. Move machine outdoors onto concrete/gravel away from dry grass or fuel.",
+      "Do NOT inject high-pressure water into hot ceramic DPF substrate."
+    ],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "KOEO DPF Differential Pressure Zero Check",
+        "procedure": "Check DPF Delta-P PID with key ON and engine OFF.",
+        "toolRequired": "J1939 Heavy-Duty Scanner",
+        "expectedReading": "0.0 ± 0.2 kPa (anything > 0.5 kPa at KOEO proves faulty sensor)"
+      },
+      {
+        "step": 2,
+        "title": "Inspect DPF Pressure Ports & Trigger Parked Regen",
+        "procedure": "Clear soot from stainless sensing tubes with shop air; if soot load < 140%, run stationary parked regeneration outdoors.",
+        "toolRequired": "OEM / J1939 Scan Tool",
+        "expectedReading": "Soot mass drops below 15% and Delta-P normalizes"
+      }
+    ],
+    "wiringHarnessChecks": [
+      "Verify 3-pin DPF Delta-P sensor 5V reference, sensor ground, and signal voltage (~0.5V at KOEO).",
+      "Inspect exhaust temperature sensors T4/T5 braided leads near DPF canister."
+    ],
+    "multimeterScanToolInstructions": [
+      "Check Exhaust Gas Temp sensors (T4 pre-DOC, T5 post-DOC, T6 post-DPF) — parked regen will abort if any EGT sensor is stuck.",
+      "Reset DPF ash/soot counter ONLY after physical thermal/pneumatic DPF cleaning or replacement."
+    ],
+    "recommendedRepairActions": [
+      "Perform outdoor stationary DPF service regeneration if soot load is within safe limits.",
+      "Remove and professionally thermally/pneumatically flush DPF core if ash/soot load > 150%.",
+      "Replace split silicone hoses with high-temp OEM fluorosilicone tubing."
+    ],
+    "postRepairVerification": [
+      "Verify idle Delta-P < 1.5 kPa and clear latched SPN-3251 derate via scan tool."
+    ],
+    "relatedCodes": ["P2002", "P2463", "SPN-3719", "P0400"],
+    "verificationStatus": "OEM_OFFICIAL",
+    "isGeneric": false,
+    "severity": "HIGH",
+    "domain": "COMMERCIAL",
+    "systemType": "MECHANICAL",
+    "recommendedOemPart": "OEM DPF Differential Pressure Sensor & High-Temp Hose Kit"
+  },
+  {
+    "id": "OEM-MARUTI-P1600",
+    "code": "P1600",
+    "baseCode": "P1600",
+    "failureTypeByte": "",
+    "standardTitle": "Maruti Suzuki Immobiliser / ECM Serial Authentication Mismatch",
+    "descriptionEn": "ECM failed to receive a valid transponder rolling security code from the Immobiliser Control Module (ICM) during crank authorization.",
+    "descriptionHi": "मारुति सुज़ुकी इमोबिलाइज़र और ECM के बीच सिक्योरिटी की (Key) कोड मैच नहीं हो रहा — चाबी का ट्रांसपोंडर, एंटीना रिंग और वायरिंग जांचें।",
+    "category": "P",
+    "classification": "MANUFACTURER_SPECIFIC",
+    "systemSubsystem": "Immobiliser Anti-Theft & ECM Authorization",
+    "affectedComponents": ["Key Transponder Chip", "Ignition Coil Antenna Ring", "Immobiliser / BCM Unit"],
+    "manufacturer": "Maruti Suzuki",
+    "compatibleModels": ["Maruti Swift", "Maruti Dzire", "Maruti Brezza", "Maruti Baleno", "Maruti Ertiga"],
+    "applicableYears": "2014 – 2026",
+    "symptoms": [
+      "Immobiliser padlock icon flashes rapidly on cluster",
+      "Starter cranks normally but engine fires 1 second and shuts down / no injector pulse"
+    ],
+    "warningLights": ["Immobiliser", "MIL"],
+    "possibleCauses": [
+      { "likelihood": "HIGH", "text": "Damaged key transponder chip or spare unprogrammed metal key used", "system": "Key Transponder" },
+      { "likelihood": "MEDIUM", "text": "Disconnected or open ignition barrel transponder coil ring", "system": "Immobiliser Coil" },
+      { "likelihood": "LOW", "text": "Corrupted ICM-ECM EEPROM sync after weak battery jump start", "system": "ECM / BCM" }
+    ],
+    "requiredTools": [
+      { "tool": "Suzuki SDT / Bidirectional Key Programmer", "specification": "Immobiliser Status & Key Count PID", "expectedMeasurement": "Key Status = Authorized / Learned" }
+    ],
+    "safetyPrecautions": ["Obtain registered owner RC & ID verification before performing PIN/key re-synchronization."],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "Test With Registered Spare Key",
+        "procedure": "Attempt start with factory spare key and observe immobiliser lamp behavior.",
+        "toolRequired": "Factory Spare Key & Scan Tool",
+        "expectedReading": "Padlock lamp goes solid 2s then turns OFF"
+      }
+    ],
+    "wiringHarnessChecks": ["Check 4-pin antenna coil connector around steering lock barrel for bent terminals."],
+    "multimeterScanToolInstructions": ["Check Coil Resistance (typically 8–22 Ohms) and 12V ignition feed to ICM."],
+    "recommendedRepairActions": ["Re-program transponder keys and perform ECM-BCM immobilization synchronization."],
+    "postRepairVerification": ["Start engine 3 consecutive times with both primary and spare keys."],
+    "relatedCodes": ["U0100", "P0606"],
+    "verificationStatus": "OEM_OFFICIAL",
+    "isGeneric": false,
+    "severity": "HIGH",
+    "domain": "CAR",
+    "systemType": "ELECTRICAL"
+  },
+  {
+    "id": "OEM-MAHINDRA-P0087",
+    "code": "P0087",
+    "baseCode": "P0087",
+    "failureTypeByte": "",
+    "standardTitle": "Fuel Rail / System Pressure Too Low (CRDi Common Rail)",
+    "descriptionEn": "Common rail fuel pressure fell more than 150 Bar below ECM target under demand, causing mHawk CRDi limp-home or stall.",
+    "descriptionHi": "महिंद्रा CRDi कॉमन रेल में डीजल प्रेशर निर्धारित से बहुत कम है — डीजल फिल्टर जाम, वाटर सेपरेटर एयर लॉक, IMV वाल्व या इंजेक्टर बैक-लीक चेक करें।",
+    "category": "P",
+    "classification": "MANUFACTURER_SPECIFIC",
+    "systemSubsystem": "Bosch CRDi High-Pressure Common Rail Fuel System",
+    "affectedComponents": ["High-Pressure Fuel Pump (CP4/CP1)", "Inlet Metering Valve (IMV)", "Fuel Filter & Injectors"],
+    "manufacturer": "Mahindra",
+    "compatibleModels": ["Mahindra Scorpio-N", "Mahindra XUV700", "Mahindra Thar mHawk", "Mahindra Bolero BS6"],
+    "applicableYears": "2016 – 2026",
+    "symptoms": ["Hard starting or stalling under steep climb", "Check Engine Light & limp mode at 2,000 RPM"],
+    "warningLights": ["MIL", "Water-in-Fuel / Limp"],
+    "possibleCauses": [
+      { "likelihood": "HIGH", "text": "Clogged diesel fuel filter or air suction leak on low-pressure primer hose", "system": "Low-Pressure Fuel" },
+      { "likelihood": "HIGH", "text": "Excessive piezo/solenoid injector return back-leakage", "system": "Common Rail Injectors" },
+      { "likelihood": "MEDIUM", "text": "Sticking IMV / fuel metering solenoid on high-pressure pump", "system": "HP Fuel Pump" }
+    ],
+    "requiredTools": [
+      { "tool": "CRDi Live Scanner & Injector Return Flow Tubes", "specification": "Rail Pressure Bar (300–1,800 Bar)", "expectedMeasurement": "Crank > 250 Bar; Idle ~320 Bar; max injector return delta < 25%" }
+    ],
+    "safetyPrecautions": ["EXTREME FLUID PRESSURE (1,800 BAR): Never loosen steel common rail lines while engine runs or within 5 minutes of shutdown."],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "Monitor Desired vs Actual Rail Pressure",
+        "procedure": "Graph Desired vs Actual Rail Pressure during cranking and 2,500 RPM pull.",
+        "toolRequired": "OBD-II CRDi Scanner",
+        "expectedReading": "Tracks within ±35 Bar of target"
+      }
+    ],
+    "wiringHarnessChecks": ["Verify 3-pin Rail Pressure Sensor 5V ref and IMV 2-pin coil resistance (2.5–3.5 Ohms)."],
+    "multimeterScanToolInstructions": ["Perform 4-cylinder injector leak-off bottle test at idle for 3 minutes."],
+    "recommendedRepairActions": ["Replace clogged diesel filter, prime air cleanly, and replace leaking CRDi injector(s)."],
+    "postRepairVerification": ["Road test at full throttle and confirm zero rail pressure deviation faults."],
+    "relatedCodes": ["P0088", "P0001-13", "P0191"],
+    "verificationStatus": "OEM_OFFICIAL",
+    "isGeneric": false,
+    "severity": "HIGH",
+    "domain": "CAR",
+    "systemType": "MECHANICAL"
+  },
+  {
+    "id": "OEM-HYUNDAI-KIA-P2110",
+    "code": "P2110",
+    "baseCode": "P2110",
+    "failureTypeByte": "",
+    "standardTitle": "Throttle Actuator Control System — Forced Limited RPM (ETC Fail-Safe)",
+    "descriptionEn": "ECM entered Electronic Throttle Control fail-safe mode, limiting engine RPM due to a correlation mismatch between Accelerator Pedal (APP) and Throttle Position (TPS) sensors.",
+    "descriptionHi": "इलेक्ट्रॉनिक थ्रॉटल बॉडी (ETC) और एक्सीलरेटर पेडल सेंसर के सिग्नल में अंतर होने के कारण ECM ने इंजन RPM को सुरक्षित मोड में सीमित कर दिया है।",
+    "category": "P",
+    "classification": "MANUFACTURER_SPECIFIC",
+    "systemSubsystem": "Electronic Throttle Control (Drive-by-Wire)",
+    "affectedComponents": ["Electronic Throttle Body (ETB)", "Accelerator Pedal Position Sensor (APP1/APP2)"],
+    "manufacturer": "Hyundai",
+    "compatibleModels": ["Hyundai Creta", "Hyundai Venue", "Hyundai Verna", "Kia Seltos", "Kia Sonet"],
+    "applicableYears": "2016 – 2026",
+    "symptoms": ["Engine stuck at 1,500–2,000 RPM limp mode", "Accelerator pedal feels unresponsive"],
+    "warningLights": ["MIL", "ESC"],
+    "possibleCauses": [
+      { "likelihood": "HIGH", "text": "Carbon gum sticking throttle butterfly valve or loose 6-pin ETB connector", "system": "Throttle Body" },
+      { "likelihood": "MEDIUM", "text": "Moisture or worn potentiometer track on APP1/APP2 pedal module", "system": "Pedal Sensor" }
+    ],
+    "requiredTools": [
+      { "tool": "OBD-II Scanner", "specification": "TPS1 + TPS2 % and APP1 + APP2 % voltage sums", "expectedMeasurement": "TPS1 + TPS2 = 5.0V constant" }
+    ],
+    "safetyPrecautions": ["Keep fingers clear of spring-loaded throttle plate when key is ON."],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "Check TPS1 & TPS2 Complementary Voltage Sum",
+        "procedure": "Sweep accelerator slowly at Key-ON Engine-OFF and observe TPS1 + TPS2 voltages.",
+        "toolRequired": "Diagnostic Scan Tool",
+        "expectedReading": "TPS1 rises as TPS2 falls, summing to 5.0V ± 0.15V"
+      }
+    ],
+    "wiringHarnessChecks": ["Inspect 6-pin throttle body harness for vibration breaks near intake manifold."],
+    "multimeterScanToolInstructions": ["Check ETB DC motor coil resistance (typically 2–6 Ohms)."],
+    "recommendedRepairActions": ["Clean throttle bore safely, tighten female connector terminals, and run ETC idle re-learn."],
+    "postRepairVerification": ["Clear DTCs, complete 15-second ignition-on throttle re-learn, and test full pedal sweep."],
+    "relatedCodes": ["P2135", "P2138", "P0121"],
+    "verificationStatus": "OEM_OFFICIAL",
+    "isGeneric": false,
+    "severity": "HIGH",
+    "domain": "CAR",
+    "systemType": "ELECTRICAL"
+  },
+  {
+    "id": "OEM-KIA-B1346",
+    "code": "B1346",
+    "baseCode": "B1346",
+    "failureTypeByte": "",
+    "standardTitle": "Driver Airbag Resistance Too High (First Stage) — Kia / Hyundai SRS",
+    "descriptionEn": "Airbag Control Unit detected Stage 1 driver airbag loop resistance above 4.0 Ohms, typically caused by clock spring ribbon wear.",
+    "descriptionHi": "किआ/हुंडई कार में ड्राइवर एयरबैग (स्टेज 1) का रेजिस्टेंस बहुत अधिक है — स्टीयरिंग क्लॉक स्प्रिंग (Clock Spring) बदलने की आवश्यकता हो सकती है।",
+    "category": "B",
+    "classification": "MANUFACTURER_SPECIFIC",
+    "systemSubsystem": "Kia/Hyundai SRS Clock Spring & Steering Airbag",
+    "affectedComponents": ["Clock Spring Contact Reel", "Driver Airbag Module"],
+    "manufacturer": "Kia",
+    "compatibleModels": ["Kia Seltos", "Kia Sonet", "Kia Carens", "Hyundai Creta"],
+    "applicableYears": "2019 – 2026",
+    "symptoms": ["Airbag light ON continuously", "Steering horn intermittently dead when turning"],
+    "warningLights": ["SRS Airbag"],
+    "possibleCauses": [
+      { "likelihood": "HIGH", "text": "Internal hairline crack in steering clock spring ribbon cable", "system": "Clock Spring" }
+    ],
+    "requiredTools": [
+      { "tool": "SRS Diagnostic Scanner", "specification": "Stage 1 Ohm PID", "expectedMeasurement": "1.9–2.6 Ohms nominal" }
+    ],
+    "safetyPrecautions": ["Disconnect 12V battery and wait 10 minutes before releasing airbag retaining clips."],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "Monitor Clock Spring Ohms While Turning Wheel",
+        "procedure": "Read DAB Stage 1 resistance in live SRS data while rotating steering wheel 180° each side.",
+        "toolRequired": "SRS Scan Tool",
+        "expectedReading": "Constant ~2.2 Ohms without open-circuit spikes"
+      }
+    ],
+    "wiringHarnessChecks": ["Check yellow connector lock clip beneath steering column shroud."],
+    "multimeterScanToolInstructions": ["Do NOT ohm-test airbag inflator directly; use 2.2 Ohm test simulator only."],
+    "recommendedRepairActions": ["Replace genuine Kia/Hyundai Clock Spring assembly centered at neutral steering angle."],
+    "postRepairVerification": ["Clear B1346 via SRS scanner and confirm Airbag warning lamp extinguishes after bulb check."],
+    "relatedCodes": ["B0001", "B1347"],
+    "verificationStatus": "OEM_OFFICIAL",
+    "isGeneric": false,
+    "severity": "HIGH",
+    "domain": "CAR",
+    "systemType": "ELECTRICAL"
+  },
+  {
+    "id": "OEM-TOYOTA-P0A80",
+    "code": "P0A80",
+    "baseCode": "P0A80",
+    "failureTypeByte": "",
+    "standardTitle": "Replace Hybrid Battery Pack — HV Cell Block Voltage Delta Too High",
+    "descriptionEn": "Hybrid Vehicle ECU detected > 1.2V voltage imbalance across NiMH or Li-ion module blocks during load discharge/regeneration.",
+    "descriptionHi": "टोयोटा हाइब्रिड बैटरी पैक के सेल ब्लॉक वोल्टेज में असंतुलन आ गया है — HV बैटरी कूलिंग फैन फिल्टर और ब्लॉक वोल्टेज डेल्टा चेक करें।",
+    "category": "P",
+    "classification": "MANUFACTURER_SPECIFIC",
+    "systemSubsystem": "Toyota Hybrid Synergy Drive HV Battery",
+    "affectedComponents": ["HV Battery Module Blocks", "Nickel-Plated Busbars", "Battery Cooling Blower Fan"],
+    "manufacturer": "Toyota",
+    "compatibleModels": ["Toyota Innova Hycross", "Toyota Urban Cruiser Hyryder", "Toyota Camry Hybrid"],
+    "applicableYears": "2016 – 2026",
+    "symptoms": ["Check Hybrid System alert on cluster", "HV battery State-of-Charge fluctuates rapidly 20% to 80%", "Gasoline engine runs constantly"],
+    "warningLights": ["Check Hybrid System", "MIL", "Master Warning"],
+    "possibleCauses": [
+      { "likelihood": "HIGH", "text": "Degraded cell block or oxidized copper busbar sense tabs", "system": "HV Battery Modules" },
+      { "likelihood": "MEDIUM", "text": "Dust-clogged HV battery cooling fan filter causing thermal cell aging", "system": "Battery Thermal" }
+    ],
+    "requiredTools": [
+      { "tool": "Techstream / Hybrid Block Scanner", "specification": "All Block Voltages V01–V14 & Internal Resistances", "expectedMeasurement": "< 0.30V delta across all blocks under load" }
+    ],
+    "safetyPrecautions": ["Wear 1000V Class 0 gloves and remove orange HV Service Grip before opening battery cover."],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "Compare HV Block Voltages Under Load",
+        "procedure": "Record V01–V14 voltages at idle and during reverse/drive power brake load.",
+        "toolRequired": "Hybrid Diagnostic Scanner",
+        "expectedReading": "Maximum spread between highest and lowest block < 0.3V"
+      }
+    ],
+    "wiringHarnessChecks": ["Inspect orange/white voltage-sensing wire harness plug on BMS ECU for green verdigris corrosion."],
+    "multimeterScanToolInstructions": ["Verify cooling fan intake mesh under rear seat is unobstructed."],
+    "recommendedRepairActions": ["Clean HV battery cooling fan, replace oxidized busbars/sensing harness or replace HV battery pack."],
+    "postRepairVerification": ["Run 20-minute city road test and confirm block delta remains < 0.25V."],
+    "relatedCodes": ["P0AA6", "P0A7F", "P3000"],
+    "verificationStatus": "OEM_OFFICIAL",
+    "isGeneric": false,
+    "severity": "HIGH",
+    "domain": "EV",
+    "systemType": "ELECTRICAL"
+  },
+  {
+    "id": "OEM-HONDA-P2646",
+    "code": "P2646",
+    "baseCode": "P2646",
+    "failureTypeByte": "",
+    "standardTitle": "A Rocker Arm Actuator System Performance / Stuck Off (Honda VTEC)",
+    "descriptionEn": "i-VTEC Oil Pressure Switch failed to confirm oil pressure rise when ECM commanded the VTEC spool solenoid ON above 2,800 RPM.",
+    "descriptionHi": "होंडा i-VTEC सोलेनॉइड में ऑयल प्रेशर सही नहीं मिल रहा — इंजन ऑयल लेवल, VTEC फिल्टर स्क्रीन और ऑयल प्रेशर स्विच चेक करें।",
+    "category": "P",
+    "classification": "MANUFACTURER_SPECIFIC",
+    "systemSubsystem": "Honda i-VTEC Variable Valve Timing & Lift",
+    "affectedComponents": ["VTEC Spool Solenoid Valve", "VTEC Mesh Screen Gasket", "Rocker Arm Oil Pressure Switch"],
+    "manufacturer": "Honda",
+    "compatibleModels": ["Honda City i-VTEC", "Honda Elevate", "Honda Jazz", "Honda Civic"],
+    "applicableYears": "2014 – 2026",
+    "symptoms": ["Engine rev limiter cuts fuel abruptly at 3,000 RPM", "Check Engine & VSA warning lights"],
+    "warningLights": ["MIL", "VSA"],
+    "possibleCauses": [
+      { "likelihood": "HIGH", "text": "Low engine oil level or sludge-clogged VTEC spool screen gasket", "system": "Lubrication & Screen" },
+      { "likelihood": "MEDIUM", "text": "Faulty VTEC oil pressure switch or sticking spool plunger", "system": "VTEC Assembly" }
+    ],
+    "requiredTools": [
+      { "tool": "Digital Multimeter & Oil Pressure Test Kit", "specification": "Solenoid 14–30 Ohms; Pressure switch continuity", "expectedMeasurement": "Switch closed to ground at KOEO; opens when pressurized > 3.5 Bar" }
+    ],
+    "safetyPrecautions": ["Use 0W-20 / 5W-30 API SP oil strictly; thick oil delays VTEC engagement."],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "Inspect Oil Level & VTEC Spool Filter Screen",
+        "procedure": "Verify dipstick oil level and unbolt VTEC solenoid on rear cylinder head to inspect wire-mesh screen.",
+        "toolRequired": "10mm Socket & Pick",
+        "expectedReading": "Oil full; mesh screen clear of varnish or gasket RTV bits"
+      }
+    ],
+    "wiringHarnessChecks": ["Inspect 1-pin solenoid wire and 2-pin pressure switch connector near cylinder head."],
+    "multimeterScanToolInstructions": ["Run VTEC Solenoid active test in scanner while listening for crisp metallic click."],
+    "recommendedRepairActions": ["Replace clogged VTEC gasket filter screen, perform engine oil & filter change, and replace faulty switch if open."],
+    "postRepairVerification": ["Rev warm engine past 4,000 RPM under road load and verify smooth VTEC crossover."],
+    "relatedCodes": ["P2647", "P0522"],
+    "verificationStatus": "OEM_OFFICIAL",
+    "isGeneric": false,
+    "severity": "MEDIUM",
+    "domain": "CAR",
+    "systemType": "MECHANICAL"
+  },
+  {
+    "id": "UDS-VW-P201500",
+    "code": "P2015-00",
+    "baseCode": "P2015",
+    "failureTypeByte": "00",
+    "standardTitle": "Intake Manifold Runner Position Sensor / Switch Circuit Range (VW UDS 3-Byte)",
+    "descriptionEn": "UDS fault (0x201500) indicating VW/Skoda intake manifold swirl flap actuator exceeds calibrated mechanical end-stop limit.",
+    "descriptionHi": "VW/Skoda के इंटेक मैनिफोल्ड स्वर्ल फ्लैप सेंसर की लिमिट रेंज से बाहर है — फ्लैप स्टॉपर ब्रैकेट और 5-पिन एक्चुएटर चेक करें।",
+    "category": "P",
+    "classification": "UDS_FAILURE_BYTE",
+    "systemSubsystem": "Intake Manifold Runner Swirl Control (UDS FTB 00)",
+    "affectedComponents": ["Intake Swirl Flap Actuator Motor", "Manifold Lever Stop Bracket", "G336 Position Sensor"],
+    "manufacturer": "VW",
+    "compatibleModels": ["VW Vento / Virtus", "VW Tiguan / Taigun", "Skoda Octavia / Superb"],
+    "applicableYears": "2015 – 2026",
+    "symptoms": ["Check Engine Light illuminated", "Rough cold idle or slight low-end torque hesitation"],
+    "warningLights": ["MIL", "EPC"],
+    "possibleCauses": [
+      { "likelihood": "HIGH", "text": "Worn plastic stop tab allowing swirl flap motor to over-rotate past 0% stop", "system": "Intake Manifold" },
+      { "likelihood": "MEDIUM", "text": "Carbon sludge binding swirl flaps inside intake runners", "system": "Carbon Buildup" }
+    ],
+    "requiredTools": [
+      { "tool": "VCDS / ODIS UDS Scan Tool", "specification": "IDE00405 Charge Air / Runner Flap Actual vs Specified %", "expectedMeasurement": "0.0% to 99.6% sweep without overshoot" }
+    ],
+    "safetyPrecautions": ["Disconnect battery before removing intake manifold to avoid starter terminal short."],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "Run UDS Basic Settings Output Test on Runner Actuator",
+        "procedure": "Perform Basic Settings adaptation for Intake Manifold Runner Control and watch end-stop values.",
+        "toolRequired": "UDS Scan Tool",
+        "expectedReading": "Closed stop voltage 0.70–0.85V; Open stop 3.80–4.20V"
+      }
+    ],
+    "wiringHarnessChecks": ["Check 5-pin actuator harness near EGR pipe for heat embrittlement."],
+    "multimeterScanToolInstructions": ["Verify 5V sensor supply and clean sweep voltage on feedback pin."],
+    "recommendedRepairActions": ["Install aluminum P2015 limit repair bracket or clean/replace manifold swirl flap assembly."],
+    "postRepairVerification": ["Re-run UDS Basic Settings adaptation and verify fault stays cleared across 3 drive cycles."],
+    "relatedCodes": ["P2004", "P2008", "P0400"],
+    "verificationStatus": "OEM_OFFICIAL",
+    "isGeneric": false,
+    "severity": "MEDIUM",
+    "domain": "CAR",
+    "systemType": "MECHANICAL"
+  },
+  {
+    "id": "OEM-BMW-C1DF5",
+    "code": "C1DF5",
+    "baseCode": "C1DF5",
+    "failureTypeByte": "",
+    "standardTitle": "BMW DSC / EPS Steering Angle Sensor Initialization Required / Plausibility",
+    "descriptionEn": "Dynamic Stability Control (DSC) lost steering angle zero-point calibration or detected optical disc contamination.",
+    "descriptionHi": "BMW के DSC/EPS स्टीयरिंग एंगल सेंसर की कैलिब्रेशन हट गई है या ऑप्टिकल डिस्क गंदी है — व्हील एलाइनमेंट और DSC री-कैलिब्रेशन करें।",
+    "category": "C",
+    "classification": "MANUFACTURER_SPECIFIC",
+    "systemSubsystem": "BMW Dynamic Stability Control (DSC) & SZL Steering Column",
+    "affectedComponents": ["SZL Steering Angle Sensor Optical Disc", "DSC Control Module"],
+    "manufacturer": "BMW",
+    "compatibleModels": ["BMW 3 Series (F30/G20)", "BMW 5 Series (G30)", "BMW X1 / X3"],
+    "applicableYears": "2014 – 2026",
+    "symptoms": ["DSC / Traction Control warning light", "Turn signals fail to auto-cancel after cornering"],
+    "warningLights": ["DSC / Traction", "ABS", "Chassis Stabilization"],
+    "possibleCauses": [
+      { "likelihood": "HIGH", "text": "Uncalibrated steering angle sensor after battery disconnect or wheel alignment", "system": "DSC Calibration" },
+      { "likelihood": "MEDIUM", "text": "Grease or dust smudge on optical SZL code wheel inside steering column", "system": "SZL Sensor" }
+    ],
+    "requiredTools": [
+      { "tool": "ISTA / BMW Service Function Scanner", "specification": "Steering Angle PID (°)", "expectedMeasurement": "0.0° ± 1.5° with front wheels straight ahead" }
+    ],
+    "safetyPrecautions": ["Ensure tires are inflated to placard pressure on level floor prior to SZL zero-point calibration."],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "Verify Steering Angle Live PID at Dead-Ahead",
+        "procedure": "Center steering wheel and check SZL Steering Angle reading in DSC live data.",
+        "toolRequired": "BMW Diagnostic Scanner",
+        "expectedReading": "Reads 0.0° straight ahead and tracks smoothly ±540°"
+      }
+    ],
+    "wiringHarnessChecks": ["Check FlexRay / F-CAN connector pins behind SZL steering switch cluster."],
+    "multimeterScanToolInstructions": ["Run 'Steering Angle Sensor Adjustment' service function via scanner."],
+    "recommendedRepairActions": ["Re-calibrate steering angle sensor; clean optical encoder disc or replace SZL module if angle freezes."],
+    "postRepairVerification": ["Turn lock-to-lock and drive above 20 km/h to verify DSC/ABS lamps clear."],
+    "relatedCodes": ["C0035", "U0121"],
+    "verificationStatus": "OEM_OFFICIAL",
+    "isGeneric": false,
+    "severity": "MEDIUM",
+    "domain": "CAR",
+    "systemType": "ELECTRICAL"
+  },
+  {
+    "id": "OEM-MERCEDES-U0140",
+    "code": "U0140",
+    "baseCode": "U0140",
+    "failureTypeByte": "",
+    "standardTitle": "Lost Communication With Body Control Module (Front SAM / N10-1)",
+    "descriptionEn": "Central Gateway / Drivetrain CAN lost communication with Mercedes-Benz Front SAM / Body Control Module.",
+    "descriptionHi": "मर्सिडीज़-बेंज़ के फ्रंट SAM (बॉडी कंट्रोल मॉड्यूल) से CAN संचार बंद है — SAM फ्यूज बॉक्स में पानी की नमी और CAN-B जंक्शन ब्लॉक चेक करें।",
+    "category": "U",
+    "classification": "MANUFACTURER_SPECIFIC",
+    "systemSubsystem": "Mercedes-Benz Interior CAN-B & Front SAM Module",
+    "affectedComponents": ["Front SAM Control Unit", "CAN-B Distributor Block", "Pre-Fuse Box"],
+    "manufacturer": "Mercedes-Benz",
+    "compatibleModels": ["Mercedes-Benz C-Class (W205)", "E-Class (W213)", "GLC"],
+    "applicableYears": "2015 – 2026",
+    "symptoms": ["Headlights stay ON or wipers unresponsive", "Multiple cluster CAN timeouts"],
+    "warningLights": ["CAN Fault", "Cluster Alert"],
+    "possibleCauses": [
+      { "likelihood": "HIGH", "text": "Water intrusion into Front SAM fuse housing due to blocked windshield cowl drains", "system": "Front SAM" },
+      { "likelihood": "MEDIUM", "text": "Corroded CAN-B voltage distributor comb in driver footwell sill", "system": "CAN Network" }
+    ],
+    "requiredTools": [
+      { "tool": "XENTRY / Bidirectional CAN Scanner & Multimeter", "specification": "CAN-B 60 Ohm bus integrity", "expectedMeasurement": "SAM power 12.4V+ & clean CAN-B differential" }
+    ],
+    "safetyPrecautions": ["Disconnect main & auxiliary batteries before unclipping Front SAM plugs."],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "Inspect Front SAM & Cowl Drain Channels",
+        "procedure": "Open engine bay SAM cover and inspect lower connectors for moisture or green corrosion.",
+        "toolRequired": "Inspection Light & Multimeter",
+        "expectedReading": "Completely dry PCB and clean gold/tin pin contacts"
+      }
+    ],
+    "wiringHarnessChecks": ["Check X30 CAN distributor combs in A-pillar footwell for green oxidation."],
+    "multimeterScanToolInstructions": ["Verify Terminal 30 constant battery power and Terminal 15 wakeup signal at SAM."],
+    "recommendedRepairActions": ["Clear blocked cowl drains, clean/replace corroded CAN distributor or damaged Front SAM unit."],
+    "postRepairVerification": ["Run Quick Test topology scan and confirm SAM reports zero stored communication faults."],
+    "relatedCodes": ["U0100", "U0155", "B1000"],
+    "verificationStatus": "OEM_OFFICIAL",
+    "isGeneric": false,
+    "severity": "HIGH",
+    "domain": "CAR",
+    "systemType": "ELECTRICAL"
+  },
+  {
+    "id": "OEM-MG-B1805",
+    "code": "B1805",
+    "baseCode": "B1805",
+    "failureTypeByte": "",
+    "standardTitle": "MG Infotainment / Telematics T-BOX Emergency Battery & SOS Backup Fault",
+    "descriptionEn": "Body & Telematics control module reports internal SOS eCall backup battery capacity below threshold or open SOS speaker circuit.",
+    "descriptionHi": "MG के T-BOX टेलीमैटिक्स/SOS मॉड्यूल की इंटरनल बैकअप बैटरी कमजोर हो गई है — बैकअप बैटरी पैक और छत के एंटेना कपलर की जांच करें।",
+    "category": "B",
+    "classification": "MANUFACTURER_SPECIFIC",
+    "systemSubsystem": "Telematics T-BOX & Body Electronics",
+    "affectedComponents": ["T-BOX Internal LiFePO4 Backup Battery", "Roof Shark-Fin LTE/GPS Antenna"],
+    "manufacturer": "MG",
+    "compatibleModels": ["MG Hector / Hector Plus", "MG Astor", "MG ZS EV", "MG Comet EV"],
+    "applicableYears": "2019 – 2026",
+    "symptoms": ["i-SMART SOS warning message on infotainment screen", "App remote lock/unlock offline"],
+    "warningLights": ["Cluster Alert", "SOS Status"],
+    "possibleCauses": [
+      { "likelihood": "HIGH", "text": "Depleted 3.2V/3.6V T-BOX internal backup battery after 3+ years of cabin heat", "system": "T-BOX Battery" },
+      { "likelihood": "LOW", "text": "Loose FAKRA coax connector behind glovebox T-BOX unit", "system": "Antenna Harness" }
+    ],
+    "requiredTools": [
+      { "tool": "MG VDS / Bidirectional Body Scanner", "specification": "T-BOX Backup Cell Voltage PID", "expectedMeasurement": "> 3.4V DC resting cell voltage" }
+    ],
+    "safetyPrecautions": ["Replace internal T-BOX cell strictly with heat-rated automotive LiFePO4 OEM cell."],
+    "diagnosticProcedure": [
+      {
+        "step": 1,
+        "title": "Check T-BOX Backup Battery State-of-Health",
+        "procedure": "Read T-BOX internal cell voltage and charge status in Body/Telematics live data.",
+        "toolRequired": "Diagnostic Scanner",
+        "expectedReading": "3.4V – 4.1V; SOH > 80%"
+      }
+    ],
+    "wiringHarnessChecks": ["Verify 12V switched feed to T-BOX and intact FAKRA antenna locks."],
+    "multimeterScanToolInstructions": ["Measure internal LiFePO4 cell open-circuit voltage after removing T-BOX cover."],
+    "recommendedRepairActions": ["Replace OEM T-BOX backup battery pack and reset telematics battery age counter."],
+    "postRepairVerification": ["Confirm i-SMART SOS status reads GREEN and clear B1805."],
+    "relatedCodes": ["B1000", "U0155"],
+    "verificationStatus": "OEM_OFFICIAL",
+    "isGeneric": false,
+    "severity": "LOW",
+    "domain": "CAR",
+    "systemType": "ELECTRICAL"
+  }
+]

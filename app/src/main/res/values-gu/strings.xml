@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVA Assist</string>
+    <string name="app_tagline">શીખો • તપાસો • રિપેર કરો</string>
+    <string name="nav_home">હોમ</string>
+    <string name="nav_diagnostics">ડાયગ્નોસ્ટિક્સ</string>
+    <string name="nav_diagnose">ડાયગ્નોસ્ટિક્સ</string>
+    <string name="nav_videos">વિડિયો તાલીમ</string>
+    <string name="nav_nearby">સેવાઓ</string>
+    <string name="nav_library">મારી પ્રોફાઇલ</string>
+    <string name="nav_parts">સ્પેર પાર્ટ્સ</string>
+    <string name="nav_services">સેવાઓ</string>
+    <string name="nav_garage">ગેરેજ વોલ્ટ</string>
+    <string name="nav_profile">મારી પ્રોફાઇલ</string>
+    <string name="nav_dashboard">ડેશબોર્ડ</string>
+
+    <string name="service_diagnostics">ડાયગ્નોસ્ટિક્સ</string>
+    <string name="service_symptom_wizard">લક્ષણ તપાસ</string>
+    <string name="service_engine_scan">એન્જિન સ્કેન</string>
+    <string name="service_jcb">જેસીબી સેવા</string>
+    <string name="service_car_obd">કાર ડાયગ્નોસ્ટિક્સ</string>
+    <string name="service_spare_parts">સ્પેર પાર્ટ્સ</string>
+    <string name="service_schematics">ટેકનિકલ ડાયાગ્રામ</string>
+    <string name="service_masterclasses">વિડિયો તાલીમ</string>
+    <string name="service_field_techs">ફીલ્ડ ટેકનિશિયન</string>
+    <string name="service_home_repairs">હોમ રિપેર</string>
+    <string name="service_doc_locker">દસ્તાવેજ લોકર</string>
+    <string name="service_fleet_spend">ફ્લીટ ખર્ચ</string>
+
+    <string name="home_directory_title">વર્કશોપ ડિરેક્ટરી</string>
+    <string name="home_diagnostic_hub_title">ડાયગ્નોસ્ટિક અને ફ્લીટ હબ</string>
+    <string name="home_technical_categories_title">ટેકનિકલ કેટેગરીઝ</string>
+    <string name="home_domains_badge">11 વિભાગો</string>
+    <string name="home_hero_badge">શીખો • તપાસો • રિપેર કરો</string>
+    <string name="home_hero_title">AI અને OEM ડાયગ્નોસ્ટિક માર્ગદર્શિકા</string>
+    <string name="home_hero_subtitle">લક્ષણો, પ્રેશર રીડિંગ અને OBD-II / JCB Stage V કોડ્સ તપાસો.</string>
+    <string name="home_hero_launch_wizard">લક્ષણ તપાસ શરૂ કરો</string>
+    <string name="home_hero_scan_engine">એન્જિન સ્કેન</string>
+    <string name="home_masterclasses_title">વિડિયો તાલીમ (@techvehicle)</string>
+    <string name="home_nearby_engineers_title">નજીકના ફીલ્ડ એન્જિનિયર્સ</string>
+    <string name="home_see_all">બધું જુઓ</string>
+    <string name="home_dispatch_hub">સેવા કેન્દ્ર</string>
+    <string name="home_call_cta">કૉલ કરો</string>
+
+    <string name="app_language_label">એપ્લિકેશન ભાષા</string>
+    <string name="select_language_title">ભાષા પસંદ કરો</string>
+    <string name="search_language_hint">20 ભાષાઓમાં શોધો (ગુજરાતી, હિન્દી, અંગ્રેજી...)</string>
+    <string name="view_original_english">View Original English</string>
+    <string name="showing_original_english">મૂળ અંગ્રેજી વર્ણન દર્શાવે છે</string>
+    <string name="translating_loading">બધા DTC વિભાગોનો અનુવાદ થઈ રહ્યો છે...</string>
+    <string name="translation_error_msg">લાઇવ અનુવાદ ઉપલબ્ધ નથી. વર્કશોપ સંદર્ભ બતાવી રહ્યા છીએ.</string>
+    <string name="retry_translation">ફરી પ્રયાસ કરો</string>
+    <string name="settings_language_title">ભાષા (Language)</string>
+    <string name="settings_language_subtitle">20 ભાષાઓમાં ડાયગ્નોસ્ટિક માહિતી વાંચો</string>
+
+    <string name="diag_title">ડાયગ્નોસ્ટિક્સ અને ટ્રાયજ હબ</string>
+    <string name="diag_subtitle">OBD-II • JCB EcoMAX / Stage V • EV હાઇ-વોલ્ટેજ</string>
+    <string name="diag_mode_dashboard">સિસ્ટમ ફોલ્ડર્સ</string>
+    <string name="diag_mode_dtc">DTC અને OBD-II શોધ</string>
+    <string name="diag_mode_wizard">લક્ષણ તપાસ</string>
+    <string name="diag_mode_records">ફીલ્ડ રેકોર્ડ્સ (%1$d)</string>
+    <string name="diag_search_hint">DTC કોડ દાખલ કરો (દા.ત. P0400, P0299, JCB-2001)...</string>
+    <string name="dtc_section_code">DTC કોડ</string>
+    <string name="dtc_section_original_english">મૂળ અંગ્રેજી વર્ણન</string>
+    <string name="dtc_section_translated_desc">ખામીનું વર્ણન</string>
+    <string name="dtc_section_causes">સંભવિત કારણો</string>
+    <string name="dtc_section_symptoms">લક્ષણો</string>
+    <string name="dtc_section_procedure">તપાસવાની પ્રક્રિયા</string>
+    <string name="dtc_section_repairs">રિપેર ઉકેલો</string>
+    <string name="dtc_section_safety">સલામતી સાવચેતીઓ</string>
+    <string name="dtc_language_chip">DTC ભાષા</string>
+    <string name="dtc_explain_button">AI થી સમજો</string>
+    <string name="dtc_oem_part_btn">OEM પાર્ટ</string>
+    <string name="dtc_dispatch_btn">ટેકનિશિયન</string>
+
+    <string name="garage_vault_title">મારી પ્રોફાઇલ અને ગેરેજ વોલ્ટ</string>
+    <string name="garage_vault_subtitle">દસ્તાવેજ લોકર • સર્વિસ શેડ્યૂલ • ફ્લીટ ખર્ચ</string>
+    <string name="garage_tab_documents">દસ્તાવેજ લોકર</string>
+    <string name="garage_tab_maintenance">સર્વિસ શેડ્યૂલ</string>
+    <string name="garage_tab_expenses">ફ્લીટ ખર્ચ</string>
+    <string name="profile_completion">પ્રોફાઇલ પૂર્ણતા</string>
+    <string name="edit_profile_label">પ્રોફાઇલ સુધારો</string>
+    <string name="theme_label">થીમ</string>
+    <string name="sign_out_label">સાઇન આઉટ</string>
+    <string name="sign_in_label">સાઇન ઇન</string>
+
+    <string name="theme_dialog_title">સેટિંગ્સ અને થીમ</string>
+    <string name="theme_dialog_desc">તમારી પસંદગીની ભાષા અને ડિસ્પ્લે થીમ પસંદ કરો:</string>
+    <string name="theme_system">સિસ્ટમ ડિફોલ્ટ</string>
+    <string name="theme_system_desc">ફોનની સેટિંગ્સ મુજબ</string>
+    <string name="theme_light">લાઇટ મોડ</string>
+    <string name="theme_light_desc">દિવસના પ્રકાશ માટે સ્પષ્ટ ડિસ્પ્લે</string>
+    <string name="theme_dark">ડાર્ક મોડ</string>
+    <string name="theme_dark_desc">રાત્રે અને ઓછા પ્રકાશમાં વર્કશોપ માટે</string>
+    <string name="theme_dynamic_title">ડાયનેમિક કલર્સ</string>
+    <string name="theme_dynamic_desc">વોલપેપર મુજબ રંગ પસંદગી</string>
+    <string name="done_label">પૂર્ણ</string>
+
+    <string name="services_title">ફીલ્ડ ટેકનિશિયન અને હોમ સેવાઓ</string>
+    <string name="services_tab_engineers">ફીલ્ડ ટેકનિશિયન</string>
+    <string name="services_tab_home_repairs">હોમ રિપેર</string>
+    <string name="parts_title">OEM સ્પેર પાર્ટ્સ કેટલોગ</string>
+
+    <string name="search_placeholder_home">DTC કોડ, JCB પાર્ટ્સ, લક્ષણો અથવા મેન્યુઅલ શોધો...</string>
+    <string name="maps_grounding_title">નજીકના વર્કશોપ અને પાર્ટ્સ</string>
+</resources>
