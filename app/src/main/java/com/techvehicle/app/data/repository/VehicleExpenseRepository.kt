@@ -374,4 +374,55 @@ class VehicleExpenseRepository(
             throw e
         }
     }
+
+    fun observeAutomobileExpenses(userId: String): Flow<List<ExpenseEntity>> {
+        val path = "users/$userId/expenses"
+        return userDoc(userId).collection("expenses")
+            .whereEqualTo("userId", userId)
+            .snapshots()
+            .map { snapshot ->
+                snapshot.toObjects(
+                    ExpenseEntity::class.java,
+                    DocumentSnapshot.ServerTimestampBehavior.ESTIMATE
+                ).sortedByDescending { it.date.ifBlank { it.createdAt?.toString() ?: "" } }
+            }
+            .catch { error ->
+                if (error is Exception) handleFirestoreError(error, OperationType.LIST, path)
+                throw error
+            }
+    }
+
+    suspend fun saveAutomobileExpense(expense: ExpenseEntity, odometerKm: Double? = null, vehicleType: String = ""): String {
+        val uid = requireUserId()
+        val docId = expense.id.ifBlank { "exp_${UUID.randomUUID().toString().replace("-", "").take(20)}" }
+        val docRef = userDoc(uid).collection("expenses").document(docId)
+        val exact = expense.effectiveAmountInr.coerceIn(0.0, 10_000_000.0)
+        val createMap = linkedMapOf<String, Any?>(
+            "userId" to uid,
+            "id" to docId,
+            "category" to expense.category.ifBlank { "Fuel" }.take(80),
+            "amount" to exact,
+            "amountInr" to exact.roundToLong(),
+            "odometerKm" to odometerKm?.coerceIn(0.0, 10_000_000.0),
+            "vehicleType" to vehicleType.take(40),
+            "vehicleId" to expense.vehicleId.take(128),
+            "vehicleName" to expense.vehicleName.take(120),
+            "title" to expense.title.ifBlank { expense.category }.take(160),
+            "notes" to expense.notes.take(500),
+            "date" to expense.date.take(40),
+            "timestamp" to FieldValue.serverTimestamp(),
+            "createdAt" to FieldValue.serverTimestamp(),
+            "updatedAt" to FieldValue.serverTimestamp()
+        ).filterValues { it != null }
+
+        try {
+            docRef.set(createMap).await()
+            return docId
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            handleFirestoreError(e, OperationType.CREATE, docRef.path)
+            throw e
+        }
+    }
 }

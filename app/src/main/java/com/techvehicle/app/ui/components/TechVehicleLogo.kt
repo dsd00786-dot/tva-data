@@ -17,7 +17,7 @@ import com.techvehicle.app.R
 
 /**
  * TechVehicleLogo: Official Tech Vehicle Assistance (TVA) Brand Emblem.
- * Renders the golden amber JCB, sweeping arrow, and car symbol.
+ * Uses the user-provided orange/golden logo with car and JCB silhouette.
  */
 @Composable
 fun TechVehicleLogo(

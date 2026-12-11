@@ -684,9 +684,8 @@ fun TechVehicleAppShell(
             if (!useNavigationRail && !isFullScreenExpenseMode) {
                 val activeWhite = Color.White
                 val inactiveGrey = Color(0xFF9CA3AF)
-                val glassBg = Color(0xFF181C24).copy(alpha = 0.82f)
-                val glassBorder = Color.White.copy(alpha = 0.12f)
-                val activePillBg = Color.White.copy(alpha = 0.14f)
+                val glassBg = Color(0xFF181C24).copy(alpha = 0.85f)
+                val glassBorder = Color.White.copy(alpha = 0.14f)
                 val pillShape = RoundedCornerShape(percent = 50)
                 val waterIndication = LocalIndication.current
 
@@ -699,7 +698,7 @@ fun TechVehicleAppShell(
                 ) {
                     Surface(
                         color = glassBg,
-                        shadowElevation = 16.dp,
+                        shadowElevation = 18.dp,
                         border = BorderStroke(1.dp, glassBorder),
                         shape = pillShape,
                         modifier = Modifier
@@ -721,11 +720,37 @@ fun TechVehicleAppShell(
                             val selected = item.isSelected
                             val interactionSource = remember { MutableInteractionSource() }
 
+                            val scale by animateFloatAsState(
+                                targetValue = if (selected) 1.08f else 1f,
+                                animationSpec = spring(
+                                    dampingRatio = Spring.DampingRatioMediumBouncy,
+                                    stiffness = Spring.StiffnessMedium
+                                ),
+                                label = "nav_scale_${item.id}"
+                            )
+
+                            val tabElevation by animateDpAsState(
+                                targetValue = if (selected) 6.dp else 0.dp,
+                                animationSpec = spring(stiffness = Spring.StiffnessMedium),
+                                label = "nav_elevation_${item.id}"
+                            )
+
+                            val activePillAlpha by animateFloatAsState(
+                                targetValue = if (selected) 0.16f else 0f,
+                                animationSpec = spring(stiffness = Spring.StiffnessMedium),
+                                label = "nav_pill_alpha_${item.id}"
+                            )
+
                             Box(
                                 modifier = Modifier
                                     .weight(1f)
+                                    .graphicsLayer {
+                                        scaleX = scale
+                                        scaleY = scale
+                                    }
+                                    .shadow(elevation = tabElevation, shape = pillShape, clip = false)
                                     .clip(pillShape)
-                                    .background(if (selected) activePillBg else Color.Transparent)
+                                    .background(Color.White.copy(alpha = activePillAlpha))
                                     .selectable(
                                         selected = selected,
                                         interactionSource = interactionSource,
