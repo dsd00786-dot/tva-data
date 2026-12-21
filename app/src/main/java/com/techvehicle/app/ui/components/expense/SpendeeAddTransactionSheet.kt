@@ -752,119 +752,16 @@ fun SpendeeAddTransactionSheet(
                             } else {
                                 Card(
                                     shape = RoundedCornerShape(18.dp),
-                                    colors = CardDefaults.cardColors(containerColor = fc.card),
+                                    colors = CardDefaults.cardColors(containerColor = Color(0xFF040B16)),
                                     border = BorderStroke(1.dp, fc.border),
                                     modifier = Modifier.fillMaxWidth()
                                 ) {
-                                    Column(
-                                        modifier = Modifier
-                                            .fillMaxWidth()
-                                            .padding(14.dp),
-                                        verticalArrangement = Arrangement.spacedBy(12.dp)
-                                    ) {
-                                        Text(
-                                            text = if (isHindi) "श्रेणी चुनें" else "Select category",
-                                            fontSize = 15.sp,
-                                            fontWeight = FontWeight.Bold,
-                                            color = fc.inkPrimary
-                                        )
-
-                                        BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
-                                            val categoryCols = when {
-                                                maxWidth >= 560.dp -> 5
-                                                maxWidth < 310.dp -> 3
-                                                else -> 4
-                                            }
-                                            val rows = remember(categoryGrid, categoryCols) {
-                                                val withAdd = categoryGrid + listOf<FintechCategorySpec?>(null)
-                                                withAdd.chunked(categoryCols)
-                                            }
-
-                                            Column(
-                                                modifier = Modifier.fillMaxWidth(),
-                                                verticalArrangement = Arrangement.spacedBy(10.dp)
-                                            ) {
-                                                rows.forEach { rowItems ->
-                                                    Row(
-                                                        modifier = Modifier.fillMaxWidth(),
-                                                        horizontalArrangement = Arrangement.spacedBy(4.dp)
-                                                    ) {
-                                                        rowItems.forEach { item ->
-                                                            if (item == null) {
-                                                                Column(
-                                                                    horizontalAlignment = Alignment.CenterHorizontally,
-                                                                    verticalArrangement = Arrangement.spacedBy(5.dp),
-                                                                    modifier = Modifier
-                                                                        .weight(1f)
-                                                                        .clip(RoundedCornerShape(12.dp))
-                                                                        .clickable { showCustomCatDialog = true }
-                                                                        .padding(vertical = 4.dp, horizontal = 2.dp)
-                                                                        .testTag("add_custom_category_button")
-                                                                ) {
-                                                                    Box(
-                                                                        modifier = Modifier
-                                                                            .size(46.dp)
-                                                                            .clip(CircleShape)
-                                                                            .background(fc.cardSubtle),
-                                                                        contentAlignment = Alignment.Center
-                                                                    ) {
-                                                                        Icon(
-                                                                            imageVector = Icons.Rounded.Add,
-                                                                            contentDescription = "Add custom category",
-                                                                            tint = fc.inkPrimary
-                                                                        )
-                                                                    }
-                                                                    Text(
-                                                                        text = if (isHindi) "कस्टम" else "Custom",
-                                                                        fontSize = 11.sp,
-                                                                        fontWeight = FontWeight.Medium,
-                                                                        color = fc.inkSecondary,
-                                                                        maxLines = 1,
-                                                                        softWrap = false,
-                                                                        overflow = TextOverflow.Ellipsis,
-                                                                        textAlign = TextAlign.Center
-                                                                    )
-                                                                }
-                                                            } else {
-                                                                val isSelected = selectedCategory.equals(item.id, ignoreCase = true) ||
-                                                                    selectedCategory.equals(item.labelEn, ignoreCase = true)
-                                                                Column(
-                                                                    horizontalAlignment = Alignment.CenterHorizontally,
-                                                                    verticalArrangement = Arrangement.spacedBy(5.dp),
-                                                                    modifier = Modifier
-                                                                        .weight(1f)
-                                                                        .clip(RoundedCornerShape(12.dp))
-                                                                        .clickable { selectedCategory = item.id }
-                                                                        .padding(vertical = 4.dp, horizontal = 2.dp)
-                                                                        .testTag("tx_category_${item.id.replace(" ", "_")}")
-                                                                ) {
-                                                                    FintechCategoryIconBadge(
-                                                                        spec = item,
-                                                                        containerSize = 46.dp,
-                                                                        iconSize = 21.dp,
-                                                                        isSelected = isSelected
-                                                                    )
-                                                                    Text(
-                                                                        text = if (isHindi) item.labelHi else item.labelEn,
-                                                                        fontSize = 11.sp,
-                                                                        fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Medium,
-                                                                        color = if (isSelected) fc.inkPrimary else fc.inkSecondary,
-                                                                        maxLines = 1,
-                                                                        softWrap = false,
-                                                                        overflow = TextOverflow.Ellipsis,
-                                                                        textAlign = TextAlign.Center
-                                                                    )
-                                                                }
-                                                            }
-                                                        }
-                                                        repeat(categoryCols - rowItems.size) {
-                                                            Spacer(modifier = Modifier.weight(1f))
-                                                        }
-                                                    }
-                                                }
-                                            }
-                                        }
-                                    }
+                                    AutomobileExpenseCategoryPickerSheet(
+                                        selectedCategory = selectedCategory,
+                                        onCategorySelected = { selectedCategory = it },
+                                        isHindi = isHindi,
+                                        modifier = Modifier.fillMaxWidth()
+                                    )
                                 }
                             }
 

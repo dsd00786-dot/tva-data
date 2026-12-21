@@ -17,8 +17,8 @@ android {
         applicationId = "com.aistudio.applet.snihqw"
         minSdk = 26
         targetSdk = 36
-        versionCode = 52
-        versionName = "52.0"
+        versionCode = 58
+        versionName = "58.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {

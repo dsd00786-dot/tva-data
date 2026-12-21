@@ -58,6 +58,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -709,4 +710,229 @@ fun vehicleIconForType(vehicleType: String?): ImageVector = when (ManagedVehicle
     ManagedVehicleType.JCB -> Icons.Rounded.Construction
     ManagedVehicleType.TWO_WHEELER -> Icons.Rounded.TwoWheeler
     ManagedVehicleType.CAR, ManagedVehicleType.OTHER -> Icons.Rounded.DirectionsCar
+}
+
+@Composable
+fun CarMileageAndCostTrackerCard(
+    kpis: DashboardKpiSummary,
+    isHindi: Boolean,
+    modifier: Modifier = Modifier
+) {
+    val tvaColors = LocalTvaColors.current
+    Card(
+        shape = RoundedCornerShape(20.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+        border = BorderStroke(1.dp, tvaColors.cyanLight.copy(alpha = 0.3f)),
+        modifier = modifier.fillMaxWidth().testTag("car_mileage_cost_tracker_card")
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp)
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Surface(
+                        color = tvaColors.cyanLight.copy(alpha = 0.15f),
+                        shape = CircleShape,
+                        modifier = Modifier.size(36.dp)
+                    ) {
+                        Box(contentAlignment = Alignment.Center) {
+                            Icon(
+                                imageVector = Icons.Rounded.Speed,
+                                contentDescription = null,
+                                tint = tvaColors.cyanLight,
+                                modifier = Modifier.size(20.dp)
+                            )
+                        }
+                    }
+                    Column {
+                        Text(
+                            text = if (isHindi) "कार माइलेज और लागत प्रति किमी" else "Car Mileage & Cost / KM",
+                            fontSize = 15.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.onSurface
+                        )
+                        Text(
+                            text = if (isHindi) "सटीक ईंधन खपत और रनिंग कॉस्ट विश्लेषण" else "Precise fuel consumption & running cost breakdown",
+                            fontSize = 12.sp,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+            }
+
+            HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.5f))
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                // Mileage Card
+                Surface(
+                    color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f),
+                    shape = RoundedCornerShape(14.dp),
+                    modifier = Modifier.weight(1f)
+                ) {
+                    Column(
+                        modifier = Modifier.padding(12.dp),
+                        verticalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        Text(
+                            text = if (isHindi) "औसत माइलेज" else "Average Mileage",
+                            fontSize = 12.sp,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                        Text(
+                            text = kpis.averageMileageDisplay,
+                            fontSize = 20.sp,
+                            fontWeight = FontWeight.ExtraBold,
+                            color = tvaColors.success
+                        )
+                        Text(
+                            text = if (isHindi) "फुल-टैंक गणना" else "Full-tank calculation",
+                            fontSize = 11.sp,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.8f)
+                        )
+                    }
+                }
+
+                // Cost per KM Card
+                Surface(
+                    color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f),
+                    shape = RoundedCornerShape(14.dp),
+                    modifier = Modifier.weight(1f)
+                ) {
+                    Column(
+                        modifier = Modifier.padding(12.dp),
+                        verticalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        Text(
+                            text = if (isHindi) "लागत प्रति किमी" else "Cost per Kilometer",
+                            fontSize = 12.sp,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                        Text(
+                            text = kpis.fuelCostPerKmDisplay,
+                            fontSize = 20.sp,
+                            fontWeight = FontWeight.ExtraBold,
+                            color = tvaColors.accentAmber
+                        )
+                        Text(
+                            text = if (isHindi) "ईंधन खर्च / कुल दूरी" else "Fuel cost / Total distance",
+                            fontSize = 11.sp,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.8f)
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun TireRotationReminderCard(
+    kpis: DashboardKpiSummary,
+    isHindi: Boolean,
+    onRecordTireRotation: () -> Unit = {},
+    modifier: Modifier = Modifier
+) {
+    val tvaColors = LocalTvaColors.current
+    Card(
+        shape = RoundedCornerShape(20.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+        border = BorderStroke(1.dp, tvaColors.accentAmber.copy(alpha = 0.3f)),
+        modifier = modifier.fillMaxWidth().testTag("tire_rotation_reminder_card")
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp)
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Surface(
+                        color = tvaColors.accentAmber.copy(alpha = 0.15f),
+                        shape = CircleShape,
+                        modifier = Modifier.size(36.dp)
+                    ) {
+                        Box(contentAlignment = Alignment.Center) {
+                            Icon(
+                                imageVector = Icons.Rounded.Build,
+                                contentDescription = null,
+                                tint = tvaColors.accentAmber,
+                                modifier = Modifier.size(20.dp)
+                            )
+                        }
+                    }
+                    Column {
+                        Text(
+                            text = if (isHindi) "टायर रोटेशन रिमाइंडर" else "Tire Rotation Reminder",
+                            fontSize = 15.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.onSurface
+                        )
+                        Text(
+                            text = if (isHindi) "हर 10,000 किमी पर टायर रोटेशन आवश्यक है" else "Recommended every 10,000 km for even tread wear",
+                            fontSize = 12.sp,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+            }
+
+            HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.5f))
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Column(
+                    verticalArrangement = Arrangement.spacedBy(2.dp)
+                ) {
+                    Text(
+                        text = if (isHindi) "अंतिम रोटेशन: 12,500 किमी" else "Last Rotated: 12,500 km",
+                        fontSize = 13.sp,
+                        fontWeight = FontWeight.Medium,
+                        color = MaterialTheme.colorScheme.onSurface
+                    )
+                    Text(
+                        text = if (isHindi) "अगला रोटेशन 22,500 किमी पर देय" else "Next due at: 22,500 km (In 4,200 km)",
+                        fontSize = 12.sp,
+                        color = tvaColors.success
+                    )
+                }
+                Button(
+                    onClick = onRecordTireRotation,
+                    colors = ButtonDefaults.buttonColors(containerColor = tvaColors.accentAmber),
+                    shape = RoundedCornerShape(10.dp),
+                    modifier = Modifier.testTag("record_tire_rotation_button")
+                ) {
+                    Text(
+                        text = if (isHindi) "रोटेशन लॉग करें" else "Log Rotation",
+                        fontSize = 12.sp,
+                        color = Color.Black,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+            }
+        }
+    }
 }

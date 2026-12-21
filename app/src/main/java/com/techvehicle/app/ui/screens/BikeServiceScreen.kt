@@ -21,14 +21,19 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.rounded.Build
 import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.RadioButtonUnchecked
+import androidx.compose.material.icons.rounded.Search
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.FilterChip
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.minimumInteractiveComponentSize
@@ -58,6 +63,19 @@ import com.techvehicle.app.ui.theme.TvaDarkSurface
 import com.techvehicle.app.ui.theme.TvaGrayBorder
 import com.techvehicle.app.ui.theme.TvaSlate800
 
+import com.techvehicle.app.ui.theme.LocalLanguageController
+import com.techvehicle.app.ui.theme.SupportedLanguage
+import androidx.compose.foundation.Image
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
+import androidx.compose.material.icons.filled.Clear
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.OutlinedTextField
+
 private data class BikeServiceCheckItem(
     val id: String,
     val title: String,
@@ -81,7 +99,9 @@ fun BikeServiceScreen(
     val cardContainer = if (isDark) TvaDarkSurface else Color.White
     val cardBorder = if (isDark) TvaSlate800 else TvaGrayBorder
     val bikeCrimson = Color(0xFFEF4444)
+    val isHindi = LocalLanguageController.current.currentLanguage == SupportedLanguage.HINDI
     var activePowertrain by rememberSaveable { mutableStateOf("ALL") } // ALL, PETROL, EV2W
+    var showBikeParts3dDialog by rememberSaveable { mutableStateOf(false) }
     val checkedIds = remember { mutableStateListOf<String>() }
 
     val serviceChecklist = remember {
@@ -251,6 +271,46 @@ fun BikeServiceScreen(
                             Text(
                                 text = "Periodic maintenance, BS6 OBD2B FI & ABS diagnostics, wiring diagrams, OEM parts & EV 2W checks.",
                                 style = MaterialTheme.typography.bodySmall.copy(fontSize = 14.sp),
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                    }
+                }
+            }
+
+            // 3D Two-Wheeler Parts Inspector Card
+            item(key = "bike_parts_3d_inspector_card") {
+                Card(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clickable { showBikeParts3dDialog = true }
+                        .testTag("bike_parts_3d_inspector_card"),
+                    shape = RoundedCornerShape(20.dp),
+                    colors = CardDefaults.cardColors(containerColor = cardContainer),
+                    border = BorderStroke(1.dp, bikeCrimson.copy(alpha = 0.4f)),
+                    elevation = CardDefaults.cardElevation(defaultElevation = if (isDark) 2.dp else 4.dp)
+                ) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(16.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Tva3dAssetImage(
+                            drawableRes = R.drawable.ic_3d_spare_parts,
+                            contentDescription = "Bike Parts 3D",
+                            size = 56.dp
+                        )
+                        Spacer(modifier = Modifier.width(14.dp))
+                        Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                            Text(
+                                text = if (isHindi) "3D बाइक पार्ट्स और कंपोनेंट इंस्पेक्टर" else "3D Bike Parts & Component Inspector",
+                                style = MaterialTheme.typography.titleMedium,
+                                fontWeight = FontWeight.Bold
+                            )
+                            Text(
+                                text = if (isHindi) "BS6 FI इंजेक्टर, क्लच प्लेट, चेन-सप्रोकेट और 3D पार्ट्स विवरण देखें" else "Explore BS6 FI injectors, clutch plates, chain-sprockets & specs",
+                                style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
                         }
@@ -468,4 +528,258 @@ fun BikeServiceScreen(
             }
         }
     }
+
+    if (showBikeParts3dDialog) {
+        BikeParts3dInspectorDialog(
+            isHindi = isHindi,
+            onDismiss = { showBikeParts3dDialog = false }
+        )
+    }
+}
+
+private data class BikePart3dDetail(
+    val id: String,
+    val nameEn: String,
+    val nameHi: String,
+    val category: String,
+    val oemNumber: String,
+    val photoRes: Int,
+    val accentTone: Tva3dAccentTone,
+    val lifespan: String,
+    val detailsEn: String,
+    val detailsHi: String,
+    val specs: List<String>
+)
+
+@Composable
+private fun BikeParts3dInspectorDialog(
+    isHindi: Boolean,
+    onDismiss: () -> Unit
+) {
+    var searchQuery by rememberSaveable { mutableStateOf("") }
+    var expandedPartId by rememberSaveable { mutableStateOf<String?>(null) }
+
+    val partsList = remember {
+        listOf(
+            BikePart3dDetail(
+                id = "bike_fi",
+                nameEn = "BS6 FI Injector & Throttle Body",
+                nameHi = "बीएस6 एफआई इंजेक्टर और थ्रॉटल बॉडी",
+                category = "Fuel Injection",
+                oemNumber = "OEM-BIKE-FI01",
+                photoRes = R.drawable.img_guide_spark_injector,
+                accentTone = Tva3dAccentTone.BLUE,
+                lifespan = "50,000 km",
+                detailsEn = "Electronic fuel injection nozzle and throttle valve delivering exact air-fuel ratio governed by BS6 OBD2B ECU maps.",
+                detailsHi = "इलेक्ट्रॉनिक फ्यूल इंजेक्शन नोजल और थ्रॉटल वाल्व जो बीएस6 ईसीयू के अनुसार सटीक हवा-ईंधन अनुपात प्रदान करता है।",
+                specs = listOf("Fuel Pressure: 3.0 bar", "Injector Type: 6-hole atomizing", "TPS Sensor: Integrated Hall effect")
+            ),
+            BikePart3dDetail(
+                id = "bike_clutch",
+                nameEn = "Wet Multi-plate Clutch Assembly",
+                nameHi = "वेट मल्टी-प्लेट क्लच असेंबली",
+                category = "Transmission",
+                oemNumber = "OEM-BIKE-CL99",
+                photoRes = R.drawable.img_guide_clutch_plate,
+                accentTone = Tva3dAccentTone.STEEL,
+                lifespan = "30,000 km",
+                detailsEn = "Friction plates and clutch springs submerged in engine oil providing smooth engagement and progressive slip control.",
+                detailsHi = "फ्रिक्शन प्लेट्स और क्लच स्प्रिंग्स जो इंजन ऑयल में डूबे होते हैं और सुचारू जुड़ाव प्रदान करते हैं।",
+                specs = listOf("Plates: 5 Friction / 4 Steel", "Spring Tension: Heavy duty", "Oil Spec: JASO MA2")
+            ),
+            BikePart3dDetail(
+                id = "bike_chain",
+                nameEn = "Drive Chain & O-Ring Sprocket Kit",
+                nameHi = "ड्राइव चेन और ओ-रिंग स्प्रोकेट किट",
+                category = "Drivetrain",
+                oemNumber = "OEM-BIKE-CHN4",
+                photoRes = R.drawable.img_guide_timing_kit,
+                accentTone = Tva3dAccentTone.YELLOW,
+                lifespan = "20,000 km",
+                detailsEn = "Heavy-duty sealed O-ring chain and high-tensile steel front/rear sprockets transmitting engine torque to the rear wheel.",
+                detailsHi = "हेवी-ड्यूटी सील्ड ओ-रिंग चेन और हाई-टेन्साइल स्टील फ्रंट/रियर स्प्रोकेट जो इंजन टॉर्क को पिछले पहिये तक पहुंचाते हैं।",
+                specs = listOf("Chain Pitch: 428 / 520", "Links: 118 / 122", "Tensile Strength: 22 kN")
+            ),
+            BikePart3dDetail(
+                id = "bike_brakes",
+                nameEn = "Hydraulic Brake Pads & Rotor Discs",
+                nameHi = "हाइड्रोलिक ब्रेक पैड्स और रोटर डिस्क",
+                category = "Braking System",
+                oemNumber = "OEM-BIKE-BRK2",
+                photoRes = R.drawable.img_guide_brake_pads,
+                accentTone = Tva3dAccentTone.YELLOW,
+                lifespan = "15,000 km",
+                detailsEn = "Sintered metal brake pads and drilled stainless steel disc rotors equipped with dual-channel ABS hydraulic modulation.",
+                detailsHi = "सिंtered मेटल ब्रेक पैड्स और ड्रिल किए गए स्टेनलेस स्टील डिस्क रोटर्स जो डुअल-चैनल ABS हाइड्रोलिक्स से सुसज्जित हैं।",
+                specs = listOf("Rotor Thickness: 4.5mm", "Pad Compound: Sintered HH", "Fluid: DOT 4")
+            ),
+            BikePart3dDetail(
+                id = "bike_fork",
+                nameEn = "Front Telescopic Fork & Oil Seals",
+                nameHi = "फ्रंट टेलीस्कोपिक फोर्क और ऑयल सील्स",
+                category = "Suspension",
+                oemNumber = "OEM-BIKE-FRK8",
+                photoRes = R.drawable.img_guide_suspension,
+                accentTone = Tva3dAccentTone.GREEN,
+                lifespan = "40,000 km",
+                detailsEn = "Hydraulic front forks absorbing road impacts with precision inner tubes, damper valves, and leak-proof wiper seals.",
+                detailsHi = "हाइड्रोलिक फ्रंट फोर्क्स जो सटीक इनर ट्यूबों और वाइपर सील के साथ सड़क के झटकों को अवशोषित करते हैं।",
+                specs = listOf("Fork Oil: SAE 10W / 15W", "Tube Diameter: 37mm / 41mm", "Travel: 120mm - 135mm")
+            ),
+            BikePart3dDetail(
+                id = "bike_cdi",
+                nameEn = "Magneto Coil & CDI Ignition Unit",
+                nameHi = "मैग्नेटो कॉइल और सीडीआई इग्निशन यूनिट",
+                category = "Electrical & Ignition",
+                oemNumber = "OEM-BIKE-CDI5",
+                photoRes = R.drawable.img_guide_battery_alt,
+                accentTone = Tva3dAccentTone.BLUE,
+                lifespan = "Vehicle Lifetime",
+                detailsEn = "Generates alternating current electricity and computes optimal ignition spark timing across all throttle positions.",
+                detailsHi = "प्रत्यावर्ती धारा (AC) बिजली उत्पन्न करता है और सभी थ्रॉटल पोजीशन पर इग्निशन स्पार्क समय की गणना करता है।",
+                specs = listOf("Stator Output: 12V 10A", "Ignition Timing: Microprocessor mapped", "Spark Voltage: 25,000V")
+            )
+        )
+    }
+
+    val filtered = partsList.filter {
+        val q = searchQuery.trim()
+        q.isEmpty() ||
+            it.nameEn.contains(q, true) ||
+            it.nameHi.contains(q, true) ||
+            it.category.contains(q, true) ||
+            it.oemNumber.contains(q, true)
+    }
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        confirmButton = {},
+        title = {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(
+                    text = if (isHindi) "3D बाइक पार्ट्स कैटलॉग और डिटेल्स" else "3D Bike Parts Catalog & Details",
+                    style = MaterialTheme.typography.titleLarge,
+                    fontWeight = FontWeight.Bold
+                )
+                IconButton(onClick = onDismiss) {
+                    Icon(Icons.Rounded.Close, contentDescription = "Close")
+                }
+            }
+        },
+        text = {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(480.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                OutlinedTextField(
+                    value = searchQuery,
+                    onValueChange = { searchQuery = it },
+                    placeholder = { Text(if (isHindi) "पार्ट्स, ओईएम कोड या श्रेणी खोजें..." else "Search parts, OEM code, category...") },
+                    leadingIcon = { Icon(Icons.Rounded.Search, contentDescription = null) },
+                    trailingIcon = {
+                        if (searchQuery.isNotEmpty()) {
+                            IconButton(onClick = { searchQuery = "" }) {
+                                Icon(Icons.Rounded.Close, contentDescription = "Clear")
+                            }
+                        }
+                    },
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth().testTag("bike_parts_search_input")
+                )
+
+                LazyColumn(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    items(filtered, key = { it.id }) { part ->
+                        val isExpanded = expandedPartId == part.id
+                        Card(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clickable { expandedPartId = if (isExpanded) null else part.id }
+                                .testTag("bike_part_item_${part.id}"),
+                            shape = RoundedCornerShape(16.dp),
+                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+                        ) {
+                            Column(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(14.dp),
+                                verticalArrangement = Arrangement.spacedBy(10.dp)
+                            ) {
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Image(
+                                        painter = painterResource(id = part.photoRes),
+                                        contentDescription = part.nameEn,
+                                        contentScale = ContentScale.Crop,
+                                        modifier = Modifier
+                                            .size(64.dp)
+                                            .clip(RoundedCornerShape(12.dp))
+                                    )
+                                    Spacer(modifier = Modifier.width(12.dp))
+                                    Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                                        Text(
+                                            text = if (isHindi) part.nameHi else part.nameEn,
+                                            style = MaterialTheme.typography.titleMedium,
+                                            fontWeight = FontWeight.Bold
+                                        )
+                                        Text(
+                                            text = "${part.category} • OEM: ${part.oemNumber}",
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = Color(0xFFEF4444)
+                                        )
+                                    }
+                                }
+
+                                Text(
+                                    text = if (isHindi) part.detailsHi else part.detailsEn,
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+
+                                if (isExpanded) {
+                                    HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                        Text(
+                                            text = if (isHindi) "तकनीकी विशिष्टता (Specifications):" else "Technical Specifications:",
+                                            style = MaterialTheme.typography.labelMedium,
+                                            fontWeight = FontWeight.Bold,
+                                            color = MaterialTheme.colorScheme.onSurface
+                                        )
+                                        part.specs.forEach { spec ->
+                                            Text(
+                                                text = "• $spec",
+                                                style = MaterialTheme.typography.bodySmall,
+                                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                                            )
+                                        }
+                                        Spacer(modifier = Modifier.height(2.dp))
+                                        Text(
+                                            text = "${if (isHindi) "अनुमानित कार्य जीवनकाल" else "Expected Lifespan"}: ${part.lifespan}",
+                                            style = MaterialTheme.typography.labelSmall,
+                                            fontWeight = FontWeight.SemiBold,
+                                            color = Color(0xFFEF4444)
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        shape = RoundedCornerShape(24.dp)
+    )
 }

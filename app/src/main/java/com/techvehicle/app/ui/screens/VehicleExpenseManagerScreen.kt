@@ -1,5 +1,8 @@
 package com.techvehicle.app.ui.screens
 
+import com.techvehicle.app.ui.components.expense.CarMileageAndCostTrackerCard
+import com.techvehicle.app.ui.components.expense.TireRotationReminderCard
+
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
@@ -624,6 +627,23 @@ fun VehicleExpenseManagerScreen(
                             dateWindow = dateWindow,
                             onSelectDatePreset = { datePreset = it },
                             isHindi = isHindi
+                        )
+                    }
+
+                    item(key = "car_mileage_cost_tracker") {
+                        CarMileageAndCostTrackerCard(
+                            kpis = kpis,
+                            isHindi = isHindi
+                        )
+                    }
+
+                    item(key = "tire_rotation_reminder") {
+                        TireRotationReminderCard(
+                            kpis = kpis,
+                            isHindi = isHindi,
+                            onRecordTireRotation = {
+                                // Record tire rotation action
+                            }
                         )
                     }
 

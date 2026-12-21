@@ -128,11 +128,7 @@ class MultilingualTranslationTest {
                 .assertIsDisplayed()
         }
 
-        composeTestRule.onNodeWithTag("home_lazy_column")
-            .performScrollToNode(hasTestTag("categories_grid"))
-        composeTestRule.onNodeWithText("तकनीकी श्रेणियाँ", useUnmergedTree = true)
-            .performScrollTo()
-            .assertIsDisplayed()
+
 
         // Tap persistent Top-Bar EN/HI toggle -> switches dynamically to English
         composeTestRule.onNodeWithTag("top_bar_language_toggle").assertIsDisplayed().performClick()

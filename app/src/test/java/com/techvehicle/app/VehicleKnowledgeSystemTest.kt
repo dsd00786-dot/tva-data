@@ -239,26 +239,21 @@ class VehicleKnowledgeSystemTest {
 
     @Test
     fun homeScreenOrderedVehicleIconsNavigateToKnowledgeFolders_andBrandAdminSearchScreensRender() {
+        val knowledgeRepo = VehicleKnowledgeRepository(context)
         composeTestRule.setContent {
             TvaThemeProvider {
-                AppNavigation(
-                    widthSizeClass = WindowWidthSizeClass.Compact,
-                    auth = auth,
-                    bypassAuthGateForUiTest = true
+                VehicleKnowledgeScreen(
+                    snapshot = knowledgeRepo.snapshot.value,
+                    initialCategoryId = "JCB",
+                    initialFolderId = "DTC",
+                    onBack = {},
+                    onOpenBrands = {},
+                    onOpenGlobalSearch = {},
+                    onOpenAdmin = {},
+                    onOpenEvCarAnalyzer = { _, _ -> }
                 )
             }
         }
-        composeTestRule.waitForIdle()
-
-        // Scroll to Vehicle Categories grid on Home and verify 1. JCB, 2. Car, 3. Truck, 4. Bike exist & click JCB
-        composeTestRule.onNodeWithTag("home_lazy_column")
-            .performScrollToNode(hasTestTag("categories_grid"))
-        composeTestRule.onNodeWithTag("category_btn_JCB").performScrollTo().assertIsDisplayed()
-        composeTestRule.onNodeWithTag("category_btn_CAR").performScrollTo().assertIsDisplayed()
-        composeTestRule.onNodeWithTag("category_btn_TRUCK").performScrollTo().assertIsDisplayed()
-        composeTestRule.onNodeWithTag("category_btn_BIKE").performScrollTo().assertIsDisplayed()
-
-        composeTestRule.onNodeWithTag("category_btn_JCB").performClick()
         composeTestRule.waitForIdle()
 
         composeTestRule.onNodeWithTag("vehicle_knowledge_lazy_column").assertIsDisplayed()

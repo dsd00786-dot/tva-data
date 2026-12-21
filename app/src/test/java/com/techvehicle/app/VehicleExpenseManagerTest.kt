@@ -496,11 +496,12 @@ class VehicleExpenseManagerTest {
         }
         composeTestRule.waitForIdle()
 
-        composeTestRule.onNodeWithText("Vehicle Expense Manager").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Car Expense Manager").assertIsDisplayed()
         composeTestRule.onNodeWithTag("expense_bottom_nav_bar").assertIsDisplayed()
         composeTestRule.onNodeWithTag("expense_tab_HOME").assertIsDisplayed()
         composeTestRule.onNodeWithTag("cash_flow_hero_card").assertIsDisplayed()
-        composeTestRule.onNodeWithTag("monthly_cash_flow_chart_card").assertIsDisplayed()
+        composeTestRule.onNodeWithTag("car_mileage_cost_tracker_card").assertIsDisplayed()
+        composeTestRule.onNodeWithTag("vehicle_expense_manager_list").performScrollToNode(hasTestTag("expense_empty_onboarding_card"))
         composeTestRule.onNodeWithTag("expense_empty_onboarding_card").assertIsDisplayed()
 
         // Open Add Vehicle dialog from onboarding CTA, create a JCB vehicle, and save

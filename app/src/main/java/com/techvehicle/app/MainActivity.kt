@@ -52,11 +52,17 @@ import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material.icons.outlined.HomeRepairService
 import androidx.compose.material.icons.outlined.LocationOn
 import androidx.compose.material.icons.outlined.PlayCircle
+import androidx.compose.material.icons.outlined.DirectionsCar
+import androidx.compose.material.icons.outlined.Build
+import androidx.compose.material.icons.outlined.Person
 import androidx.compose.material.icons.rounded.DocumentScanner
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.HomeRepairService
 import androidx.compose.material.icons.rounded.LocationOn
 import androidx.compose.material.icons.rounded.PlayCircle
+import androidx.compose.material.icons.rounded.DirectionsCar
+import androidx.compose.material.icons.rounded.Build
+import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -80,6 +86,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -167,6 +174,7 @@ import com.techvehicle.app.navigation.VehicleKnowledgeRoute
 import com.techvehicle.app.navigation.VideoLibraryRoute
 import com.techvehicle.app.navigation.WarningLightsRoute
 import com.techvehicle.app.ui.components.LocationHubDialog
+import com.techvehicle.app.ui.components.Tva3dAssetImage
 import com.techvehicle.app.ui.components.SosEmergencyDialog
 import com.techvehicle.app.ui.components.dialPhoneNumber
 import com.techvehicle.app.ui.screens.AnalyticsTrendsScreen
@@ -585,36 +593,36 @@ fun TechVehicleAppShell(
             onSelect = { navigateHome() }
         ),
         TopLevelNavItem(
-            id = "videos",
-            labelRes = R.string.nav_tva_channel,
-            selectedIcon = Icons.Rounded.PlayCircle,
-            unselectedIcon = Icons.Outlined.PlayCircle,
-            isSelected = currentDestination?.hasRoute<VideoLibraryRoute>() == true,
-            onSelect = { navigateTopLevel(VideoLibraryRoute) }
-        ),
-        TopLevelNavItem(
-            id = "ai_diagnostic",
-            labelRes = R.string.nav_ai_diagnostic,
+            id = "diagnostics",
+            labelRes = R.string.nav_diagnostics,
             selectedIcon = Icons.Rounded.DocumentScanner,
             unselectedIcon = Icons.Outlined.DocumentScanner,
-            isSelected = currentDestination?.hasRoute<PhotoScannerRoute>() == true,
-            onSelect = { navigateTopLevel(PhotoScannerRoute) }
+            isSelected = currentDestination?.hasRoute<DiagnosticsRoute>() == true,
+            onSelect = { navigateTopLevel(DiagnosticsRoute("ALL", "DTC", "")) }
         ),
         TopLevelNavItem(
-            id = "nearby",
-            labelRes = R.string.nav_nearby,
-            selectedIcon = Icons.Rounded.LocationOn,
-            unselectedIcon = Icons.Outlined.LocationOn,
-            isSelected = activeServicesTab != null && activeServicesTab != "HOME_REPAIRS",
-            onSelect = { navigateTopLevel(ServicesRoute(initialTab = "ENGINEERS")) }
+            id = "parts",
+            labelRes = R.string.nav_parts,
+            selectedIcon = Icons.Rounded.Build,
+            unselectedIcon = Icons.Outlined.Build,
+            isSelected = currentDestination?.hasRoute<SparePartsRoute>() == true,
+            onSelect = { navigateTopLevel(SparePartsRoute) }
         ),
         TopLevelNavItem(
             id = "services",
             labelRes = R.string.nav_services,
             selectedIcon = Icons.Rounded.HomeRepairService,
             unselectedIcon = Icons.Outlined.HomeRepairService,
-            isSelected = activeServicesTab == "HOME_REPAIRS",
-            onSelect = { navigateTopLevel(ServicesRoute(initialTab = "HOME_REPAIRS")) }
+            isSelected = currentDestination?.hasRoute<ServicesRoute>() == true,
+            onSelect = { navigateTopLevel(ServicesRoute(initialTab = "ENGINEERS")) }
+        ),
+        TopLevelNavItem(
+            id = "profile",
+            labelRes = R.string.nav_profile,
+            selectedIcon = Icons.Rounded.Person,
+            unselectedIcon = Icons.Outlined.Person,
+            isSelected = currentDestination?.hasRoute<UserAccountRoute>() == true,
+            onSelect = { navigateTopLevel(UserAccountRoute) }
         )
     )
 

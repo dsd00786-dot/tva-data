@@ -7,6 +7,7 @@
     <string name="nav_diagnostics">डायग्नोस्टिक्स</string>
     <string name="nav_diagnose">डायग्नोस्टिक्स</string>
     <string name="nav_ai_diagnostic">AI जांच</string>
+    <string name="nav_add_vehicle">गाड़ी जोड़ें</string>
     <string name="nav_videos">वीडियो प्रशिक्षण</string>
     <string name="nav_tva_channel">TVA चैनल</string>
     <string name="nav_nearby">नज़दीकी</string>
@@ -186,8 +187,8 @@
     <string name="quick_action_expense">खर्च लॉग</string>
 
     <!-- Vehicle Expense Manager -->
-    <string name="vehicle_expense_manager_title">वाहन खर्च प्रबंधक</string>
-    <string name="vehicle_expense_manager_subtitle">ईंधन, खर्च, माइलेज और वाहन प्रदर्शन ट्रैक करें।</string>
+    <string name="vehicle_expense_manager_title">कार खर्च प्रबंधक</string>
+    <string name="vehicle_expense_manager_subtitle">इंधन, बीमा, सर्विस, टायर और कार माइलेज ट्रैक करें।</string>
 
     <!-- TVA Smart Document Vault -->
     <string name="vault_brand_title">TVA स्मार्ट डॉक्यूमेंट वॉल्ट</string>

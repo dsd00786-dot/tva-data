@@ -29,6 +29,8 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Mic
+import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.BookmarkBorder
@@ -194,6 +196,17 @@ fun PhotoScannerScreen(
     var editedHistoryNotesDraft by remember { mutableStateOf("") }
     var deletingHistoryEntity by remember { mutableStateOf<VisionScanHistoryEntity?>(null) }
     var localFeedbackBanner by remember { mutableStateOf<String?>(null) }
+
+    val speechRecognizerLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.StartActivityForResult()
+    ) { result ->
+        if (result.resultCode == android.app.Activity.RESULT_OK) {
+            val spokenText = result.data?.getStringArrayListExtra(android.speech.RecognizerIntent.EXTRA_RESULTS)?.firstOrNull()
+            if (!spokenText.isNullOrBlank()) {
+                technicianNotes = if (technicianNotes.isBlank()) spokenText else "$technicianNotes $spokenText"
+            }
+        }
+    }
 
     LaunchedEffect(visionActionMessage) {
         if (!visionActionMessage.isNullOrBlank()) {
@@ -801,6 +814,37 @@ fun PhotoScannerScreen(
                                     .fillMaxWidth()
                                     .testTag("photo_scanner_notes_input")
                             )
+
+                            OutlinedButton(
+                                onClick = {
+                                    val intent = android.content.Intent(android.speech.RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
+                                        putExtra(android.speech.RecognizerIntent.EXTRA_LANGUAGE_MODEL, android.speech.RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+                                        putExtra(android.speech.RecognizerIntent.EXTRA_LANGUAGE, if (responseLangCode == "hi") "hi-IN" else "en-US")
+                                        putExtra(android.speech.RecognizerIntent.EXTRA_PROMPT, if (responseLangCode == "hi") "अपनी समस्या बोलकर बताएं (Gemini AI)..." else "Speak symptoms for Gemini AI...")
+                                    }
+                                    runCatching {
+                                        speechRecognizerLauncher.launch(intent)
+                                    }.onFailure {
+                                        localFeedbackBanner = "Voice recognition not supported on this device."
+                                    }
+                                },
+                                shape = RoundedCornerShape(12.dp),
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .testTag("voice_record_button")
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Default.Mic,
+                                    contentDescription = "Record voice assistant",
+                                    tint = tvaColors.cyanLight
+                                )
+                                Spacer(modifier = Modifier.width(8.dp))
+                                Text(
+                                    text = if (responseLangCode == "hi") "🎙️ बोलकर समस्या दर्ज करें (Gemini Voice)" else "🎙️ Record Voice for Gemini Assist",
+                                    fontWeight = FontWeight.Bold,
+                                    color = tvaColors.cyanLight
+                                )
+                            }
 
                             val isScanning = visionScanState is VisionAnalysisUiState.Loading
                             Button(

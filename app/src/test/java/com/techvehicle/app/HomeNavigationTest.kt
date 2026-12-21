@@ -153,12 +153,12 @@ class HomeNavigationTest {
         launchApp(WindowWidthSizeClass.Compact)
         composeTestRule.onNodeWithTag("home_lazy_column").assertIsDisplayed()
 
-        // Home -> Services tab (5th tab: Home Repairs & Services)
+        // Home -> Services tab
         composeTestRule.onNodeWithTag("bottom_nav_services").performClick()
         composeTestRule.waitForIdle()
         composeTestRule.onNodeWithTag("services_lazy_column").assertIsDisplayed()
         composeTestRule.onNodeWithTag("bottom_nav_services").assertIsSelected()
-        composeTestRule.onNodeWithTag("bottom_nav_nearby").assertIsNotSelected()
+        composeTestRule.onNodeWithTag("bottom_nav_parts").assertIsNotSelected()
         composeTestRule.onNodeWithTag("bottom_nav_home").assertIsNotSelected()
 
         // Services tab -> Home
@@ -184,7 +184,7 @@ class HomeNavigationTest {
         }
         composeTestRule.waitForIdle()
 
-        // Deep chain: Home -> JCB Service Hub -> JCB Diagnostics -> AI Diagnostic -> Home
+        // Deep chain: Home -> JCB Service Hub -> JCB Diagnostics -> Diagnostics Hub -> Home
         composeTestRule.onNodeWithTag("home_lazy_column")
             .performScrollToNode(hasTestTag("quick_service_jcb"))
         composeTestRule.onNodeWithTag("quick_service_jcb").performClick()
@@ -195,9 +195,9 @@ class HomeNavigationTest {
         composeTestRule.onNodeWithTag("diagnostics_lazy_column").assertIsDisplayed()
         composeTestRule.onNodeWithTag("global_ai_chat_fab").assertDoesNotExist()
 
-        composeTestRule.onNodeWithTag("bottom_nav_ai_diagnostic").performClick()
+        composeTestRule.onNodeWithTag("bottom_nav_diagnostics").performClick()
         composeTestRule.waitForIdle()
-        composeTestRule.onNodeWithTag("engine_scanner_lazy_column").assertIsDisplayed()
+        composeTestRule.onNodeWithTag("diagnostics_lazy_column").assertIsDisplayed()
 
         composeTestRule.onNodeWithTag("bottom_nav_home").performClick()
         composeTestRule.waitForIdle()
@@ -205,7 +205,7 @@ class HomeNavigationTest {
         composeTestRule.onNodeWithTag("bottom_nav_home").assertIsSelected()
 
         // Navigating to Services then pressing Android Back returns directly to Home
-        composeTestRule.onNodeWithTag("bottom_nav_nearby").performClick()
+        composeTestRule.onNodeWithTag("bottom_nav_services").performClick()
         composeTestRule.waitForIdle()
         composeTestRule.onNodeWithTag("services_lazy_column").assertIsDisplayed()
 
@@ -223,11 +223,21 @@ class HomeNavigationTest {
         composeTestRule.onNodeWithTag("home_lazy_column").assertIsDisplayed()
         composeTestRule.onNodeWithTag("rail_nav_home").assertIsSelected()
 
-        // Home -> AI Diagnostic -> Home
-        composeTestRule.onNodeWithTag("rail_nav_ai_diagnostic").performClick()
+        // Home -> Diagnostics -> Home
+        composeTestRule.onNodeWithTag("rail_nav_diagnostics").performClick()
         composeTestRule.waitForIdle()
-        composeTestRule.onNodeWithTag("engine_scanner_lazy_column").assertIsDisplayed()
-        composeTestRule.onNodeWithTag("rail_nav_ai_diagnostic").assertIsSelected()
+        composeTestRule.onNodeWithTag("diagnostics_lazy_column").assertIsDisplayed()
+        composeTestRule.onNodeWithTag("rail_nav_diagnostics").assertIsSelected()
+
+        composeTestRule.onNodeWithTag("rail_nav_home").performClick()
+        composeTestRule.waitForIdle()
+        composeTestRule.onNodeWithTag("home_lazy_column").assertIsDisplayed()
+        composeTestRule.onNodeWithTag("rail_nav_home").assertIsSelected()
+
+        // Home -> Parts -> Home
+        composeTestRule.onNodeWithTag("rail_nav_parts").performClick()
+        composeTestRule.waitForIdle()
+        composeTestRule.onNodeWithTag("spare_parts_lazy_column").assertIsDisplayed()
 
         composeTestRule.onNodeWithTag("rail_nav_home").performClick()
         composeTestRule.waitForIdle()
@@ -235,16 +245,6 @@ class HomeNavigationTest {
         composeTestRule.onNodeWithTag("rail_nav_home").assertIsSelected()
 
         // Home -> Services -> Home
-        composeTestRule.onNodeWithTag("rail_nav_nearby").performClick()
-        composeTestRule.waitForIdle()
-        composeTestRule.onNodeWithTag("services_lazy_column").assertIsDisplayed()
-
-        composeTestRule.onNodeWithTag("rail_nav_home").performClick()
-        composeTestRule.waitForIdle()
-        composeTestRule.onNodeWithTag("home_lazy_column").assertIsDisplayed()
-        composeTestRule.onNodeWithTag("rail_nav_home").assertIsSelected()
-
-        // Home -> Services (5th rail item) -> Home
         composeTestRule.onNodeWithTag("rail_nav_services").performClick()
         composeTestRule.waitForIdle()
         composeTestRule.onNodeWithTag("services_lazy_column").assertIsDisplayed()

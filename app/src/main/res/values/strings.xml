@@ -7,6 +7,7 @@
     <string name="nav_diagnostics">Diagnostics</string>
     <string name="nav_diagnose">Diagnose</string>
     <string name="nav_ai_diagnostic">AI Diagnostic</string>
+    <string name="nav_add_vehicle">Add Vehicle</string>
     <string name="nav_videos">Videos</string>
     <string name="nav_tva_channel">TVA Channel</string>
     <string name="nav_nearby">Nearby</string>
@@ -187,8 +188,8 @@
     <string name="quick_action_expense">Expense Log</string>
 
     <!-- Vehicle Expense Manager -->
-    <string name="vehicle_expense_manager_title">Vehicle Expense Manager</string>
-    <string name="vehicle_expense_manager_subtitle">Track Fuel, Expenses, Mileage and Vehicle Performance.</string>
+    <string name="vehicle_expense_manager_title">Car Expense Manager</string>
+    <string name="vehicle_expense_manager_subtitle">Track Fuel, Insurance, Service, Tyres and Car Mileage.</string>
 
     <!-- TVA Smart Document Vault -->
     <string name="vault_brand_title">TVA Smart Document Vault</string>

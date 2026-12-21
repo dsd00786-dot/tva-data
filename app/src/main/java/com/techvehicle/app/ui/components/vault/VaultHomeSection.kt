@@ -4,6 +4,7 @@ import android.net.Uri
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -684,16 +685,17 @@ private fun VaultDocumentFoldersGrid(
                                 ) {
                                     Box(
                                         modifier = Modifier
-                                            .size(44.dp)
-                                            .clip(RoundedCornerShape(12.dp))
-                                            .background(MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.4f)),
+                                            .size(48.dp)
+                                            .clip(RoundedCornerShape(14.dp))
+                                            .background(MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.5f))
+                                            .border(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.25f), RoundedCornerShape(14.dp)),
                                         contentAlignment = Alignment.Center
                                     ) {
                                         Image(
                                             painter = painterResource(id = folder.iconRes),
                                             contentDescription = folder.displayName,
                                             contentScale = ContentScale.Fit,
-                                            modifier = Modifier.size(34.dp)
+                                            modifier = Modifier.size(38.dp)
                                         )
                                     }
                                     Spacer(Modifier.width(10.dp))
@@ -1203,9 +1205,10 @@ private fun VaultDocumentCard(
                 // Thumbnail / PDF / Image Icon preview
                 Box(
                     modifier = Modifier
-                        .size(54.dp)
-                        .clip(RoundedCornerShape(10.dp))
-                        .background(MaterialTheme.colorScheme.surfaceVariant),
+                        .size(56.dp)
+                        .clip(RoundedCornerShape(14.dp))
+                        .background(MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.8f))
+                        .border(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.3f), RoundedCornerShape(14.dp)),
                     contentAlignment = Alignment.Center
                 ) {
                     when {
@@ -1214,7 +1217,7 @@ private fun VaultDocumentCard(
                                 bitmap = thumbBitmap.asImageBitmap(),
                                 contentDescription = doc.title,
                                 contentScale = ContentScale.Crop,
-                                modifier = Modifier.size(54.dp)
+                                modifier = Modifier.size(56.dp).clip(RoundedCornerShape(14.dp))
                             )
                         }
                         doc.imageUri.isNotBlank() && fileKind == VaultFileTypeFilter.IMAGE -> {
@@ -1222,7 +1225,7 @@ private fun VaultDocumentCard(
                                 model = Uri.parse(doc.imageUri),
                                 contentDescription = doc.title,
                                 contentScale = ContentScale.Crop,
-                                modifier = Modifier.size(54.dp)
+                                modifier = Modifier.size(56.dp).clip(RoundedCornerShape(14.dp))
                             )
                         }
                         fileKind == VaultFileTypeFilter.PDF -> {
@@ -1230,7 +1233,7 @@ private fun VaultDocumentCard(
                                 imageVector = Icons.Default.PictureAsPdf,
                                 contentDescription = "PDF document",
                                 tint = tvaColors.danger,
-                                modifier = Modifier.size(28.dp)
+                                modifier = Modifier.size(34.dp)
                             )
                         }
                         fileKind == VaultFileTypeFilter.IMAGE -> {
@@ -1238,7 +1241,7 @@ private fun VaultDocumentCard(
                                 imageVector = Icons.Default.Image,
                                 contentDescription = "Image document",
                                 tint = tvaColors.infoBlue,
-                                modifier = Modifier.size(28.dp)
+                                modifier = Modifier.size(34.dp)
                             )
                         }
                         else -> {
@@ -1246,7 +1249,7 @@ private fun VaultDocumentCard(
                                 imageVector = Icons.Default.Description,
                                 contentDescription = "Document file",
                                 tint = MaterialTheme.colorScheme.primary,
-                                modifier = Modifier.size(28.dp)
+                                modifier = Modifier.size(34.dp)
                             )
                         }
                     }

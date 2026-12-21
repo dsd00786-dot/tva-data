@@ -6,7 +6,6 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -22,11 +21,9 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Build
 import androidx.compose.material.icons.rounded.DirectionsCar
 import androidx.compose.material.icons.rounded.LocalGasStation
-import androidx.compose.material.icons.rounded.LocalShipping
+import androidx.compose.material.icons.rounded.ReceiptLong
+import androidx.compose.material.icons.rounded.Security
 import androidx.compose.material.icons.rounded.Settings
-import androidx.compose.material.icons.rounded.ShoppingCart
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -53,11 +50,11 @@ data class AutoExpenseCategoryItem(
 
 val AutomobileExpenseCategories = listOf(
     AutoExpenseCategoryItem("Fuel", "Fuel", "इंधन", Color(0xFFF59E0B), Icons.Rounded.LocalGasStation),
-    AutoExpenseCategoryItem("Car", "Car", "कार", Color(0xFF1A73E8), Icons.Rounded.DirectionsCar),
-    AutoExpenseCategoryItem("Transport", "Transport", "परिवहन", Color(0xFF0D9488), Icons.Rounded.LocalShipping),
-    AutoExpenseCategoryItem("Service", "Service", "सर्विस", Color(0xFF3B82F6), Icons.Rounded.Build),
+    AutoExpenseCategoryItem("Insurance", "Car Insurance", "कार बीमा", Color(0xFF1A73E8), Icons.Rounded.Security),
+    AutoExpenseCategoryItem("Service", "Service & Oil", "सर्विस व ऑयल", Color(0xFF3B82F6), Icons.Rounded.Build),
     AutoExpenseCategoryItem("Spare Parts", "Spare Parts", "स्पेयर पार्ट्स", Color(0xFF6366F1), Icons.Rounded.Settings),
-    AutoExpenseCategoryItem("Tyres", "Tyres", "टायर", Color(0xFF64748B), Icons.Rounded.ShoppingCart)
+    AutoExpenseCategoryItem("Tyres", "Tyres & Wheels", "टायर व व्हील्स", Color(0xFF0D9488), Icons.Rounded.DirectionsCar),
+    AutoExpenseCategoryItem("Wash & Toll", "Wash & Toll", "धुलाई व टोल", Color(0xFF10B981), Icons.Rounded.ReceiptLong)
 )
 
 @Composable
@@ -68,7 +65,6 @@ fun AutomobileExpenseCategoryPickerSheet(
     modifier: Modifier = Modifier
 ) {
     val darkNavyBg = Color(0xFF040B16)
-    val cardSurface = Color(0xFF0F172A)
     val amberHighlight = Color(0xFFF59E0B)
 
     Surface(
@@ -84,7 +80,7 @@ fun AutomobileExpenseCategoryPickerSheet(
         ) {
             // Header
             Text(
-                text = if (isHindi) "श्रेणी चुनें" else "Select category",
+                text = if (isHindi) "🚗 कार खर्च श्रेणी चुनें" else "🚗 Select Car Expense Category",
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
                 color = Color.White,
@@ -102,7 +98,8 @@ fun AutomobileExpenseCategoryPickerSheet(
                     .testTag("auto_expense_category_grid")
             ) {
                 items(AutomobileExpenseCategories, key = { it.id }) { cat ->
-                    val isSelected = selectedCategory.equals(cat.id, ignoreCase = true)
+                    val isSelected = selectedCategory.equals(cat.id, ignoreCase = true) ||
+                        selectedCategory.equals(cat.nameEn, ignoreCase = true)
 
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,

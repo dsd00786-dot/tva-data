@@ -41,6 +41,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.FilterChip
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -87,6 +88,12 @@ import com.techvehicle.app.ui.theme.LocalIsDarkTheme
 import com.techvehicle.app.ui.theme.TvaDarkSurface
 import com.techvehicle.app.ui.theme.TvaGrayBorder
 import com.techvehicle.app.ui.theme.TvaSlate800
+import com.techvehicle.app.ui.theme.LocalLanguageController
+import com.techvehicle.app.ui.theme.SupportedLanguage
+import androidx.compose.foundation.Image
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import kotlinx.coroutines.delay
 
 private data class JcbServiceCheckItem(
@@ -267,7 +274,9 @@ private fun JcbServiceChecklistView(
     val cardContainer = if (isDark) TvaDarkSurface else Color.White
     val cardBorder = if (isDark) TvaSlate800 else TvaGrayBorder
     val jcbAmber = Color(0xFFF59E0B)
+    val isHindi = LocalLanguageController.current.currentLanguage == SupportedLanguage.HINDI
     var activeSystemFilter by rememberSaveable { mutableStateOf("ALL") }
+    var showJcbParts3dDialog by rememberSaveable { mutableStateOf(false) }
     val checkedIds = remember { mutableStateListOf<String>() }
 
     val serviceChecklist = remember {
@@ -520,6 +529,46 @@ private fun JcbServiceChecklistView(
             }
         }
 
+        // 3D Heavy Machinery Parts Inspector Card
+        item(key = "jcb_parts_3d_inspector_card") {
+            Card(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable { showJcbParts3dDialog = true }
+                    .testTag("jcb_parts_3d_inspector_card"),
+                shape = RoundedCornerShape(20.dp),
+                colors = CardDefaults.cardColors(containerColor = cardContainer),
+                border = BorderStroke(1.dp, jcbAmber.copy(alpha = 0.4f)),
+                elevation = CardDefaults.cardElevation(defaultElevation = if (isDark) 2.dp else 4.dp)
+            ) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(16.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Tva3dAssetImage(
+                        drawableRes = R.drawable.ic_3d_spare_parts,
+                        contentDescription = "JCB Parts 3D",
+                        size = 56.dp
+                    )
+                    Spacer(modifier = Modifier.width(14.dp))
+                    Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Text(
+                            text = if (isHindi) "3D जेसीबी पार्ट्स और हाइड्रोलिक कंपोनेंट इंस्पेक्टर" else "3D JCB Parts & Hydraulic Component Inspector",
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.Bold
+                        )
+                        Text(
+                            text = if (isHindi) "EcoMAX 444 इंजन पार्ट्स, हाइड्रोलिक पंप, सिलिंडर्स और 3D पार्ट्स विवरण" else "Explore EcoMAX parts, hydraulic pumps, cylinders, OEM codes & specs",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+            }
+        }
+
         // 3. JCB Service Modules Grid
         item(key = "jcb_service_modules_grid") {
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -741,6 +790,260 @@ private fun JcbServiceChecklistView(
             }
         }
     }
+
+    if (showJcbParts3dDialog) {
+        JcbParts3dInspectorDialog(
+            isHindi = isHindi,
+            onDismiss = { showJcbParts3dDialog = false }
+        )
+    }
+}
+
+private data class JcbPart3dDetail(
+    val id: String,
+    val nameEn: String,
+    val nameHi: String,
+    val category: String,
+    val oemNumber: String,
+    val photoRes: Int,
+    val accentTone: Tva3dAccentTone,
+    val lifespan: String,
+    val detailsEn: String,
+    val detailsHi: String,
+    val specs: List<String>
+)
+
+@Composable
+private fun JcbParts3dInspectorDialog(
+    isHindi: Boolean,
+    onDismiss: () -> Unit
+) {
+    var searchQuery by rememberSaveable { mutableStateOf("") }
+    var expandedPartId by rememberSaveable { mutableStateOf<String?>(null) }
+
+    val partsList = remember {
+        listOf(
+            JcbPart3dDetail(
+                id = "jcb_mecu",
+                nameEn = "EcoMAX 444/448 Cylinder Head & Valves",
+                nameHi = "इकोमैक्स 444/448 सिलेंडर हेड और वाल्व",
+                category = "Engine Assembly",
+                oemNumber = "OEM-320/09200",
+                photoRes = R.drawable.img_part_jcb_mecu,
+                accentTone = Tva3dAccentTone.YELLOW,
+                lifespan = "10,000 hrs",
+                detailsEn = "Heavy-duty cast iron cylinder head with precision intake/exhaust valve guides and direct injection ports for EcoMAX diesels.",
+                detailsHi = "हेवी-ड्यूटी कास्ट आयरन सिलेंडर हेड जिसमें सटीक वाल्व गाइड और डायरेक्ट इंजेक्शन पोर्ट हैं।",
+                specs = listOf("Valves per cylinder: 4", "Material: High-alloy cast iron", "Torque Spec: 180 Nm + 90 deg")
+            ),
+            JcbPart3dDetail(
+                id = "jcb_mrv",
+                nameEn = "Main Hydraulic Piston Pump (Rexroth/Kawasaki)",
+                nameHi = "मुख्य हाइड्रोलिक पिस्टन पंप (रेक्सroth / कावासाकी)",
+                category = "Hydraulics",
+                oemNumber = "OEM-20/925300",
+                photoRes = R.drawable.img_part_jcb_mrv,
+                accentTone = Tva3dAccentTone.BLUE,
+                lifespan = "8,000 hrs",
+                detailsEn = "Swashplate axial piston pump generating up to 250 bar system pressure for backhoe loader and excavator hydraulics.",
+                detailsHi = "स्वाशप्लेट अक्षीय पिस्टन पंप जो बैकहो लोडर और एक्स्कवेटर हाइड्रोलिक्स के लिए 250 बार तक का दबाव उत्पन्न करता है।",
+                specs = listOf("Max Pressure: 250 bar", "Displacement: 110 cc/rev", "Relief Setting: 250 bar")
+            ),
+            JcbPart3dDetail(
+                id = "jcb_cyl",
+                nameEn = "Backhoe Boom & Dipper Hydraulic Cylinder",
+                nameHi = "बैकहो बूम और डिपर हाइड्रोलिक सिलेंडर",
+                category = "Hydraulic Cylinders",
+                oemNumber = "OEM-556/32800",
+                photoRes = R.drawable.img_part_tractor_cyl,
+                accentTone = Tva3dAccentTone.STEEL,
+                lifespan = "6,000 hrs",
+                detailsEn = "Double-acting hardened chrome-plated hydraulic actuator cylinder designed for high lifting forces and shock loads.",
+                detailsHi = "डबल-एक्टिंग हार्डन क्रोम-प्लेटेड हाइड्रोलिक एक्ट्यूएटर सिलेंडर जो उच्च लिफ्टिंग बल के लिए डिज़ाइन किया गया है।",
+                specs = listOf("Bore Diameter: 110mm", "Rod Diameter: 65mm", "Working Pressure: 230 bar")
+            ),
+            JcbPart3dDetail(
+                id = "jcb_turbo",
+                nameEn = "EcoMAX VGT Turbocharger",
+                nameHi = "इकोमैक्स VGT टर्बोचार्जर",
+                category = "Air Induction",
+                oemNumber = "OEM-320/06076",
+                photoRes = R.drawable.img_part_turbo,
+                accentTone = Tva3dAccentTone.STEEL,
+                lifespan = "7,000 hrs",
+                detailsEn = "Variable Geometry Turbocharger tuned specifically for EcoMAX tier 4/5 engines to deliver instant low-end torque.",
+                detailsHi = "वेरिएबल ज्योमेट्री टर्बोचार्जर जो लो-एंड टॉर्क प्रदान करने के लिए इकोमैक्स इंजनों के लिए तैयार किया गया है।",
+                specs = listOf("Max Boost: 1.6 bar", "Wastegate: Electronic actuator", "Cooling: Oil lubricated")
+            ),
+            JcbPart3dDetail(
+                id = "jcb_fuel",
+                nameEn = "Fuel Water Separator & Lift Pump",
+                nameHi = "फ्यूल वाटर सेपरेटर और लिफ्ट पंप",
+                category = "Fuel System",
+                oemNumber = "OEM-32/925572",
+                photoRes = R.drawable.img_guide_fuel_filter,
+                accentTone = Tva3dAccentTone.YELLOW,
+                lifespan = "1,000 hrs",
+                detailsEn = "Dual-stage filtration unit removing moisture and particulate contaminants before diesel reaches the high-rail pump.",
+                detailsHi = "ड्यूअल-स्टेज फिल्ट्रेशन यूनिट जो डीजल के कॉमन-रेल पंप तक पहुंचने से पहले नमी को हटाती है।",
+                specs = listOf("Water Separation: 99.4%", "Filtration Rating: 5 micron", "Primer: Hand squeeze bulb")
+            ),
+            JcbPart3dDetail(
+                id = "jcb_hose",
+                nameEn = "High-Pressure Hydraulic Hose Assembly",
+                nameHi = "हाई-प्रेशर हाइड्रोलिक होज़ असेंबली",
+                category = "Hydraulics",
+                oemNumber = "OEM-914/86300",
+                photoRes = R.drawable.img_guide_hydraulic_hose,
+                accentTone = Tva3dAccentTone.GREEN,
+                lifespan = "3,000 hrs",
+                detailsEn = "Steel-wire braided reinforced hydraulic hose designed to withstand high surge pressures across loader and backhoe circuits.",
+                detailsHi = "स्टील-वायर ब्रेडेड प्रबलित हाइड्रोलिक होज़ जो लोडर और बैकहो सर्किट में उच्च दबाव को सहन करती है।",
+                specs = listOf("Burst Pressure: 900 bar", "Working Pressure: 300 bar", "Temperature: -40C to +100C")
+            )
+        )
+    }
+
+    val filtered = partsList.filter {
+        val q = searchQuery.trim()
+        q.isEmpty() ||
+            it.nameEn.contains(q, true) ||
+            it.nameHi.contains(q, true) ||
+            it.category.contains(q, true) ||
+            it.oemNumber.contains(q, true)
+    }
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        confirmButton = {},
+        title = {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(
+                    text = if (isHindi) "3D जेसीबी पार्ट्स और हाइड्रोलिक कैटलॉग" else "3D JCB Parts & Hydraulics Catalog",
+                    style = MaterialTheme.typography.titleLarge,
+                    fontWeight = FontWeight.Bold
+                )
+                IconButton(onClick = onDismiss) {
+                    Icon(Icons.Rounded.Close, contentDescription = "Close")
+                }
+            }
+        },
+        text = {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(480.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                OutlinedTextField(
+                    value = searchQuery,
+                    onValueChange = { searchQuery = it },
+                    placeholder = { Text(if (isHindi) "पार्ट्स, ओईएम कोड या श्रेणी खोजें..." else "Search parts, OEM code, category...") },
+                    leadingIcon = { Icon(Icons.Rounded.Search, contentDescription = null) },
+                    trailingIcon = {
+                        if (searchQuery.isNotEmpty()) {
+                            IconButton(onClick = { searchQuery = "" }) {
+                                Icon(Icons.Rounded.Close, contentDescription = "Clear")
+                            }
+                        }
+                    },
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth().testTag("jcb_parts_search_input")
+                )
+
+                LazyColumn(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    items(filtered, key = { it.id }) { part ->
+                        val isExpanded = expandedPartId == part.id
+                        Card(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clickable { expandedPartId = if (isExpanded) null else part.id }
+                                .testTag("jcb_part_item_${part.id}"),
+                            shape = RoundedCornerShape(16.dp),
+                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+                        ) {
+                            Column(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(14.dp),
+                                verticalArrangement = Arrangement.spacedBy(10.dp)
+                            ) {
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Image(
+                                        painter = painterResource(id = part.photoRes),
+                                        contentDescription = part.nameEn,
+                                        contentScale = ContentScale.Crop,
+                                        modifier = Modifier
+                                            .size(64.dp)
+                                            .clip(RoundedCornerShape(12.dp))
+                                    )
+                                    Spacer(modifier = Modifier.width(12.dp))
+                                    Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                                        Text(
+                                            text = if (isHindi) part.nameHi else part.nameEn,
+                                            style = MaterialTheme.typography.titleMedium,
+                                            fontWeight = FontWeight.Bold
+                                        )
+                                        Text(
+                                            text = "${part.category} • OEM: ${part.oemNumber}",
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = Color(0xFFB45309)
+                                        )
+                                    }
+                                }
+
+                                Text(
+                                    text = if (isHindi) part.detailsHi else part.detailsEn,
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+
+                                if (isExpanded) {
+                                    HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                        Text(
+                                            text = if (isHindi) "तकनीकी विशिष्टता (Specifications):" else "Technical Specifications:",
+                                            style = MaterialTheme.typography.labelMedium,
+                                            fontWeight = FontWeight.Bold,
+                                            color = MaterialTheme.colorScheme.onSurface
+                                        )
+                                        part.specs.forEach { spec ->
+                                            Text(
+                                                text = "• $spec",
+                                                style = MaterialTheme.typography.bodySmall,
+                                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                                            )
+                                        }
+                                        Spacer(modifier = Modifier.height(2.dp))
+                                        Text(
+                                            text = "${if (isHindi) "अनुमानित कार्य जीवनकाल" else "Expected Lifespan"}: ${part.lifespan}",
+                                            style = MaterialTheme.typography.labelSmall,
+                                            fontWeight = FontWeight.SemiBold,
+                                            color = Color(0xFFB45309)
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        shape = RoundedCornerShape(24.dp)
+    )
 }
 
 @Composable

@@ -27,8 +27,10 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.minimumInteractiveComponentSize
@@ -39,9 +41,13 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.foundation.Image
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -54,9 +60,15 @@ import com.techvehicle.app.ui.components.TvaServiceCategoryGrid
 import com.techvehicle.app.ui.components.TvaServiceGridItem
 import com.techvehicle.app.ui.components.TvaTopHeader
 import com.techvehicle.app.ui.theme.LocalIsDarkTheme
+import com.techvehicle.app.ui.theme.LocalLanguageController
+import com.techvehicle.app.ui.theme.SupportedLanguage
 import com.techvehicle.app.ui.theme.TvaDarkSurface
 import com.techvehicle.app.ui.theme.TvaGrayBorder
 import com.techvehicle.app.ui.theme.TvaSlate800
+import androidx.compose.material.icons.filled.Clear
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.HorizontalDivider
 
 private data class CarServiceCheckItem(
     val id: String,
@@ -81,7 +93,9 @@ fun CarServiceScreen(
     val isDark = LocalIsDarkTheme.current
     val cardContainer = if (isDark) TvaDarkSurface else Color.White
     val cardBorder = if (isDark) TvaSlate800 else TvaGrayBorder
+    val isHindi = LocalLanguageController.current.currentLanguage == SupportedLanguage.HINDI
     var activePowertrain by rememberSaveable { mutableStateOf("ALL") } // ALL, ICE, EV
+    var show3dPartsInspector by rememberSaveable { mutableStateOf(false) }
     val checkedIds = remember { mutableStateListOf<String>() }
 
     val serviceChecklist = remember {
@@ -226,6 +240,46 @@ fun CarServiceScreen(
                         largeRows = 1,
                         compactColumns = 4
                     )
+                }
+            }
+
+            // 3D Car Parts & Component Inspector Card
+            item(key = "car_parts_3d_inspector_card") {
+                Card(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clickable { show3dPartsInspector = true }
+                        .testTag("car_parts_3d_inspector_card"),
+                    shape = RoundedCornerShape(20.dp),
+                    colors = CardDefaults.cardColors(containerColor = cardContainer),
+                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.4f)),
+                    elevation = CardDefaults.cardElevation(defaultElevation = if (isDark) 2.dp else 4.dp)
+                ) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(16.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Tva3dAssetImage(
+                            drawableRes = R.drawable.ic_3d_spare_parts,
+                            contentDescription = "3D Car Parts",
+                            size = 56.dp
+                        )
+                        Spacer(modifier = Modifier.width(14.dp))
+                        Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                            Text(
+                                text = if (isHindi) "3D कार पार्ट्स और कंपोनेंट इंस्पेक्टर" else "3D Car Parts & Component Inspector",
+                                style = MaterialTheme.typography.titleMedium,
+                                fontWeight = FontWeight.Bold
+                            )
+                            Text(
+                                text = if (isHindi) "सभी कार पार्ट्स, ओईएम नंबर, तकनीकी स्पेसिफिकेशन और 3D विवरण देखें" else "Explore all car parts, OEM codes, specs & interactive 3D breakdown",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                    }
                 }
             }
 
@@ -416,4 +470,266 @@ fun CarServiceScreen(
             }
         }
     }
+
+    if (show3dPartsInspector) {
+        CarParts3dInspectorDialog(
+            isHindi = isHindi,
+            onDismiss = { show3dPartsInspector = false }
+        )
+    }
 }
+
+private data class CarPart3dDetail(
+    val id: String,
+    val nameEn: String,
+    val nameHi: String,
+    val category: String,
+    val oemNumber: String,
+    val iconRes: Int,
+    val photoRes: Int,
+    val accentTone: Tva3dAccentTone,
+    val lifespan: String,
+    val detailsEn: String,
+    val detailsHi: String,
+    val specs: List<String>
+)
+
+@Composable
+private fun CarParts3dInspectorDialog(
+    isHindi: Boolean,
+    onDismiss: () -> Unit
+) {
+    var searchQuery by rememberSaveable { mutableStateOf("") }
+    var expandedPartId by rememberSaveable { mutableStateOf<String?>(null) }
+
+    val partsList = remember {
+        listOf(
+            CarPart3dDetail(
+                id = "injector",
+                nameEn = "CRDi Fuel Injector",
+                nameHi = "सीआरडीआई फ्यूल इंजेक्टर",
+                category = "Fuel System",
+                oemNumber = "OEM-INJ-8842",
+                iconRes = R.drawable.ic_3d_spare_parts,
+                photoRes = R.drawable.img_guide_spark_injector,
+                accentTone = Tva3dAccentTone.BLUE,
+                lifespan = "1,00,000 km",
+                detailsEn = "High-pressure common rail diesel/petrol direct injector delivering precise fuel atomization and microsecond pulse width control.",
+                detailsHi = "हाई-प्रेशर कॉमन रेल डायरेक्ट फ्यूल इंजेक्टर जो सटीक ईंधन छिड़काव और माइक्रोसेकंड नियंत्रण प्रदान करता है।",
+                specs = listOf("Operating Pressure: 2,000 bar", "Tip Hole Size: 0.12mm", "Voltage: 12V DC piezo")
+            ),
+            CarPart3dDetail(
+                id = "turbo",
+                nameEn = "Variable Geometry Turbocharger (VGT)",
+                nameHi = "वेरिएबल ज्योमेट्री टर्बोचार्जर (VGT)",
+                category = "Air & Induction",
+                oemNumber = "OEM-TRB-5521",
+                iconRes = R.drawable.ic_3d_spare_parts,
+                photoRes = R.drawable.img_part_turbo,
+                accentTone = Tva3dAccentTone.STEEL,
+                lifespan = "1,50,000 km",
+                detailsEn = "Uses variable vanes to optimize exhaust gas flow into the turbine wheel across low and high RPM ranges for maximum boost.",
+                detailsHi = "कम और उच्च आरपीएम पर टरबाइन व्हील में निकास गैस प्रवाह को अनुकूलित करने के लिए वेरिएबल वेन्स का उपयोग करता है।",
+                specs = listOf("Max Boost: 1.8 bar", "Bearing Type: Dual Ceramic Ball", "Cooling: Oil & Water cooled")
+            ),
+            CarPart3dDetail(
+                id = "brakes",
+                nameEn = "Ventilated Brake Discs & Caliper",
+                nameHi = "वेंटिलेटेड ब्रेक डिस्क और कैलिपर",
+                category = "Braking System",
+                oemNumber = "OEM-BRK-9102",
+                iconRes = R.drawable.ic_3d_car_obd,
+                photoRes = R.drawable.img_guide_brake_pads,
+                accentTone = Tva3dAccentTone.YELLOW,
+                lifespan = "40,000 km",
+                detailsEn = "Cross-drilled and slotted dual-piston disc brakes ensuring rapid heat dissipation and zero brake fade under heavy load.",
+                detailsHi = "क्रॉस-ड्रिल्ड और स्लॉटेड डुअल-पिस्टन डिस्क ब्रेक जो भारी भार के तहत तेजी से गर्मी अपव्यय सुनिश्चित करते हैं।",
+                specs = listOf("Rotor Thickness: 28mm (Min 25mm)", "Pad Material: Ceramic Low-Metal", "Fluid Spec: DOT 4 / DOT 5.1")
+            ),
+            CarPart3dDetail(
+                id = "ev_motor",
+                nameEn = "Permanent Magnet EV Drive Motor & Inverter",
+                nameHi = "परमानेंट मैग्नेट ईवी ड्राइव मोटर और इन्वर्टर",
+                category = "Electric Powertrain",
+                oemNumber = "OEM-EVM-3300",
+                iconRes = R.drawable.ic_3d_ev_car,
+                photoRes = R.drawable.img_part_ev_battery,
+                accentTone = Tva3dAccentTone.BLUE,
+                lifespan = "3,00,000 km",
+                detailsEn = "High-efficiency electric motor coupled with SiC power inverter converting DC battery voltage into 3-phase AC torque.",
+                detailsHi = "उच्च दक्षता वाली इलेक्ट्रिक मोटर जो डीसी बैटरी वोल्टेज को 3-चरण एसी टॉर्क में बदलती है।",
+                specs = listOf("Max Power: 150 kW (201 HP)", "Torque: 310 Nm", "Cooling: Ethylene Glycol loop")
+            ),
+            CarPart3dDetail(
+                id = "ecu",
+                nameEn = "Powertrain Control Module (ECU / VCU)",
+                nameHi = "पॉवरट्रेन कंट्रोल मॉड्यूल (ECU / VCU)",
+                category = "Electronics & Sensors",
+                oemNumber = "OEM-ECU-7019",
+                iconRes = R.drawable.ic_3d_schematics,
+                photoRes = R.drawable.img_guide_battery_alt,
+                accentTone = Tva3dAccentTone.YELLOW,
+                lifespan = "Vehicle Lifetime",
+                detailsEn = "Central 32-bit microprocessor orchestrating fuel injection timing, ignition advance, CAN-bus telemetry, and emission controls.",
+                detailsHi = "केंद्रीय 32-बिट माइक्रोप्रोसेसर जो ईंधन इंजेक्शन समय, इग्निशन और सीएएन-बस टेलीमेट्री का प्रबंधन करता है।",
+                specs = listOf("Processor: Dual-core 300MHz", "Communication: Dual CAN-FD", "Protection: IP69K sealed casing")
+            ),
+            CarPart3dDetail(
+                id = "strut",
+                nameEn = "MacPherson Strut & Gas Damper",
+                nameHi = "मैकफर्सन स्ट्रट और गैस डैम्पर",
+                category = "Suspension",
+                oemNumber = "OEM-SUS-1144",
+                iconRes = R.drawable.ic_3d_field_techs,
+                photoRes = R.drawable.img_guide_suspension,
+                accentTone = Tva3dAccentTone.GREEN,
+                lifespan = "80,000 km",
+                detailsEn = "Independent front suspension combining shock absorber and coil spring into a single structural member for superior handling.",
+                detailsHi = "स्वतंत्र फ्रंट सस्पेंशन जो बेहतर हैंडलिंग के लिए शॉक एब्जॉर्बर और कॉइल स्प्रिंग को जोड़ता है।",
+                specs = listOf("Damping Type: Nitrogen Gas Charged", "Rod Diameter: 22mm", "Spring Rate: Progressive")
+            )
+        )
+    }
+
+    val filtered = partsList.filter {
+        val q = searchQuery.trim()
+        q.isEmpty() ||
+            it.nameEn.contains(q, true) ||
+            it.nameHi.contains(q, true) ||
+            it.category.contains(q, true) ||
+            it.oemNumber.contains(q, true)
+    }
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        confirmButton = {},
+        title = {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(
+                    text = if (isHindi) "3D कार पार्ट्स कैटलॉग और डिटेल्स" else "3D Car Parts Catalog & Details",
+                    style = MaterialTheme.typography.titleLarge,
+                    fontWeight = FontWeight.Bold
+                )
+                IconButton(onClick = onDismiss) {
+                    Icon(Icons.Default.Clear, contentDescription = "Close")
+                }
+            }
+        },
+        text = {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(480.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                OutlinedTextField(
+                    value = searchQuery,
+                    onValueChange = { searchQuery = it },
+                    placeholder = { Text(if (isHindi) "पार्ट्स या ओईएम नंबर खोजें..." else "Search parts, OEM code, category...") },
+                    leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
+                    trailingIcon = {
+                        if (searchQuery.isNotEmpty()) {
+                            IconButton(onClick = { searchQuery = "" }) {
+                                Icon(Icons.Default.Clear, contentDescription = "Clear")
+                            }
+                        }
+                    },
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth().testTag("car_parts_search_input")
+                )
+
+                LazyColumn(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    items(filtered, key = { it.id }) { part ->
+                        val isExpanded = expandedPartId == part.id
+                        Card(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clickable { expandedPartId = if (isExpanded) null else part.id }
+                                .testTag("car_part_item_${part.id}"),
+                            shape = RoundedCornerShape(16.dp),
+                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+                        ) {
+                            Column(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(14.dp),
+                                verticalArrangement = Arrangement.spacedBy(10.dp)
+                            ) {
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Image(
+                                        painter = painterResource(id = part.photoRes),
+                                        contentDescription = part.nameEn,
+                                        contentScale = ContentScale.Crop,
+                                        modifier = Modifier
+                                            .size(64.dp)
+                                            .clip(RoundedCornerShape(12.dp))
+                                    )
+                                    Spacer(modifier = Modifier.width(12.dp))
+                                    Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                                        Text(
+                                            text = if (isHindi) part.nameHi else part.nameEn,
+                                            style = MaterialTheme.typography.titleMedium,
+                                            fontWeight = FontWeight.Bold
+                                        )
+                                        Text(
+                                            text = "${part.category} • OEM: ${part.oemNumber}",
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = MaterialTheme.colorScheme.primary
+                                        )
+                                    }
+                                }
+
+                                Text(
+                                    text = if (isHindi) part.detailsHi else part.detailsEn,
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+
+                                if (isExpanded) {
+                                    HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                        Text(
+                                            text = if (isHindi) "विशेष विवरण (Specifications):" else "Technical Specifications:",
+                                            style = MaterialTheme.typography.labelMedium,
+                                            fontWeight = FontWeight.Bold,
+                                            color = MaterialTheme.colorScheme.onSurface
+                                        )
+                                        part.specs.forEach { spec ->
+                                            Text(
+                                                text = "• $spec",
+                                                style = MaterialTheme.typography.bodySmall,
+                                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                                            )
+                                        }
+                                        Spacer(modifier = Modifier.height(2.dp))
+                                        Text(
+                                            text = "${if (isHindi) "अनुमानित जीवनकाल" else "Expected Lifespan"}: ${part.lifespan}",
+                                            style = MaterialTheme.typography.labelSmall,
+                                            fontWeight = FontWeight.SemiBold,
+                                            color = MaterialTheme.colorScheme.primary
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        shape = RoundedCornerShape(24.dp)
+    )
+}
+
