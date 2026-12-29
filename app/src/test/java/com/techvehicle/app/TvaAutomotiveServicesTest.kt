@@ -201,21 +201,19 @@ class TvaAutomotiveServicesTest {
 
         composeTestRule.onNodeWithTag("tva_bottom_nav_bar").assertIsDisplayed()
         composeTestRule.onNodeWithText("Home").assertIsDisplayed()
-        composeTestRule.onNodeWithText("TVA Channel").assertIsDisplayed()
-        composeTestRule.onNodeWithTag("bottom_nav_ai_diagnostic").assertIsDisplayed()
-        composeTestRule.onNodeWithText("AI Diagnostic").assertIsDisplayed()
-        composeTestRule.onNodeWithText("Nearby").assertIsDisplayed()
+        composeTestRule.onNodeWithTag("bottom_nav_diagnostics").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Diagnostics").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Spare Parts").assertIsDisplayed()
         composeTestRule.onNodeWithText("Services").assertIsDisplayed()
+        composeTestRule.onNodeWithText("My Profile").assertIsDisplayed()
 
         // Inline Live Location, AI/OEM guide banner, and Copilot card are removed from Home dashboard
         composeTestRule.onNodeWithTag("home_live_location_card").assertDoesNotExist()
         composeTestRule.onNodeWithTag("hero_wizard_banner").assertDoesNotExist()
         composeTestRule.onNodeWithTag("home_open_ai_chat_card").assertDoesNotExist()
 
-        // Simple clean button at top of screen lets users request current location when needed
-        composeTestRule.onNodeWithTag("location_selector_button").assertIsDisplayed()
-        composeTestRule.onNodeWithText("Use Current Location").assertIsDisplayed()
-        composeTestRule.onNodeWithTag("location_selector_button").performClick()
+        // Location feature at top of screen is removed
+        composeTestRule.onNodeWithTag("location_selector_button").assertDoesNotExist()
     }
 
     @Test
@@ -241,8 +239,7 @@ class TvaAutomotiveServicesTest {
         composeTestRule.waitForIdle()
 
         composeTestRule.onNodeWithTag("home_live_location_card").assertDoesNotExist()
-        composeTestRule.onNodeWithTag("location_selector_button").assertIsDisplayed().performClick()
-        assertTrue(requestedCurrentLocation)
+        composeTestRule.onNodeWithTag("location_selector_button").assertDoesNotExist()
     }
 
     @Test

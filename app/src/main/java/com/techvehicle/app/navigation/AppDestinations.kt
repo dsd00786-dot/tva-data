@@ -112,6 +112,39 @@ data class PartsServiceGuideRoute(
     val initialVehicleType: String = "CAR"
 )
 
+@Serializable
+data object VehicleSensorCatalogRoute
+
+@Serializable
+data class VehicleSensorCategoryRoute(
+    val categoryId: String = "ALL"
+)
+
+@Serializable
+data class VehicleSensorDetailRoute(
+    val sensorId: String
+)
+
+@Serializable
+data object OfflineSyncRoute
+
+@Serializable
+data object Vehicle3dDisassemblyRoute
+
+@Serializable
+data object TechnicalLibraryRoute
+
+@Serializable
+data object ReportExportRoute
+
+@Serializable
+data object RepairEstimateRoute
+
+@Serializable
+data object ServiceBookingRoute
+
+
+
 
 
 

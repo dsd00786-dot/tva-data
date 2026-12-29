@@ -118,6 +118,9 @@ import com.techvehicle.app.ui.components.TvaTopHeader
 import com.techvehicle.app.ui.components.VoiceDiagnosticsAssistantDialog
 import com.techvehicle.app.ui.components.WarningLightVectorIcon
 import com.techvehicle.app.ui.components.WorkshopNotificationsDialog
+import com.techvehicle.app.ui.components.FuelTrackerTopCard
+import com.techvehicle.app.data.local.FuelEntryEntity
+import com.techvehicle.app.data.local.VehicleEntity
 import com.techvehicle.app.ui.components.dialPhoneNumber
 import com.techvehicle.app.ui.components.liquidGlassSurface
 import com.techvehicle.app.ui.components.openExternalUrl
@@ -170,6 +173,7 @@ fun HomeScreen(
     onNavigateManuals: () -> Unit,
     onNavigateVideos: () -> Unit,
     onBack: (() -> Unit)? = null,
+    onMenuClick: (() -> Unit)? = null,
     onThemeClick: (() -> Unit)? = null,
     onSignOut: (() -> Unit)? = null,
     onSignIn: (() -> Unit)? = null,
@@ -183,6 +187,7 @@ fun HomeScreen(
     onNavigateEngineerOnboarding: () -> Unit = {},
     onNavigateAnalytics: () -> Unit = {},
     onNavigateWarningLights: () -> Unit = {},
+    onNavigateVehicleSensors: () -> Unit = {},
     onNavigateExpenseManager: () -> Unit = { onNavigateGarage("EXPENSES") },
     onNavigateVehicleKnowledge: (categoryId: String, folderId: String) -> Unit = { cat, _ ->
         onNavigateDiagnostics(cat, "DTC", "")
@@ -200,7 +205,18 @@ fun HomeScreen(
     onOpenPartsServiceGuide: (String) -> Unit = {},
     accountInitials: String? = null,
     isSignedIn: Boolean = false,
-    onOpenUserAccount: (() -> Unit)? = null
+    onOpenUserAccount: (() -> Unit)? = null,
+    fuelEntries: List<FuelEntryEntity> = emptyList(),
+    vehicles: List<VehicleEntity> = emptyList(),
+    userId: String = "",
+    onSaveFuelEntry: (FuelEntryEntity, (Result<String>) -> Unit) -> Unit = { _, _ -> },
+    onDeleteFuelEntry: (String) -> Unit = {},
+    onNavigate3dDisassembly: () -> Unit = {},
+    onNavigateOfflineSync: () -> Unit = {},
+    onNavigateTechnicalLibrary: () -> Unit = {},
+    onNavigateReportExport: () -> Unit = {},
+    onNavigateRepairEstimate: () -> Unit = {},
+    onNavigateServiceBooking: () -> Unit = {}
 ) {
     val tvaColors = LocalTvaColors.current
     val isDark = LocalIsDarkTheme.current
@@ -350,10 +366,11 @@ fun HomeScreen(
         TvaTopHeader(
             title = stringResource(R.string.home_directory_title),
             locationLabel = detectedShortLabel ?: selectedLocation,
-            showLocationBar = true,
+            showLocationBar = false,
             isDetectingLocation = liveLocationState.isDetecting,
             hasLiveGpsFix = liveLocationState.currentLocation?.isLiveGps == true,
             onBack = onBack,
+            onMenuClick = onMenuClick,
             onLocationClick = onRequestLiveLocation,
             onSosClick = onOpenSosDialog,
             onThemeClick = onThemeClick,
@@ -460,7 +477,123 @@ fun HomeScreen(
                                 }
                             }
                         }
-                    },
+                    }
+
+                    // WhatsApp & SMS Repair Estimates Card (Module 09)
+                    Card(
+                        colors = CardDefaults.cardColors(containerColor = if (isDark) TvaDarkSurface else Color.White),
+                        border = BorderStroke(1.dp, if (isDark) Color(0xFF3B82F6).copy(alpha = 0.28f) else TvaGrayBorder),
+                        elevation = CardDefaults.cardElevation(defaultElevation = if (isDark) 2.dp else 4.dp),
+                        shape = RoundedCornerShape(18.dp),
+                        modifier = Modifier.fillMaxWidth().clickable(onClick = onNavigateRepairEstimate).testTag("home_repair_estimate_card")
+                    ) {
+                        Row(modifier = Modifier.fillMaxWidth().padding(14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            Box(modifier = Modifier.size(48.dp).clip(RoundedCornerShape(12.dp)).background(Color(0xFF25D366).copy(alpha = 0.15f)), contentAlignment = Alignment.Center) {
+                                Icon(Icons.Default.WhatsApp, contentDescription = null, tint = Color(0xFF25D366), modifier = Modifier.size(26.dp))
+                            }
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text("WhatsApp & SMS Repair Estimates", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
+                                Text("Instant estimate generator with WhatsApp/SMS sharing & revision tracking", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
+                        }
+                    }
+
+                    // Service Booking Calendar & Reminders Card (Module 10)
+                    Card(
+                        colors = CardDefaults.cardColors(containerColor = if (isDark) TvaDarkSurface else Color.White),
+                        border = BorderStroke(1.dp, if (isDark) Color(0xFF3B82F6).copy(alpha = 0.28f) else TvaGrayBorder),
+                        elevation = CardDefaults.cardElevation(defaultElevation = if (isDark) 2.dp else 4.dp),
+                        shape = RoundedCornerShape(18.dp),
+                        modifier = Modifier.fillMaxWidth().clickable(onClick = onNavigateServiceBooking).testTag("home_service_booking_card")
+                    ) {
+                        Row(modifier = Modifier.fillMaxWidth().padding(14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            Box(modifier = Modifier.size(48.dp).clip(RoundedCornerShape(12.dp)).background(Color(0xFF6366F1).copy(alpha = 0.15f)), contentAlignment = Alignment.Center) {
+                                Icon(Icons.Default.CalendarMonth, contentDescription = null, tint = Color(0xFF6366F1), modifier = Modifier.size(26.dp))
+                            }
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text("Service Booking Calendar & Reminders", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
+                                Text("Conflict-free workshop scheduling, calendar sync & push alerts", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
+                        }
+                    }
+
+                    // 3D AR Component Disassembly Card (Module 04)
+                    Card(
+                        colors = CardDefaults.cardColors(containerColor = if (isDark) TvaDarkSurface else Color.White),
+                        border = BorderStroke(1.dp, if (isDark) Color(0xFF3B82F6).copy(alpha = 0.28f) else TvaGrayBorder),
+                        elevation = CardDefaults.cardElevation(defaultElevation = if (isDark) 2.dp else 4.dp),
+                        shape = RoundedCornerShape(18.dp),
+                        modifier = Modifier.fillMaxWidth().clickable(onClick = onNavigate3dDisassembly).testTag("home_3d_disassembly_card")
+                    ) {
+                        Row(modifier = Modifier.fillMaxWidth().padding(14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            Box(modifier = Modifier.size(48.dp).clip(RoundedCornerShape(12.dp)).background(Color(0xFF8B5CF6).copy(alpha = 0.15f)), contentAlignment = Alignment.Center) {
+                                Icon(Icons.Rounded.CenterFocusStrong, contentDescription = null, tint = Color(0xFF8B5CF6), modifier = Modifier.size(26.dp))
+                            }
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text("3D AR Component Disassembly", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
+                                Text("Interactive GLB/glTF models, exploded views & AR quick-look", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
+                        }
+                    }
+
+                    // Offline Sync & Conflict-Free Card (Module 05)
+                    Card(
+                        colors = CardDefaults.cardColors(containerColor = if (isDark) TvaDarkSurface else Color.White),
+                        border = BorderStroke(1.dp, if (isDark) Color(0xFF3B82F6).copy(alpha = 0.28f) else TvaGrayBorder),
+                        elevation = CardDefaults.cardElevation(defaultElevation = if (isDark) 2.dp else 4.dp),
+                        shape = RoundedCornerShape(18.dp),
+                        modifier = Modifier.fillMaxWidth().clickable(onClick = onNavigateOfflineSync).testTag("home_offline_sync_card")
+                    ) {
+                        Row(modifier = Modifier.fillMaxWidth().padding(14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            Box(modifier = Modifier.size(48.dp).clip(RoundedCornerShape(12.dp)).background(Color(0xFF10B981).copy(alpha = 0.15f)), contentAlignment = Alignment.Center) {
+                                Icon(Icons.Default.Cloud, contentDescription = null, tint = Color(0xFF10B981), modifier = Modifier.size(26.dp))
+                            }
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text("Offline Sync & Conflict Resolver", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
+                                Text("Airplane mode safe local queue & automatic reconnection sync", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
+                        }
+                    }
+
+                    // Technical Library & Offline Dossiers Card (Module 07)
+                    Card(
+                        colors = CardDefaults.cardColors(containerColor = if (isDark) TvaDarkSurface else Color.White),
+                        border = BorderStroke(1.dp, if (isDark) Color(0xFF3B82F6).copy(alpha = 0.28f) else TvaGrayBorder),
+                        elevation = CardDefaults.cardElevation(defaultElevation = if (isDark) 2.dp else 4.dp),
+                        shape = RoundedCornerShape(18.dp),
+                        modifier = Modifier.fillMaxWidth().clickable(onClick = onNavigateTechnicalLibrary).testTag("home_technical_library_card")
+                    ) {
+                        Row(modifier = Modifier.fillMaxWidth().padding(14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            Box(modifier = Modifier.size(48.dp).clip(RoundedCornerShape(12.dp)).background(Color(0xFF0284C7).copy(alpha = 0.15f)), contentAlignment = Alignment.Center) {
+                                Icon(Icons.Default.Storage, contentDescription = null, tint = Color(0xFF0284C7), modifier = Modifier.size(26.dp))
+                            }
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text("Technical Library & AI Dossiers", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
+                                Text("Wiring schematics, repair manuals, pinouts & cached AI dossiers", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
+                        }
+                    }
+
+                    // Automated Report Export Center Card (Module 08)
+                    Card(
+                        colors = CardDefaults.cardColors(containerColor = if (isDark) TvaDarkSurface else Color.White),
+                        border = BorderStroke(1.dp, if (isDark) Color(0xFF3B82F6).copy(alpha = 0.28f) else TvaGrayBorder),
+                        elevation = CardDefaults.cardElevation(defaultElevation = if (isDark) 2.dp else 4.dp),
+                        shape = RoundedCornerShape(18.dp),
+                        modifier = Modifier.fillMaxWidth().clickable(onClick = onNavigateReportExport).testTag("home_report_export_card")
+                    ) {
+                        Row(modifier = Modifier.fillMaxWidth().padding(14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            Box(modifier = Modifier.size(48.dp).clip(RoundedCornerShape(12.dp)).background(Color(0xFFF59E0B).copy(alpha = 0.15f)), contentAlignment = Alignment.Center) {
+                                Icon(Icons.Default.Download, contentDescription = null, tint = Color(0xFFF59E0B), modifier = Modifier.size(26.dp))
+                            }
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text("Automated Report Export Center", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
+                                Text("PDF & CSV export for diagnostic, DTC, service & fleet reports", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
+                        }
+                    }
+
+,
                     keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
                     keyboardActions = KeyboardActions(
                         onSearch = {
@@ -480,6 +613,7 @@ fun HomeScreen(
                     )
                 )
             }
+
 
             // 2. Modern Quick Services (No nested boxes; uniform gradient vector icons inside sleek glassmorphic cards)
             item(key = "quick_actions") {
@@ -637,6 +771,102 @@ fun HomeScreen(
                                         imageVector = Icons.AutoMirrored.Rounded.KeyboardArrowRight,
                                         contentDescription = stringResource(R.string.home_warning_lights_title),
                                         tint = if (isDark) Color(0xFFFACC15) else Color(0xFFB45309),
+                                        modifier = Modifier.size(20.dp)
+                                    )
+                                }
+                            }
+                        }
+                    }
+
+                    // Prominent "Vehicle Sensor Details" Card
+                    Card(
+                        colors = CardDefaults.cardColors(
+                            containerColor = if (isDark) TvaDarkSurface else Color.White
+                        ),
+                        border = BorderStroke(
+                            width = 1.dp,
+                            color = if (isDark) Color(0xFF3B82F6).copy(alpha = 0.28f) else TvaGrayBorder
+                        ),
+                        elevation = CardDefaults.cardElevation(defaultElevation = if (isDark) 2.dp else 4.dp),
+                        shape = RoundedCornerShape(18.dp),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable(onClick = onNavigateVehicleSensors)
+                            .testTag("home_vehicle_sensors_card")
+                    ) {
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(horizontal = 14.dp, vertical = 14.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .size(56.dp)
+                                    .clip(RoundedCornerShape(15.dp))
+                                    .background(Color(0xFF3B82F6).copy(alpha = if (isDark) 0.16f else 0.12f)),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.CenterFocusStrong,
+                                    contentDescription = null,
+                                    tint = if (isDark) Color(0xFF60A5FA) else Color(0xFF2563EB),
+                                    modifier = Modifier.size(32.dp)
+                                )
+                            }
+                            Column(
+                                modifier = Modifier.weight(1f),
+                                verticalArrangement = Arrangement.spacedBy(4.dp)
+                            ) {
+                                Row(
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                ) {
+                                    Text(
+                                        text = "Vehicle Sensor Details",
+                                        style = MaterialTheme.typography.titleMedium.copy(
+                                            fontSize = 15.5.sp,
+                                            lineHeight = 20.sp,
+                                            fontWeight = FontWeight.SemiBold
+                                        ),
+                                        color = MaterialTheme.colorScheme.onSurface,
+                                        maxLines = 2,
+                                        modifier = Modifier.weight(1f, fill = false)
+                                    )
+                                    Surface(
+                                        color = Color(0xFF3B82F6).copy(alpha = if (isDark) 0.24f else 0.12f),
+                                        shape = RoundedCornerShape(999.dp)
+                                    ) {
+                                        Text(
+                                            text = "PRO 16 CATS",
+                                            style = MaterialTheme.typography.labelSmall.copy(
+                                                fontSize = 11.5.sp,
+                                                fontWeight = FontWeight.Bold
+                                            ),
+                                            color = if (isDark) Color(0xFF60A5FA) else Color(0xFF2563EB),
+                                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
+                                        )
+                                    }
+                                }
+                                Text(
+                                    text = "Complete Automotive Sensor Technical Library & 17-Section Diagnostic Guides",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    maxLines = 2,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+                            }
+                            Surface(
+                                color = if (isDark) Color(0xFF1E293B) else Color(0xFFE0F2FE),
+                                shape = CircleShape,
+                                modifier = Modifier.size(34.dp)
+                            ) {
+                                Box(contentAlignment = Alignment.Center) {
+                                    Icon(
+                                        imageVector = Icons.AutoMirrored.Rounded.KeyboardArrowRight,
+                                        contentDescription = "Vehicle Sensor Details",
+                                        tint = if (isDark) Color(0xFF60A5FA) else Color(0xFF0369A1),
                                         modifier = Modifier.size(20.dp)
                                     )
                                 }

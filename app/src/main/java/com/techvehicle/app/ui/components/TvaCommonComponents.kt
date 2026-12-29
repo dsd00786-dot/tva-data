@@ -34,6 +34,7 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Menu
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Login
 import androidx.compose.material.icons.automirrored.filled.Logout
@@ -374,6 +375,7 @@ fun TvaTopHeader(
     isDetectingLocation: Boolean = false,
     hasLiveGpsFix: Boolean = false,
     onBack: (() -> Unit)? = null,
+    onMenuClick: (() -> Unit)? = null,
     onLocationClick: (() -> Unit)? = null,
     onSosClick: (() -> Unit)? = null,
     onMicClick: (() -> Unit)? = null,
@@ -461,6 +463,19 @@ fun TvaTopHeader(
                             }
                         }
                     } else {
+                        if (onMenuClick != null) {
+                            IconButton(
+                                onClick = onMenuClick,
+                                modifier = Modifier.testTag("top_bar_menu_button")
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.Menu,
+                                    contentDescription = "Open Settings Menu",
+                                    tint = headerContentColor
+                                )
+                            }
+                            Spacer(modifier = Modifier.width(4.dp))
+                        }
                         TechVehicleLogo(
                             size = 34.dp,
                             modifier = Modifier.testTag("top_bar_tva_logo")

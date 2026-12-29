@@ -47,7 +47,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.outlined.DocumentScanner
+import androidx.compose.material.icons.outlined.Description
 import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material.icons.outlined.HomeRepairService
 import androidx.compose.material.icons.outlined.LocationOn
@@ -55,7 +55,7 @@ import androidx.compose.material.icons.outlined.PlayCircle
 import androidx.compose.material.icons.outlined.DirectionsCar
 import androidx.compose.material.icons.outlined.Build
 import androidx.compose.material.icons.outlined.Person
-import androidx.compose.material.icons.rounded.DocumentScanner
+import androidx.compose.material.icons.rounded.Description
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.HomeRepairService
 import androidx.compose.material.icons.rounded.LocationOn
@@ -172,7 +172,24 @@ import com.techvehicle.app.navigation.VehicleDashboardRoute
 import com.techvehicle.app.navigation.VehicleExpenseRoute
 import com.techvehicle.app.navigation.VehicleKnowledgeRoute
 import com.techvehicle.app.navigation.VideoLibraryRoute
+import com.techvehicle.app.navigation.VehicleSensorCatalogRoute
+import com.techvehicle.app.navigation.VehicleSensorDetailRoute
 import com.techvehicle.app.navigation.WarningLightsRoute
+import com.techvehicle.app.navigation.Vehicle3dDisassemblyRoute
+import com.techvehicle.app.navigation.OfflineSyncRoute
+import com.techvehicle.app.navigation.TechnicalLibraryRoute
+import com.techvehicle.app.navigation.ReportExportRoute
+import com.techvehicle.app.navigation.RepairEstimateRoute
+import com.techvehicle.app.navigation.ServiceBookingRoute
+import com.techvehicle.app.ui.screens.VehicleSensorCatalogScreen
+import com.techvehicle.app.ui.screens.VehicleSensorDetailScreen
+import com.techvehicle.app.ui.screens.Vehicle3dDisassemblyScreen
+import com.techvehicle.app.ui.screens.OfflineSyncDashboardScreen
+import com.techvehicle.app.ui.screens.TechnicalLibraryCacheScreen
+import com.techvehicle.app.ui.screens.LocalReportExportCenterScreen
+import com.techvehicle.app.ui.screens.RepairEstimateScreen
+import com.techvehicle.app.ui.screens.ServiceBookingCalendarScreen
+import com.techvehicle.app.ui.screens.VehicleSensorDetailScreen
 import com.techvehicle.app.ui.components.LocationHubDialog
 import com.techvehicle.app.ui.components.Tva3dAssetImage
 import com.techvehicle.app.ui.components.SosEmergencyDialog
@@ -204,6 +221,7 @@ import com.techvehicle.app.ui.screens.network.NetworkAuthGateDialog
 import com.techvehicle.app.ui.screens.network.ProfessionalProfileScreen
 import com.techvehicle.app.ui.screens.network.SupportRequestsAndNotificationsScreen
 import com.techvehicle.app.ui.components.ThemeSelectionDialog
+import com.techvehicle.app.ui.components.AppSettingsDrawer
 import com.techvehicle.app.ui.components.Tva3dAccentTone
 import com.techvehicle.app.ui.components.Tva3dRoundedIconContainer
 import com.techvehicle.app.ui.components.liquidGlassSurface
@@ -542,6 +560,7 @@ fun TechVehicleAppShell(
     var showSosDialog by rememberSaveable { mutableStateOf(false) }
     var showSignOutConfirmDialog by rememberSaveable { mutableStateOf(false) }
     var showThemeDialog by rememberSaveable { mutableStateOf(false) }
+    var showSettingsDrawer by rememberSaveable { mutableStateOf(false) }
 
     fun navigateHome() {
         if (currentDestination?.hasRoute<HomeRoute>() == true) {
@@ -595,8 +614,8 @@ fun TechVehicleAppShell(
         TopLevelNavItem(
             id = "diagnostics",
             labelRes = R.string.nav_diagnostics,
-            selectedIcon = Icons.Rounded.DocumentScanner,
-            unselectedIcon = Icons.Outlined.DocumentScanner,
+            selectedIcon = Icons.Rounded.Description,
+            unselectedIcon = Icons.Outlined.Description,
             isSelected = currentDestination?.hasRoute<DiagnosticsRoute>() == true,
             onSelect = { navigateTopLevel(DiagnosticsRoute("ALL", "DTC", "")) }
         ),
@@ -606,7 +625,7 @@ fun TechVehicleAppShell(
             selectedIcon = Icons.Rounded.Build,
             unselectedIcon = Icons.Outlined.Build,
             isSelected = currentDestination?.hasRoute<SparePartsRoute>() == true,
-            onSelect = { navigateTopLevel(SparePartsRoute) }
+            onSelect = { navigateTopLevel(SparePartsRoute()) }
         ),
         TopLevelNavItem(
             id = "services",
@@ -756,6 +775,18 @@ fun TechVehicleAppShell(
                                         scaleX = scale
                                         scaleY = scale
                                     }
+                                 onNavigate3dDisassembly = {
+                                     navController.navigate(Vehicle3dDisassemblyRoute)
+                                 },
+                                 onNavigateOfflineSync = {
+                                     navController.navigate(OfflineSyncRoute)
+                                 },
+                                 onNavigateTechnicalLibrary = {
+                                     navController.navigate(TechnicalLibraryRoute)
+                                 },
+                                 onNavigateReportExport = {
+                                     navController.navigate(ReportExportRoute)
+                                 }
                                     .shadow(elevation = tabElevation, shape = pillShape, clip = false)
                                     .clip(pillShape)
                                     .background(Color.White.copy(alpha = activePillAlpha))
@@ -1030,6 +1061,9 @@ fun TechVehicleAppShell(
                                 onNavigateWarningLights = {
                                     navController.navigate(WarningLightsRoute)
                                 },
+                                onNavigateVehicleSensors = {
+                                    navController.navigate(VehicleSensorCatalogRoute)
+                                },
                                 onNavigateExpenseManager = {
                                     navController.navigate(VehicleExpenseRoute)
                                 },
@@ -1280,6 +1314,23 @@ fun TechVehicleAppShell(
                             VideoLibraryScreen(
                                 onBack = { navigateBackOrHome() },
                                 onThemeClick = { showThemeDialog = true }
+                            )
+                        }
+
+                        composable<VehicleSensorCatalogRoute> {
+                            VehicleSensorCatalogScreen(
+                                onBack = { navigateBackOrHome() },
+                                onOpenSensorDetail = { sensorId ->
+                                    navController.navigate(VehicleSensorDetailRoute(sensorId = sensorId))
+                                }
+                            )
+                        }
+
+                        composable<VehicleSensorDetailRoute> { entry ->
+                            val route = entry.toRoute<VehicleSensorDetailRoute>()
+                            VehicleSensorDetailScreen(
+                                sensorId = route.sensorId,
+                                onBack = { navigateBackOrHome() }
                             )
                         }
 
@@ -1760,7 +1811,67 @@ fun TechVehicleAppShell(
                             )
                         }
 
+                        composable<Vehicle3dDisassemblyRoute> {
+                            Vehicle3dDisassemblyScreen(
+                                onBack = { navigateBackOrHome() },
+                                onThemeClick = { showThemeDialog = true },
+                                onSignOut = if (isSignedIn) { { showSignOutConfirmDialog = true } } else null,
+                                onSignIn = if (!isSignedIn) onRequestSignIn else null
+                            )
+                        }
+
+                        composable<OfflineSyncRoute> {
+                            OfflineSyncDashboardScreen(
+                                onBack = { navigateBackOrHome() },
+                                onThemeClick = { showThemeDialog = true },
+                                onSignOut = if (isSignedIn) { { showSignOutConfirmDialog = true } } else null,
+                                onSignIn = if (!isSignedIn) onRequestSignIn else null
+                            )
+                        }
+
+                        composable<TechnicalLibraryRoute> {
+                            TechnicalLibraryCacheScreen(
+                                onBack = { navigateBackOrHome() },
+                                onThemeClick = { showThemeDialog = true },
+                                onSignOut = if (isSignedIn) { { showSignOutConfirmDialog = true } } else null,
+                                onSignIn = if (!isSignedIn) onRequestSignIn else null
+                            )
+                        }
+
+                        composable<ReportExportRoute> {
+                            LocalReportExportCenterScreen(
+                                vehicles = vehicles,
+                                expenses = expenses,
+                                fuelEntries = fuelEntries,
+                                maintenanceLogs = maintenanceLogs,
+                                repairOrders = repairOrders,
+                                onBack = { navigateBackOrHome() },
+                                onThemeClick = { showThemeDialog = true },
+                                onSignOut = if (isSignedIn) { { showSignOutConfirmDialog = true } } else null,
+                                onSignIn = if (!isSignedIn) onRequestSignIn else null
+                            )
+                        }
+
+                        composable<RepairEstimateRoute> {
+                            RepairEstimateScreen(
+                                onBack = { navigateBackOrHome() },
+                                onThemeClick = { showThemeDialog = true },
+                                onSignOut = if (isSignedIn) { { showSignOutConfirmDialog = true } } else null,
+                                onSignIn = if (!isSignedIn) onRequestSignIn else null
+                            )
+                        }
+
+                        composable<ServiceBookingRoute> {
+                            ServiceBookingCalendarScreen(
+                                onBack = { navigateBackOrHome() },
+                                onThemeClick = { showThemeDialog = true },
+                                onSignOut = if (isSignedIn) { { showSignOutConfirmDialog = true } } else null,
+                                onSignIn = if (!isSignedIn) onRequestSignIn else null
+                            )
+                        }
+
                         composable<UserAccountRoute> {
+
                             UserAccountScreen(
                                 userProfile = userProfile,
                                 isSignedIn = isSignedIn,
@@ -1915,6 +2026,22 @@ fun TechVehicleAppShell(
                 }
             }
         }
+
+        AppSettingsDrawer(
+            isOpen = showSettingsDrawer,
+            onClose = { showSettingsDrawer = false },
+            isSignedIn = isSignedIn,
+            userDisplayName = userProfile?.displayName,
+            accountInitials = computeAccountInitials(userProfile?.displayName),
+            onOpenProfile = {
+                navController.navigate(UserAccountRoute)
+            },
+            onOpenThemeSettings = {
+                showThemeDialog = true
+            },
+            onSignOut = if (isSignedIn) { { showSignOutConfirmDialog = true } } else null,
+            onSignIn = if (!isSignedIn) onRequestSignIn else null
+        )
     }
 }
 }

@@ -74,10 +74,10 @@ class HomeNavigationTest {
 
         composeTestRule.onNodeWithTag("home_lazy_column").assertIsDisplayed()
         composeTestRule.onNodeWithTag("bottom_nav_home").assertIsSelected()
-        composeTestRule.onNodeWithTag("bottom_nav_videos").assertIsNotSelected()
-        composeTestRule.onNodeWithTag("bottom_nav_ai_diagnostic").assertIsNotSelected()
-        composeTestRule.onNodeWithTag("bottom_nav_nearby").assertIsNotSelected()
+        composeTestRule.onNodeWithTag("bottom_nav_diagnostics").assertIsNotSelected()
+        composeTestRule.onNodeWithTag("bottom_nav_parts").assertIsNotSelected()
         composeTestRule.onNodeWithTag("bottom_nav_services").assertIsNotSelected()
+        composeTestRule.onNodeWithTag("bottom_nav_profile").assertIsNotSelected()
 
         // Tapping Home while already on Home does not create blank/duplicate screens
         composeTestRule.onNodeWithTag("bottom_nav_home").performClick()
@@ -87,23 +87,23 @@ class HomeNavigationTest {
     }
 
     @Test
-    fun homeToAiDiagnosticToHome_returnsImmediatelyAndUpdatesTabIndicator() {
+    fun homeToDiagnosticsToHome_returnsImmediatelyAndUpdatesTabIndicator() {
         launchApp(WindowWidthSizeClass.Compact)
         composeTestRule.onNodeWithTag("home_lazy_column").assertIsDisplayed()
 
-        // Home -> AI Diagnostic center button
-        composeTestRule.onNodeWithTag("bottom_nav_ai_diagnostic").performClick()
+        // Home -> Diagnostics
+        composeTestRule.onNodeWithTag("bottom_nav_diagnostics").performClick()
         composeTestRule.waitForIdle()
-        composeTestRule.onNodeWithTag("engine_scanner_lazy_column").assertIsDisplayed()
-        composeTestRule.onNodeWithTag("bottom_nav_ai_diagnostic").assertIsSelected()
+        composeTestRule.onNodeWithTag("diagnostics_lazy_column").assertIsDisplayed()
+        composeTestRule.onNodeWithTag("bottom_nav_diagnostics").assertIsSelected()
         composeTestRule.onNodeWithTag("bottom_nav_home").assertIsNotSelected()
 
-        // AI Diagnostic -> Home
+        // Diagnostics -> Home
         composeTestRule.onNodeWithTag("bottom_nav_home").performClick()
         composeTestRule.waitForIdle()
         composeTestRule.onNodeWithTag("home_lazy_column").assertIsDisplayed()
         composeTestRule.onNodeWithTag("bottom_nav_home").assertIsSelected()
-        composeTestRule.onNodeWithTag("bottom_nav_ai_diagnostic").assertIsNotSelected()
+        composeTestRule.onNodeWithTag("bottom_nav_diagnostics").assertIsNotSelected()
     }
 
     @Test
@@ -134,10 +134,10 @@ class HomeNavigationTest {
         composeTestRule.onNodeWithTag("home_lazy_column").assertIsDisplayed()
 
         // Home -> Services
-        composeTestRule.onNodeWithTag("bottom_nav_nearby").performClick()
+        composeTestRule.onNodeWithTag("bottom_nav_services").performClick()
         composeTestRule.waitForIdle()
         composeTestRule.onNodeWithTag("services_lazy_column").assertIsDisplayed()
-        composeTestRule.onNodeWithTag("bottom_nav_nearby").assertIsSelected()
+        composeTestRule.onNodeWithTag("bottom_nav_services").assertIsSelected()
         composeTestRule.onNodeWithTag("bottom_nav_home").assertIsNotSelected()
 
         // Services -> Home
@@ -145,7 +145,7 @@ class HomeNavigationTest {
         composeTestRule.waitForIdle()
         composeTestRule.onNodeWithTag("home_lazy_column").assertIsDisplayed()
         composeTestRule.onNodeWithTag("bottom_nav_home").assertIsSelected()
-        composeTestRule.onNodeWithTag("bottom_nav_nearby").assertIsNotSelected()
+        composeTestRule.onNodeWithTag("bottom_nav_services").assertIsNotSelected()
     }
 
     @Test

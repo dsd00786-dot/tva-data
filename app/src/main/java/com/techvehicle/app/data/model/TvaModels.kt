@@ -151,14 +151,18 @@ data class SparePartItem(
     val id: String,
     val partNumber: String,
     val oemNumber: String,
+    val crossReferenceOem: String = "",
     val name: String,
     val category: String, // "JCB", "CAR", "EV", "ELECTRICAL", "CONSUMABLES", "TOOLS"
     val brand: String,
+    val manufacturer: String = brand,
     val compatibleModels: String,
     val description: String,
+    val specifications: List<String> = emptyList(),
     val warranty: String,
     @param:DrawableRes val imageRes: Int,
-    val offers: List<MarketplaceOffer>
+    val offers: List<MarketplaceOffer>,
+    val isBookmarked: Boolean = false
 )
 
 data class TechnicalManual(
