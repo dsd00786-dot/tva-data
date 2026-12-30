@@ -3,8 +3,8 @@
 **Last Updated:** October 26, 2026  
 **Effective Date:** October 26, 2026  
 **Application Name:** Tech Vehicle  
-**Package / Application ID:** `com.aistudio.applet.xoeupv`  
-**Developer Contact:** techvehiclesupport.com  
+**Package / Application ID:** `com.aistudio.applet.xoeeupv`  
+**Developer Contact:** techvehiclesupport@gmail.com  
 
 ---
 
@@ -95,6 +95,6 @@ We may update this Privacy Policy from time to time to reflect changes in our ap
 
 If you have questions, comments, or concerns regarding this Privacy Policy, or if you wish to exercise your data protection rights, please contact our privacy representative:
 
-* **Email:** techvehiclesupport.com  
-* **Application:** Tech Vehicle (`com.aistudio.applet.xoeupv`)  
-* **Support Inquiries:** techvehiclesupport.com  
+* **Email:** techvehiclesupport@gmail.com  
+* **Application:** Tech Vehicle (`com.aistudio.applet.xoeeupv`)  
+* **Support Inquiries:**techvehiclesupport@gmail.com  
